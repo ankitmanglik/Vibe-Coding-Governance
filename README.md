@@ -24,7 +24,8 @@ Thirty public incidents show the same six failures repeating:
 2. Read [How to run a vibe coding session](guides/structuring-a-vibe-coding-session.md).
 3. Use the [checklists](checklists/): A before you start, B every session, C before you share, D if something goes wrong.
 4. Launching? [Checklist E](checklists/E-launch-checks-by-feature.md) shows which of 50 launch checks apply to the features you built (logins, payments, uploads, AI features...) so you can skip the rest.
-5. Unfamiliar word? See the [glossary](guides/glossary.md).
+5. App works but looks rough? Use the [UI/UX prompts](prompts/ui-ux-prompts.md) to audit and polish the screens safely.
+6. Unfamiliar word? See the [glossary](guides/glossary.md).
 
 **I'm adopting this for my organization**
 1. Adopt the [sample policy](sample-policies/) (fill in the blanks); the [policies](policies/) folder explains the reasoning behind each rule.
@@ -48,6 +49,7 @@ procedures/     Step-by-step
 checklists/     Plain-language checklists for non-technical builders (A-D), plus
                 E: the 50 launch checks sorted by feature
 guides/         Best practices, session structure, glossary
+prompts/        Copy-paste prompts: UI/UX audit and UI refinement
 skills/         Claude skills
   safe-vibe-coding      Always-on guardrails while building
   vibe-session-coach    Walks a non-technical user through a structured session

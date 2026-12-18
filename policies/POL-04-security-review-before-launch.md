@@ -15,7 +15,7 @@ Missing login and access checks were the most common failure in the incident log
 ## SR-1 No Tier 2+ app goes public without the security check
 
 - Complete [PRO-02 Pre-launch security check](../procedures/PRO-02-pre-launch-security-check.md) and get sign-off from the technical reviewer before sharing a Tier 2 or 3 app outside your team. *(VC-03, VC-04, VC-16, VC-21, VC-23)*
-- The `vibe-security-review` [skill](../skills/vibe-security-review/) can help the reviewer, but it does not replace the sign-off.
+- The `vibe-security-review` [skill](../plugin/skills/vibe-security-review/) can help the reviewer, but it does not replace the sign-off.
 
 ## SR-2 Every table has per-user access rules
 

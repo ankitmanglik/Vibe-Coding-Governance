@@ -7,8 +7,8 @@
     "name": "Ankit Manglik",
     "url": "https://github.com/ankitmanglik"
   },
-  "homepage": "https://github.com/ankitmanglik/vibe-coding-governance-toolkit",
-  "repository": "https://github.com/ankitmanglik/vibe-coding-governance-toolkit",
+  "homepage": "https://github.com/ankitmanglik/vibe-coding-governance",
+  "repository": "https://github.com/ankitmanglik/vibe-coding-governance",
   "license": "MIT",
   "keywords": ["vibe-coding", "security", "governance", "guardrails", "non-technical", "launch-checklist"]
 }

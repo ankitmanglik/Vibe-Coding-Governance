@@ -18,7 +18,7 @@ The explanatory policies in [`../policies/`](../policies/) give the reasoning an
 3. **Choose your tool list.** Decide which AI tools are approved, and for which tiers (policy section 6).
 4. **Name the people.** Who is the policy owner, the security contact, and the pool of technical reviewers?
 5. **Set up the register.** Import the project register template into a shared spreadsheet.
-6. **Turn on the guardrails.** Ask IT to deploy the [Claude Code managed settings](../guardrails/) and the [Claude skills](../skills/).
+6. **Turn on the guardrails.** Ask IT to deploy the [Claude Code managed settings](../guardrails/) and the [Claude skills](../plugin/skills/).
 7. **Approve and publish.** Get sign-off through your normal policy approval route, then publish it with the [checklists](../checklists/) and [guides](../guides/).
 8. **Train and acknowledge.** Run a short session using the guides, and collect signed acknowledgement forms.
 

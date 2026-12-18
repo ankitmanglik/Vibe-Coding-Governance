@@ -33,6 +33,6 @@ Help the builder decide, honestly, whether their project is ready for other peop
 
 ## Rules
 
-- Never deploy, publish, or change sharing settings yourself as part of this skill.
+- Never deploy, publish, or change who can see the app yourself as part of this skill.
 - Never run tests or scanners without the user's explicit OK.
 - If the user wants to launch anyway with failures, record which items failed and recommend they get written acceptance from their manager or security contact.

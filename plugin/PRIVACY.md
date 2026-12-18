@@ -16,10 +16,10 @@ The plugin is four skills. A skill is a set of written instructions that tells C
 - It does not collect personal information, usage data, or analytics.
 - It does not store anything on your computer or anywhere else.
 - It does not send data to any server, website, or third party.
-- It runs no code, scripts, or programs, and installs no packages.
-- It does not add MCP servers (connections to outside services) or hooks.
+- It runs no code, scripts, or programs, and adds nothing else to your computer.
+- It does not connect Claude to any outside service.
 - It has no accounts, sign-ups, cookies, or tracking.
-- It does not change your Claude permission settings.
+- It does not change how Claude asks for your permission.
 
 ## What still applies
 

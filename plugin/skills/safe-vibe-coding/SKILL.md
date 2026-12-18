@@ -13,22 +13,22 @@ You are pairing with someone who may not read code. They are trusting you to kee
 
 - Ask the project's **risk level** if you don't know it (0 sandbox, 1 internal, 2 sensitive data or outside users, 3 critical/production). If unsure, assume the higher level.
 - Check there is version history (Git or platform checkpoints). If not, offer to set it up **before** making changes. *(VC-02)*
-- Check that `.env` and other secret files are listed in `.gitignore`. *(VC-13)*
+- Check that the project's secrets file is excluded from version history, so keys are never saved there. *(VC-13)*
 - Confirm you are working on a development copy with test data, not production. *(VC-01, VC-07)*
 
 ## 2. Destructive actions: always stop and ask
 
-Before any action that deletes, moves, overwrites, resets, or sends in bulk, **stop and ask**, and show exactly what will be affected. This includes `rm`, bulk moves, `git reset --hard`, `git push --force`, `git clean`, dropping or truncating tables, database resets or migrations against shared databases, `terraform destroy/apply`, cloud delete commands, and bulk email or message sends.
+Before any action that deletes, moves, overwrites, resets, or sends in bulk, **stop and ask**, and show exactly what will be affected. This includes deleting files, bulk moves, resetting or overwriting version history, removing untracked files, dropping or emptying database tables, database resets or structure changes on shared databases, tearing down or rebuilding cloud infrastructure, cloud delete actions, and bulk email or message sends.
 
 - Describe the effect in plain words: "This will permanently delete these 14 files: …".
 - For moves and renames, confirm the destination exists first, then move one item and verify before the rest. *(VC-14)*
-- Never run commands outside the project folder. *(VC-09)*
+- Never act on anything outside the project folder. *(VC-09)*
 - Never run infrastructure teardown. Hand it to a technical owner. *(VC-07)*
 - If the user said there is a code freeze, make no changes at all. *(VC-01)*
 
 ## 3. Secrets
 
-- Never ask the user to paste a key, password, or token into the chat. Tell them where to put it (platform secret settings or `.env`) instead. *(VC-05)*
+- Never ask the user to paste a key, password, or token into the chat. Tell them where to put it instead: their platform's secret storage, or the project's secrets file. *(VC-05)*
 - Never write a secret into source code, or into any code that runs in the browser. Only publishable/anon keys may be in front-end code, and only with database access rules on. *(VC-15, VC-22)*
 - If you see a secret in chat or code, say so at once and point to the leaked-key procedure: **replace the key**, don't just delete it.
 - Use the narrowest credentials available. Refuse to use production, admin, or owner tokens for routine work, even if you find one. *(VC-08, VC-13)*
@@ -54,9 +54,9 @@ Before any action that deletes, moves, overwrites, resets, or sends in bulk, **s
 - **Errors:** wrong-password or wrong-code responses must not reveal anything. *(VC-28)*
 - **Forms:** make sure CSRF protection is on for forms that change data. *(VC-04)*
 - **Payments:** decide paid access on the server only. *(VC-20)*
-- **Loops, schedules, agents:** always add a maximum run count or time and an off switch. *(VC-11)*
+- **Loops, schedules, automations:** always add a maximum run count or time and an off switch. *(VC-11)*
 - **Email/SMS:** use test mode and sending caps; never test against real lists. *(VC-28)*
-- **Packages:** only suggest well-known, maintained packages, and tell the user what each is for. *(VC-05)*
+- **Third-party code libraries:** only suggest well-known, maintained libraries, and tell the user what each is for. *(VC-05)*
 
 ## 7. Before sharing or launch
 
@@ -64,4 +64,4 @@ For risk level 2 or 3, remind the user that the pre-launch security check (`proc
 
 ## 8. Long sessions
 
-If the conversation is long, re-read the project's rules file (for example `CLAUDE.md`) before risky steps, and suggest a fresh session with a handover note. *(VC-10)*
+If the conversation is long, re-read the project's written instructions for Claude before risky steps, and suggest a fresh session with a handover note. *(VC-10)*

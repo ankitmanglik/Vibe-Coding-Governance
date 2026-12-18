@@ -9,20 +9,11 @@ Four Claude skills that keep you safe when you build software with AI and don't 
 - **vibe-security-review**: a read-only review of an AI-built app for the most common security failures, written so both a technical reviewer and the builder can follow it.
 - **launch-readiness**: answers "is this ready to share?" by risk level, and lists only the launch checks that apply to the features your app has.
 
-## Install
-
-In Claude Code, type:
-
-```
-/plugin marketplace add ankitmanglik/vibe-coding-governance
-/plugin install vibe-coding-governance@vibe-coding-governance-toolkit
-```
-
 ## What this plugin does and doesn't do
 
-It adds four skills, which are written instructions for Claude. It runs no code, installs no packages, sends no data anywhere, and doesn't change your permission settings.
+It adds four skills, which are written instructions for Claude. It runs no code, adds nothing else to your computer, sends no data anywhere, and doesn't change how Claude asks for your permission.
 
-The full toolkit (policies, procedures, checklists, the incident log, and an optional safety hook) lives at https://github.com/ankitmanglik/vibe-coding-governance.
+The full toolkit (policies, procedures, checklists, and the incident log) lives at https://github.com/ankitmanglik/vibe-coding-governance.
 
 ## Privacy
 

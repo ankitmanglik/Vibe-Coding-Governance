@@ -50,8 +50,8 @@ Every few loops, briefly say where you are in the plan.
 
 ## Phase 5: Save and close
 
-1. Remind them to save a final checkpoint and back it up (for example, push to GitHub).
-2. Write a handover note: what was done, what's next, anything to watch out for. Suggest they save it as `NOTES.md` in the project.
+1. Remind them to save a final checkpoint and back it up (for example, an online copy on GitHub).
+2. Write a handover note: what was done, what's next, anything to watch out for. Suggest they save it as a notes file in the project.
 3. Suggest starting the next session fresh, with the handover note.
 
 ## Stop the session if

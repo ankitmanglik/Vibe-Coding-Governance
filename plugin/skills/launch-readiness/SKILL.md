@@ -5,6 +5,8 @@ description: Walk a builder through deciding whether a vibe-coded app is ready t
 
 # Launch readiness
 
+> Toolkit files named below (such as `checklists/C-before-you-share.md` or `procedures/PRO-02`) are in the free Vibe Coding Governance Toolkit: https://github.com/ankitmanglik/vibe-coding-governance-toolkit. If the user's project doesn't have a copy, follow the steps in this skill and point the user to that link.
+
 Help the builder decide, honestly, whether their project is ready for other people. Be encouraging but firm: an unready launch is how most incidents in the log happened.
 
 ## Steps

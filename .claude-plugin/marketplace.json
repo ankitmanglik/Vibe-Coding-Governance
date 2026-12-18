@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "vibe-coding-governance",
-      "source": "./",
+      "source": "./plugin",
       "description": "Guardrails, a session coach, a security review, and a launch-readiness check for people who build software with AI and don't read code."
     }
   ]

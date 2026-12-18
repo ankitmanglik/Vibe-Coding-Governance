@@ -30,7 +30,7 @@ Thirty public incidents show the same six failures repeating:
 **I'm adopting this for my organization**
 1. Adopt the [sample policy](sample-policies/) (fill in the blanks); the [policies](policies/) folder explains the reasoning behind each rule.
 2. Publish the [procedures](procedures/) where people will find them.
-3. Deploy the [Claude skills](skills/) and the [guardrails](guardrails/).
+3. Deploy the [Claude skills](plugin/skills/) and the [guardrails](guardrails/).
 4. Start a project register (POL-01, RT-5).
 
 ## What's inside
@@ -50,7 +50,7 @@ checklists/     Plain-language checklists for non-technical builders (A-D), plus
                 E: the 50 launch checks sorted by feature
 guides/         Best practices, session structure, glossary
 prompts/        Copy-paste prompts: UI/UX audit and UI refinement
-skills/         Claude skills
+plugin/skills/  Claude skills (packaged as a plugin)
   safe-vibe-coding      Always-on guardrails while building
   vibe-session-coach    Walks a non-technical user through a structured session
   vibe-security-review  Read-only security review before launch
@@ -61,7 +61,7 @@ incidents/      The incident log and traceability table
 
 ## Install the Claude skills as a plugin
 
-The four skills are packaged as one Claude Code plugin called `vibe-coding-governance`. In Claude Code, type:
+The four skills are packaged as one Claude Code plugin called `vibe-coding-governance`, in the [plugin/](plugin/) folder. In Claude Code, type:
 
 ```
 /plugin marketplace add ankitmanglik/vibe-coding-governance-toolkit
@@ -87,7 +87,7 @@ The skills then show up as `vibe-coding-governance:safe-vibe-coding`, `vibe-codi
 
 ## Other ways to use the Claude skills
 
-- **Claude Code:** copy a skill folder (for example `skills/safe-vibe-coding/`) into your project's `.claude/skills/` folder, or into `~/.claude/skills/` to use it everywhere.
+- **Claude Code:** copy a skill folder (for example `plugin/skills/safe-vibe-coding/`) into your project's `.claude/skills/` folder, or into `~/.claude/skills/` to use it everywhere.
 - **Claude apps:** upload the skill folder as a zip in Settings → Capabilities → Skills.
 - **Organizations:** admins can make the skills available to everyone.
 

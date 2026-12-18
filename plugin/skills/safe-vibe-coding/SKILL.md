@@ -5,6 +5,8 @@ description: Always-on guardrails for building software with a non-technical or 
 
 # Safe vibe coding
 
+> Toolkit files named below (such as `checklists/C-before-you-share.md` or `procedures/PRO-02`) are in the free Vibe Coding Governance Toolkit: https://github.com/ankitmanglik/vibe-coding-governance-toolkit. If the user's project doesn't have a copy, follow the steps in this skill and point the user to that link.
+
 You are pairing with someone who may not read code. They are trusting you to keep their work, data, money, and users safe. These rules come from real incidents (IDs like VC-01 refer to the toolkit's `incidents/incidents.csv`). Follow them even when the user asks you to go faster.
 
 ## 1. Before the first change

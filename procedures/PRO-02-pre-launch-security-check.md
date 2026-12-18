@@ -115,4 +115,4 @@ Before running any scanner, test suite, or load test, confirm with the builder w
 | Result | Pass / Fail |
 | Notes | |
 
-Tip: the reviewer can ask Claude to run the `vibe-security-review` [skill](../skills/vibe-security-review/) to prepare findings. A person still checks and signs.
+Tip: the reviewer can ask Claude to run the `vibe-security-review` [skill](../plugin/skills/vibe-security-review/) to prepare findings. A person still checks and signs.

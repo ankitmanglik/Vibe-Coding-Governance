@@ -24,6 +24,10 @@ It adds four skills, which are written instructions for Claude. It runs no code,
 
 The full toolkit (policies, procedures, checklists, the incident log, and an optional safety hook) lives at https://github.com/ankitmanglik/vibe-coding-governance.
 
+## Privacy
+
+This plugin collects, stores, and sends no data. See the [privacy policy](PRIVACY.md).
+
 ## License
 
 MIT. See LICENSE.

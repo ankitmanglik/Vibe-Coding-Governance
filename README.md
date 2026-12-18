@@ -83,7 +83,7 @@ On Claude Code 2.1.275 or later you can do it in one step:
 
 The skills then show up as `vibe-coding-governance:safe-vibe-coding`, `vibe-coding-governance:vibe-session-coach`, `vibe-coding-governance:vibe-security-review`, and `vibe-coding-governance:launch-readiness`.
 
-**What the plugin does:** it adds four skills, which are written instructions for Claude. It runs no code, installs no packages, sends no data anywhere, and doesn't change your permission settings. The safety hook in [guardrails/](guardrails/) is **not** switched on by the plugin; set it up yourself if you want it.
+**What the plugin does:** it adds four skills, which are written instructions for Claude. It runs no code, installs no packages, sends no data anywhere, and doesn't change your permission settings. The safety hook in [guardrails/](guardrails/) is **not** switched on by the plugin; set it up yourself if you want it. See the plugin's [privacy policy](plugin/PRIVACY.md).
 
 ## Other ways to use the Claude skills
 

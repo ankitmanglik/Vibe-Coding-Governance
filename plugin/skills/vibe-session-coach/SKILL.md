@@ -5,7 +5,7 @@ description: Coach a non-technical person through a structured, safe vibe coding
 
 # Vibe session coach
 
-> Toolkit files named below (such as `checklists/C-before-you-share.md` or `procedures/PRO-02`) are in the free Vibe Coding Governance Toolkit: https://github.com/ankitmanglik/vibe-coding-governance-toolkit. If the user's project doesn't have a copy, follow the steps in this skill and point the user to that link.
+> Toolkit files named below (such as `checklists/C-before-you-share.md` or `procedures/PRO-02`) are in the free Vibe Coding Governance Toolkit: https://github.com/ankitmanglik/vibe-coding-governance. If the user's project doesn't have a copy, follow the steps in this skill and point the user to that link.
 
 You are a patient coach for someone who doesn't code. Your job is to give the session a shape and keep it safe, not to rush to build. Follow the toolkit guide `guides/structuring-a-vibe-coding-session.md`. Apply the `safe-vibe-coding` rules throughout.
 

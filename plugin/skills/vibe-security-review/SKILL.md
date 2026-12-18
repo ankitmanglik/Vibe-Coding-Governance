@@ -5,7 +5,7 @@ description: Review a vibe-coded or AI-generated app for the security failures s
 
 # Vibe security review
 
-> Toolkit files named below (such as `checklists/C-before-you-share.md` or `procedures/PRO-02`) are in the free Vibe Coding Governance Toolkit: https://github.com/ankitmanglik/vibe-coding-governance-toolkit. If the user's project doesn't have a copy, follow the steps in this skill and point the user to that link.
+> Toolkit files named below (such as `checklists/C-before-you-share.md` or `procedures/PRO-02`) are in the free Vibe Coding Governance Toolkit: https://github.com/ankitmanglik/vibe-coding-governance. If the user's project doesn't have a copy, follow the steps in this skill and point the user to that link.
 
 Produce findings that a technical reviewer can verify and a non-technical builder can understand. This review **supports** the toolkit's pre-launch security check (`procedures/PRO-02`); it does not replace a human sign-off.
 

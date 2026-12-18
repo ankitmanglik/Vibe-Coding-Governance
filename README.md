@@ -64,21 +64,21 @@ incidents/      The incident log and traceability table
 The four skills are packaged as one Claude Code plugin called `vibe-coding-governance`, in the [plugin/](plugin/) folder. In Claude Code, type:
 
 ```
-/plugin marketplace add ankitmanglik/vibe-coding-governance-toolkit
+/plugin marketplace add ankitmanglik/vibe-coding-governance
 /plugin install vibe-coding-governance@vibe-coding-governance-toolkit
 ```
 
 Or from a terminal:
 
 ```bash
-claude plugin marketplace add ankitmanglik/vibe-coding-governance-toolkit
+claude plugin marketplace add ankitmanglik/vibe-coding-governance
 claude plugin install vibe-coding-governance@vibe-coding-governance-toolkit
 ```
 
 On Claude Code 2.1.275 or later you can do it in one step:
 
 ```
-/plugin install vibe-coding-governance --marketplace ankitmanglik/vibe-coding-governance-toolkit
+/plugin install vibe-coding-governance --marketplace ankitmanglik/vibe-coding-governance
 ```
 
 The skills then show up as `vibe-coding-governance:safe-vibe-coding`, `vibe-coding-governance:vibe-session-coach`, `vibe-coding-governance:vibe-security-review`, and `vibe-coding-governance:launch-readiness`.

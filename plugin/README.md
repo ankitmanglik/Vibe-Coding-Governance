@@ -14,7 +14,7 @@ Four Claude skills that keep you safe when you build software with AI and don't 
 In Claude Code, type:
 
 ```
-/plugin marketplace add ankitmanglik/vibe-coding-governance-toolkit
+/plugin marketplace add ankitmanglik/vibe-coding-governance
 /plugin install vibe-coding-governance@vibe-coding-governance-toolkit
 ```
 
@@ -22,7 +22,7 @@ In Claude Code, type:
 
 It adds four skills, which are written instructions for Claude. It runs no code, installs no packages, sends no data anywhere, and doesn't change your permission settings.
 
-The full toolkit (policies, procedures, checklists, the incident log, and an optional safety hook) lives at https://github.com/ankitmanglik/vibe-coding-governance-toolkit.
+The full toolkit (policies, procedures, checklists, the incident log, and an optional safety hook) lives at https://github.com/ankitmanglik/vibe-coding-governance.
 
 ## License
 

@@ -1,0 +1,14 @@
+{
+  "name": "vibe-coding-governance",
+  "displayName": "Vibe Coding Governance Toolkit",
+  "version": "0.1.0",
+  "description": "Guardrails, a session coach, a security review, and a launch-readiness check for people who build software with AI and don't read code. Every rule traces to a real public incident.",
+  "author": {
+    "name": "Ankit Manglik",
+    "url": "https://github.com/ankitmanglik"
+  },
+  "homepage": "https://github.com/ankitmanglik/vibe-coding-governance-toolkit",
+  "repository": "https://github.com/ankitmanglik/vibe-coding-governance-toolkit",
+  "license": "MIT",
+  "keywords": ["vibe-coding", "security", "governance", "guardrails", "non-technical", "launch-checklist"]
+}

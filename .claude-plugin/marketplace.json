@@ -1,0 +1,17 @@
+{
+  "name": "vibe-coding-governance-toolkit",
+  "owner": {
+    "name": "Ankit Manglik",
+    "url": "https://github.com/ankitmanglik"
+  },
+  "metadata": {
+    "description": "Claude skills that keep vibe coding safe, from the Vibe Coding Governance Toolkit."
+  },
+  "plugins": [
+    {
+      "name": "vibe-coding-governance",
+      "source": "./",
+      "description": "Guardrails, a session coach, a security review, and a launch-readiness check for people who build software with AI and don't read code."
+    }
+  ]
+}

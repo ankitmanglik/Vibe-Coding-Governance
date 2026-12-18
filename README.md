@@ -59,7 +59,33 @@ guardrails/     Claude Code settings + a Python 3.14 safety hook
 incidents/      The incident log and traceability table
 ```
 
-## Using the Claude skills
+## Install the Claude skills as a plugin
+
+The four skills are packaged as one Claude Code plugin called `vibe-coding-governance`. In Claude Code, type:
+
+```
+/plugin marketplace add ankitmanglik/vibe-coding-governance-toolkit
+/plugin install vibe-coding-governance@vibe-coding-governance-toolkit
+```
+
+Or from a terminal:
+
+```bash
+claude plugin marketplace add ankitmanglik/vibe-coding-governance-toolkit
+claude plugin install vibe-coding-governance@vibe-coding-governance-toolkit
+```
+
+On Claude Code 2.1.275 or later you can do it in one step:
+
+```
+/plugin install vibe-coding-governance --marketplace ankitmanglik/vibe-coding-governance-toolkit
+```
+
+The skills then show up as `vibe-coding-governance:safe-vibe-coding`, `vibe-coding-governance:vibe-session-coach`, `vibe-coding-governance:vibe-security-review`, and `vibe-coding-governance:launch-readiness`.
+
+**What the plugin does:** it adds four skills, which are written instructions for Claude. It runs no code, installs no packages, sends no data anywhere, and doesn't change your permission settings. The safety hook in [guardrails/](guardrails/) is **not** switched on by the plugin; set it up yourself if you want it.
+
+## Other ways to use the Claude skills
 
 - **Claude Code:** copy a skill folder (for example `skills/safe-vibe-coding/`) into your project's `.claude/skills/` folder, or into `~/.claude/skills/` to use it everywhere.
 - **Claude apps:** upload the skill folder as a zip in Settings → Capabilities → Skills.

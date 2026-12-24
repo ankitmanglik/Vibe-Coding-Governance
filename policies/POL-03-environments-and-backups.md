@@ -7,7 +7,7 @@
 - **Development (dev)** is a practice copy where mistakes are fine. **Production (prod)** is the real thing that real people use.
 - A **destructive action** is anything that deletes, overwrites, or resets data or files.
 
-In the incident log, eight separate failures were the AI deleting something with no way back. *(T1)*
+In the incident log, seven separate failures were the AI deleting something with no way back. *(T1)*
 
 ## EB-1 Git from minute one
 
@@ -25,7 +25,7 @@ In the incident log, eight separate failures were the AI deleting something with
 
 ## EB-3 Backups stored separately, and tested
 
-- Backups must live **somewhere the production key cannot delete**: a different account, project, or storage location. *(VC-08, VC-13)*
+- Backups must live **somewhere the production key cannot delete**: a different account, project, or storage location. *(VC-08)*
 - Back up database records **and** uploaded files; they usually live in different places and need separate backups. *(E-37)*
 - Test a restore at least once per quarter for Tier 2 and 3, into an isolated environment, and check that both the data and the files are really there. A backup you have never restored is a hope, not a backup. *(E-38)*
 - Turn on the platform's point-in-time recovery or deletion protection where offered. *(VC-07)*

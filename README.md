@@ -6,7 +6,7 @@ Every rule here traces back to a real, public incident from 2025–2026. See the
 
 ## Why this exists
 
-Thirty public incidents show the same six failures repeating:
+Twenty-nine public reports show the same six failures repeating:
 
 | | Failure | Example |
 |---|---|---|

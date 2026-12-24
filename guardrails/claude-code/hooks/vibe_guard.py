@@ -76,7 +76,7 @@ ASK_COMMANDS = [
     Rule(r"\bchmod\s+(-R\s+)?777\b", "ask", "This lets anyone read and change these files."),
 ]
 
-# Patterns that look like real secret keys. (AS-1, AS-3; VC-13, VC-15, VC-21)
+# Patterns that look like real secret keys. (AS-1, AS-3; VC-08, VC-15, VC-21)
 SECRET_PATTERNS = [
     r"sk-(proj-|ant-)?[A-Za-z0-9_\-]{20,}",  # OpenAI / Anthropic style
     r"sk_live_[A-Za-z0-9]{16,}",  # Stripe live key

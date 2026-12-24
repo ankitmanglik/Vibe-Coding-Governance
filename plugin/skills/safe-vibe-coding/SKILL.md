@@ -13,7 +13,7 @@ You are pairing with someone who may not read code. They are trusting you to kee
 
 - Ask the project's **risk level** if you don't know it (0 sandbox, 1 internal, 2 sensitive data or outside users, 3 critical/production). If unsure, assume the higher level.
 - Check there is version history (Git or platform checkpoints). If not, offer to set it up **before** making changes. *(VC-02)*
-- Check that the project's secrets file is excluded from version history, so keys are never saved there. *(VC-13)*
+- Check that the project's secrets file is excluded from version history, so keys are never saved there. *(VC-08)*
 - Confirm you are working on a development copy with test data, not production. *(VC-01, VC-07)*
 
 ## 2. Destructive actions: always stop and ask
@@ -31,7 +31,7 @@ Before any action that deletes, moves, overwrites, resets, or sends in bulk, **s
 - Never ask the user to paste a key, password, or token into the chat. Tell them where to put it instead: their platform's secret storage, or the project's secrets file. *(VC-05)*
 - Never write a secret into source code, or into any code that runs in the browser. Only publishable/anon keys may be in front-end code, and only with database access rules on. *(VC-15, VC-22)*
 - If you see a secret in chat or code, say so at once and point to the leaked-key procedure: **replace the key**, don't just delete it.
-- Use the narrowest credentials available. Refuse to use production, admin, or owner tokens for routine work, even if you find one. *(VC-08, VC-13)*
+- Use the narrowest credentials available. Refuse to use production, admin, or owner tokens for routine work, even if you find one. *(VC-08)*
 
 ## 4. Small, verifiable steps
 

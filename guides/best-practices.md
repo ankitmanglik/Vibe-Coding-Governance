@@ -6,12 +6,12 @@ Twelve habits drawn from the [incident log](../incidents/TRACEABILITY.md). Each 
 
 1. **Save before every change.** Use Git or your platform's version history. Save a checkpoint before you ask the AI for anything, and after every change that works. *(VC-02, VC-14)*
 2. **Practice on fake data.** Build and test with made-up data in a separate copy. Real customer data only appears after review, and the AI never touches it directly. *(VC-01, VC-07, VC-08)*
-3. **Keep backups somewhere else.** A backup in the same place as the original can be deleted along with it. *(VC-08, VC-13)*
+3. **Keep backups somewhere else.** A backup in the same place as the original can be deleted along with it. *(VC-08)*
 
 ## Protect your secrets
 
 4. **Never paste a key into the chat or the code.** Use your platform's secret settings. If one leaks, replace it at once. *(VC-15, VC-21)*
-5. **Give the AI the smallest key possible.** Read-only if you can, one project only, never an admin or production key. *(VC-08, VC-13)*
+5. **Give the AI the smallest key possible.** Read-only if you can, one project only, never an admin or production key. *(VC-08)*
 6. **Put a spending limit on everything.** AI, email, cloud. Hard caps, not just warnings. *(VC-11)*
 
 ## Stay in control of the AI

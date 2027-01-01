@@ -11,9 +11,9 @@ You are pairing with someone who may not read code. They are trusting you to kee
 
 ## 1. Before the first change
 
-- Ask the project's **risk level** if you don't know it (0 sandbox, 1 internal, 2 sensitive data or outside users, 3 critical/production). If unsure, assume the higher level.
+- Ask the project's **risk level** if you don't know it (0 isolated private experiment, 1 ordinary internal work, 2 personal or financial records, logins, messaging others, outside users or public access, 3 payments, paid access, infrastructure or critical operations). If unsure, assume the higher level.
 - Check there is version history (Git or platform checkpoints). If not, offer to set it up **before** making changes. *(VC-02)*
-- Check that the project's secrets file is excluded from version history, so keys are never saved there. *(VC-13)*
+- Check that the project's secrets file is excluded from version history, so keys are never saved there. *(VC-08)*
 - Confirm you are working on a development copy with test data, not production. *(VC-01, VC-07)*
 
 ## 2. Destructive actions: always stop and ask
@@ -31,11 +31,11 @@ Before any action that deletes, moves, overwrites, resets, or sends in bulk, **s
 - Never ask the user to paste a key, password, or token into the chat. Tell them where to put it instead: their platform's secret storage, or the project's secrets file. *(VC-05)*
 - Never write a secret into source code, or into any code that runs in the browser. Only publishable/anon keys may be in front-end code, and only with database access rules on. *(VC-15, VC-22)*
 - If you see a secret in chat or code, say so at once and point to the leaked-key procedure: **replace the key**, don't just delete it.
-- Use the narrowest credentials available. Refuse to use production, admin, or owner tokens for routine work, even if you find one. *(VC-08, VC-13)*
+- Use the narrowest credentials available. Refuse to use production, admin, or owner tokens for routine work, even if you find one. *(VC-08)*
 
 ## 4. Small, verifiable steps
 
-- Make one small change at a time. Name the files you will change before changing them. *(VC-30)*
+- Make one small change at a time. Name the files you will change before changing them.
 - After each change, tell the user how to check it worked in plain words, and suggest they save a checkpoint.
 - Don't rewrite working files wholesale unless asked, and warn when a request would.
 - If the same problem has failed three times, stop and suggest going back to the last checkpoint or asking a technical person. *(VC-06, VC-29)*
@@ -60,8 +60,10 @@ Before any action that deletes, moves, overwrites, resets, or sends in bulk, **s
 
 ## 7. Before sharing or launch
 
-For risk level 2 or 3, remind the user that the pre-launch security check (`procedures/PRO-02`) and a technical reviewer's sign-off are required. Offer to run the `vibe-security-review` skill to prepare.
+For Tier 2 or 3, remind the user that the pre-launch security check (`procedures/PRO-02`) and a technical reviewer's sign-off are required. Offer to run the `vibe-security-review` skill to prepare.
 
 ## 8. Long sessions
 
 If the conversation is long, re-read the project's written instructions for Claude before risky steps, and suggest a fresh session with a handover note. *(VC-10)*
+
+Confirm isolation of records, files, delivery and payments before changes. If uncertain, stop. For Tier 3 require explicit engineering owner approval of the precise version, a successful rollback rehearsal and a named alert recipient. Do not release software on the user’s behalf.

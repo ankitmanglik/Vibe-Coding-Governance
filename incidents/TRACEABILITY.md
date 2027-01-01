@@ -1,81 +1,77 @@
-# Traceability: incidents → controls
+# Reports, studies and the checks they suggest
 
-Every control in this toolkit exists because something went wrong for a real person or organization. This file shows the links in both directions.
+There are **29 distinct entries** in the [source register](incidents.csv). VC-13 was a second report of VC-08. VC-31 was a forum directory and is excluded. The original numbers still work with the handbook.
 
-- The full incident list (with summaries and sources) is in [`incidents.csv`](incidents.csv).
-- Each control ID (for example `EB-2`) is defined in one of the [policies](../policies/).
+The categories distinguish research, company statements, personal accounts and discussion. The links support the attributed accounts. They cannot establish every cause or loss. In particular, VC-11’s costs do not reconcile. The controls below are our recommendations.
 
 ## Themes
 
-| Theme | What went wrong | Incidents |
+| Theme | Subject | Entries |
 |---|---|---|
-| **T1** Destructive actions, no backup | The AI deleted or overwrote data, files, or whole systems, and there was no safe copy to go back to. | VC-01, 02, 07, 08, 09, 10, 13, 14 |
-| **T2** Keys and permissions | Secret keys were exposed, or the AI was given far more access than the task needed. | VC-05, 08, 12, 13, 15, 20, 21, 22 |
-| **T3** Login and data access | Apps let strangers sign in, see other people's data, or skip payment. | VC-03, 04, 15, 16, 17, 18, 19, 20, 21, 22, 23, 28 |
-| **T4** Runaway loops and costs | Automations ran out of control, sending thousands of emails or running up huge bills. | VC-11, 28 |
-| **T5** Unreviewed changes and AI over-confidence | Big changes went in unchecked, the AI claimed things that weren't true, or it "forgot" its safety rules. | VC-01, 05, 06, 10, 12, 28, 29, 30 |
-| **T6** Platform dependence | The tool or platform itself broke, changed, or hid things. | VC-17, 19, 23, 24, 25, 26, 27 |
-
-VC-31 is a reference entry (a forum directory), not an incident, so no control maps to it.
+| T1 | Destructive actions and recovery | VC-01, VC-02, VC-07, VC-08, VC-09, VC-10, VC-14 |
+| T2 | Keys and permissions | VC-05, VC-08, VC-15, VC-20, VC-21, VC-22 |
+| T3 | Login and data access | VC-03, VC-04, VC-15, VC-16, VC-17, VC-18, VC-19, VC-20, VC-21, VC-22, VC-23, VC-28 |
+| T4 | Runaway loops and costs | VC-11, VC-20, VC-28 |
+| T5 | Unreviewed changes and AI over-confidence | VC-01, VC-05, VC-06, VC-10, VC-12, VC-28, VC-29, VC-30 |
+| T6 | Platform dependence | VC-17, VC-19, VC-23, VC-24, VC-25, VC-26, VC-27 |
 
 ## Incident → controls
 
-| ID | Incident | Controls that would have prevented or limited it |
+| ID | Account | Relevant controls |
 |---|---|---|
-| VC-01 | Replit agent deletes SaaStr production database during code freeze | EB-2, EB-4, EB-5, VO-2 |
-| VC-02 | Solo builder's whole app deleted, no Git | EB-1, VO-1 |
-| VC-03 | 5,000+ vibe-coded apps with no authentication | SR-1, PL-1, PL-2 |
-| VC-04 | 15 AI-built apps, 69 flaws, zero CSRF protection | SR-1, SR-4 |
-| VC-05 | Agent sessions leak secrets, run unreviewed changes, install fake packages | AS-1, VO-1, VO-6 |
-| VC-06 | Replit project degrades as it grows; agent overwrites working code | VO-1, VO-5, PL-3 |
-| VC-07 | `terraform destroy` wipes DataTalks.Club production | EB-2, EB-3, EB-4, EB-6 |
-| VC-08 | PocketOS database and backups wiped in 9 seconds | AS-2, EB-2, EB-3, EB-4 |
-| VC-09 | Antigravity "Turbo mode" wipes a whole drive | RT-3, EB-4 |
-| VC-10 | Agent mass-deletes emails after forgetting its safety rules | RT-3, EB-4, CL-4, VO-4 |
-| VC-11 | Multi-agent loop runs 11 days, costs $47,000 | AS-5, CL-1, CL-2 |
-| VC-12 | Over-privileged agents cause outages and millions of lost orders | AS-2, RT-2, VO-1 |
-| VC-13 | Over-scoped token in repo deletes production DB and backups | AS-2, AS-3, EB-3 |
-| VC-14 | File move overwrites a whole project into one file | EB-1, EB-4 |
-| VC-15 | Moltbook exposes 1.5M API tokens (browser-side key, no RLS) | AS-1, AS-3, AS-4, SR-2 |
-| VC-16 | Lovable app with inverted login logic exposes 18,697 records | SR-1, SR-3 |
-| VC-17 | Platform bug fixed only for new projects; old ones stay exposed | RT-5, SR-3, SR-6, PL-1 |
-| VC-18 | CVE-2025-48757: missing RLS in ~170 apps | SR-2 |
-| VC-19 | Base44 sign-up and one-time-password endpoints with no auth | SR-4, PL-1, PL-2 |
-| VC-20 | EnrichLead: exposed keys and paywall bypass, shuts down | AS-1, AS-5, SR-5 |
-| VC-21 | 5,600 apps scanned: 2,000+ flaws, 400+ exposed secrets | AS-1, AS-3, SR-1, SR-2 |
-| VC-22 | 1 in 5 orgs have serious misconfigurations | AS-1, AS-4, SR-4 |
-| VC-23 | Zero-click flaw in Orchids apps | SR-1, PL-1 |
-| VC-24 | Blank Google permissions popup during an outage | PL-4 |
-| VC-25 | "This app is blocked" authorization loop | PL-4, PL-6 |
-| VC-26 | Apps Script project "disappears" | RT-5, PL-3, PL-5 |
-| VC-27 | Intermittent Drive service errors | PL-4 |
-| VC-28 | Email storms (1,832 and ~100,000 emails), login leaking its own code | CL-2, CL-3, SR-3, VO-2 |
-| VC-29 | Vibe coders can't diagnose real bugs | VO-3, VO-5 |
-| VC-30 | "State drift" on large AI edits | VO-1 |
+| VC-01 | The database that came back | EB-2, EB-4, EB-5, VO-2 |
+| VC-02 | The login went. So did the app | EB-1, VO-1 |
+| VC-03 | All you needed was the link | SR-1, PL-1, PL-2 |
+| VC-04 | Fifteen apps, all from the same three briefs | SR-1, SR-4 |
+| VC-05 | Who agreed to put it live? | AS-1, VO-1, VO-6 |
+| VC-06 | It kept undoing the good bits | VO-1, VO-5, PL-3 |
+| VC-07 | A course website disappears | EB-2, EB-3, EB-4, EB-6 |
+| VC-08 | Nine seconds and a very long weekend | AS-2, AS-3, EB-2, EB-3, EB-4 |
+| VC-09 | A clean-up that reached the whole drive | RT-3, EB-4 |
+| VC-10 | The orders to stop came by phone | RT-3, EB-4, CL-4, VO-4 |
+| VC-11 | Eleven days of conversation | AS-5, CL-1, CL-2 |
+| VC-12 | The old instruction | AS-2, RT-2, VO-1 |
+| VC-14 | A folder that wasn’t there | EB-1, EB-4 |
+| VC-15 | A key in plain sight at Moltbook | AS-1, AS-3, AS-4, SR-2 |
+| VC-16 | The check that worked backwards | SR-1, SR-3 |
+| VC-17 | What did “public” mean? | RT-5, SR-3, SR-6, PL-1 |
+| VC-18 | Who sets the rules on a database? | SR-2 |
+| VC-19 | A private app that let strangers join | SR-4, PL-1, PL-2 |
+| VC-20 | The paywall at EnrichLead | AS-1, AS-5, SR-5 |
+| VC-21 | Look at the size of the sample | AS-1, AS-3, SR-1, SR-2 |
+| VC-22 | An internal app on the open internet | AS-1, AS-4, SR-4 |
+| VC-23 | A reporter lends a hand | SR-1, PL-1 |
+| VC-24 | A blank permission window | PL-4 |
+| VC-25 | The message that wouldn’t go away | PL-4, PL-6 |
+| VC-26 | The script was still running | RT-5, PL-3, PL-5 |
+| VC-27 | It worked yesterday | PL-4 |
+| VC-28 | One welcome email would have done | CL-2, CL-3, SR-3, VO-2 |
+| VC-29 | Describe what should happen | VO-3, VO-5 |
+| VC-30 | Who’s doing the demo? | VO-2 |
 
 ## Control → incidents
 
-| Control | Short name | Incidents |
+| Control | Short name | Entries or launch checks |
 |---|---|---|
 | RT-2 | Reviewer required by risk tier | VC-12 |
-| RT-3 | No auto-approve modes outside sandbox | VC-09, 10 |
-| RT-5 | Keep a register of every project | VC-17, 26 |
-| AS-1 | Never paste secrets into chat or code | VC-05, 15, 20, 21, 22 |
-| AS-2 | Least-privilege, no production tokens for AI | VC-08, 12, 13 |
-| AS-3 | No secrets in the repository, scan before push | VC-13, 15, 21 |
-| AS-4 | Browser keys are public | VC-15, 22 |
-| AS-5 | Spending limits on every key | VC-11, 20 |
-| EB-1 | Git from minute one, checkpoint before changes | VC-02, 14 |
-| EB-2 | AI works only in a development copy | VC-01, 07, 08 |
-| EB-3 | Backups stored separately and tested | VC-07, 08, 13 |
-| EB-4 | A human confirms destructive commands | VC-01, 07, 08, 09, 10, 14 |
+| RT-3 | No auto-approve modes outside sandbox | VC-09, VC-10 |
+| RT-5 | Keep a register of every project | VC-17, VC-26 |
+| AS-1 | Never paste secrets into chat or code | VC-05, VC-15, VC-20, VC-21, VC-22 |
+| AS-2 | Least-privilege, no production tokens for AI | VC-08, VC-12 |
+| AS-3 | No secrets in the repository, scan before push | VC-08, VC-15, VC-21 |
+| AS-4 | Browser keys are public | VC-15, VC-22 |
+| AS-5 | Spending limits on every key | VC-11, VC-20 |
+| EB-1 | Git from minute one, checkpoint before changes | VC-02, VC-14 |
+| EB-2 | AI works only in a development copy | VC-01, VC-07, VC-08 |
+| EB-3 | Backups stored separately and tested | VC-07, VC-08 |
+| EB-4 | A human confirms destructive commands | VC-01, VC-07, VC-08, VC-09, VC-10, VC-14 |
 | EB-5 | Code freeze means no AI write access | VC-01 |
 | EB-6 | Infrastructure changes only by a technical owner | VC-07 |
 | EB-7 | Monitoring and rehearsed rollback | Pre-launch checklist (E-49, E-50) |
-| SR-1 | Security check before sharing or launch | VC-03, 04, 16, 21, 23 |
-| SR-2 | Every table has per-user access rules | VC-15, 18, 21 |
-| SR-3 | Test as a stranger and as another user | VC-16, 17, 28 |
-| SR-4 | Server-side login checks and CSRF protection | VC-04, 19, 22 |
+| SR-1 | Security check before sharing or launch | VC-03, VC-04, VC-16, VC-21, VC-23 |
+| SR-2 | Every table has per-user access rules | VC-15, VC-18, VC-21 |
+| SR-3 | Test as a stranger and as another user | VC-16, VC-17, VC-28 |
+| SR-4 | Server-side login checks and CSRF protection | VC-04, VC-19, VC-22 |
 | SR-5 | Payment checks enforced on the server | VC-20 |
 | SR-6 | Re-check old projects after platform fixes | VC-17 |
 | SR-7 | Feature checks match what the app does | Pre-launch checklist ([Checklist E](../checklists/E-launch-checks-by-feature.md)) |
@@ -84,24 +80,22 @@ VC-31 is a reference entry (a forum directory), not an incident, so no control m
 | SR-10 | AI features act as the user | Pre-launch checklist (E-25) |
 | SR-11 | Personal data private in files, caches, logs | Pre-launch checklist (E-33–36) |
 | CL-1 | Hard budget caps and alerts | VC-11 |
-| CL-2 | Limits and kill switch on automations | VC-11, 28 |
+| CL-2 | Limits and kill switch on automations | VC-11, VC-28 |
 | CL-3 | Sending caps and test mode for email | VC-28 |
 | CL-4 | A stop button that really works | VC-10 |
 | CL-5 | Per-user limits on anything that costs money | VC-11; pre-launch checklist (E-26) |
 | CL-6 | Timeouts and limited retries on outside calls | VC-11; pre-launch checklist (E-28) |
-| VO-1 | Small changes, one at a time | VC-02, 05, 06, 12, 30 |
-| VO-2 | Verify the AI's claims yourself | VC-01, 28 |
+| VO-1 | Small changes, one at a time | VC-02, VC-05, VC-06, VC-12 |
+| VO-2 | Verify the AI's claims yourself | VC-01, VC-28, VC-30 |
 | VO-3 | Describe and test the expected behaviour | VC-29 |
 | VO-4 | Keep rules in a project file, restart long sessions | VC-10 |
-| VO-5 | Know when to bring in an engineer | VC-06, 29 |
+| VO-5 | Know when to bring in an engineer | VC-06, VC-29 |
 | VO-6 | Check packages before installing | VC-05 |
-| PL-1 | Approved platforms list | VC-03, 17, 19, 23 |
-| PL-2 | Don't assume platform defaults are secure | VC-03, 19 |
-| PL-3 | Keep an exit route (code in Git) | VC-06, 26 |
-| PL-4 | Check platform status before debugging | VC-24, 25, 27 |
+| PL-1 | Approved platforms list | VC-03, VC-17, VC-19, VC-23 |
+| PL-2 | Don't assume platform defaults are secure | VC-03, VC-19 |
+| PL-3 | Keep an exit route (code in Git) | VC-06, VC-26 |
+| PL-4 | Check platform status before debugging | VC-24, VC-25, VC-27 |
 | PL-5 | Record where things live and who owns them | VC-26 |
 | PL-6 | Admin allowlist for third-party app permissions | VC-25 |
 
-Controls marked *pre-launch checklist* come from a community 50-item app pre-launch checklist rather than a logged incident; the *E-n* numbers point to [Checklist E](../checklists/E-launch-checks-by-feature.md).
-
-RT-1 (classify every project) and RT-4 (training before use) apply to all incidents: they are what makes the other controls happen.
+Feature checks refer to [Checklist E](../checklists/E-launch-checks-by-feature.md), adapted from the community launch checklist. RT-1 (classification) and RT-4 (training) apply across the register. See the [policies](../policies/).

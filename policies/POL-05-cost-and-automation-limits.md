@@ -2,11 +2,11 @@
 
 **Purpose:** Stop automations and AI agents from running away with money, messages, or time.
 
-**Plain-English background:** A *loop* is code that repeats. A bug can make it repeat forever: one team's agents ran for 11 days and cost $47,000; another app sent the same welcome email 1,832 times in four hours. *(VC-11, VC-28)*
+A job can run again because a reply arrived late. Decide how many attempts it gets, how to check for a duplicate and who hears when it stops. VC-11 describes an eleven-day loop. The reported costs do not reconcile.
 
 ## CL-1 Hard budget caps
 
-- Every account that charges per use (AI models, cloud, email, SMS) has a **hard cap** that stops spending, not just a warning. *(VC-11)*
+- Each paid service has alerts and a hard spending limit. Where the service offers no hard cap, approve and test a separate cut-off before use. If neither is possible, leave the service out.
 - Alerts go to a person who will actually read them, at 50% and 80% of the cap.
 - The owner knows how to cut off each service in an emergency (disable the key, pause the account) and has written it down. *(E-27)*
 
@@ -24,8 +24,8 @@
 
 ## CL-4 A stop button that really works
 
-- Before starting any agent that acts on its own, know how to stop it immediately (close the app, stop the process, revoke its key). Test the stop once. *(VC-10)*
-- If a "stop" message to the agent is ignored, revoke its access (see [PRO-03](../procedures/PRO-03-ai-damage-incident-response.md)).
+- Agree how to stop the service and any queued work. Test the off switch safely with invented data.
+- Verify at the service itself. Closing a laptop may leave work running elsewhere. [Raise the alarm immediately](../procedures/PRO-03-ai-damage-incident-response.md) and update the contact within 15 minutes.
 
 ## CL-5 Per-user limits on anything that costs money
 
@@ -33,4 +33,4 @@
 
 ## CL-6 Calls to other services give up gracefully
 
-- Every call to an outside service (AI model, payment, email) has a timeout and a small, fixed number of retries. Unlimited retries are a runaway loop. *(E-28)*
+- Every call to an outside service (AI model, payment, email) has a timeout and a limit on total attempts, including the first. Three attempts mean the first try and two retries. Check whether a message already went out before sending another. Unlimited retries are a runaway loop. *(E-28)*

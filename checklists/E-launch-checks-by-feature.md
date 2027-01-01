@@ -18,7 +18,7 @@ Tick every feature your app has. Then do the items listed next to each ticked fe
 | 🤖 **AI features** | Your app itself talks to an AI model (a chatbot, "summarize this", AI-written replies). | 21, 25, 26, 28, 42 |
 | 📎 **Uploads & links** | Users can upload files (photos, PDFs) or paste a web link that the app opens or imports. | 17, 22, 23, 33, 37 |
 | ⏰ **Automations** | Things happen on their own: scheduled jobs, automatic emails, background tasks, connections to other services. | 28, 42, 48 |
-| 🚀 **Real launch** | It's Level 2 or 3 (see [Checklist A](A-before-you-start.md)), or you expect lots of users. | 43, 49, 50 |
+| 🚀 **Real launch** | It's Tier 2 or 3 (see [Checklist A](A-before-you-start.md)), or you expect lots of users. | 43, 49, 50 |
 
 **Just a public website** (no logins, nothing saved, no payments)? Do only the 🌐 **Everyone** items. That's 14 checks, most of them clicking around.
 
@@ -29,7 +29,7 @@ An item number can appear under more than one tag. Do it once.
 Each item below says who can do it:
 
 - **🙋 You:** no coding needed. You click around and look.
-- **🧑‍💻 Reviewer:** needs someone who can read code. At Level 0–1 you may not have a reviewer: paste the **Ask the AI** question into your AI tool instead, and treat its answer as a starting point, not proof. At Level 2–3 the reviewer records these in [PRO-02](../procedures/PRO-02-pre-launch-security-check.md).
+- **🧑‍💻 Reviewer:** needs someone who can read code. At Tier 0–1 you may not have a reviewer: paste the **Ask the AI** question into your AI tool instead, and treat its answer as a starting point, not proof. At Tier 2–3 the reviewer records these in [PRO-02](../procedures/PRO-02-pre-launch-security-check.md).
 
 **Before asking the AI to run anything** (tests, scanners, tools), check what it will run and say yes yourself. Never let it run things on the live app.
 
@@ -74,7 +74,7 @@ Each item below says who can do it:
 | # | Applies if | Check | Who |
 |---|---|---|---|
 | 26 | 🔑 🤖 | **Each user has a limit on how much they can use**, especially anything that costs you money per use (AI replies, texts, emails). One person, or one bot, shouldn't be able to run up your bill. | 🧑‍💻 |
-| 27 | 🌐 | **Spending limits, alerts, and an emergency off switch** on every paid service. Already in Checklists A and C. Check you know how to switch each one off in an emergency. | 🙋 |
+| 27 | 🌐 | **A hard cap or approved tested cut-off, alerts and an emergency off switch** on every paid service. Already in Checklists A and C. Check you know how to switch each one off in an emergency. | 🙋 |
 | 28 | 🤖 ⏰ | **Calls to other services give up after a while** and only retry a few times. *Ask the AI: "Does every call to an outside service have a timeout and a maximum number of retries?"* | 🧑‍💻 |
 | 29 | 💳 | **Prices, discounts, and paid access are decided by the server.** The "free lunch test" in Checklist C, plus: try a fake discount code, and ask the AI "Could someone change the price in the browser before paying?" | 🙋 🧑‍💻 |
 | 30 | 💳 | **Payment notifications are checked as genuine.** When the payment provider tells your app "this person paid" (a *webhook*), the app checks the signature so nobody can fake it. | 🧑‍💻 |
@@ -90,7 +90,7 @@ Each item below says who can do it:
 | 35 | 👤 | **Logs don't record secrets or personal details.** *Ask the AI: "Do we log passwords, keys, card details, or personal data anywhere? Show me."* | 🧑‍💻 |
 | 36 | 👤 | **You've decided how long you keep data, and how to delete it.** Write it down. If someone asks you to delete their account, can you remove their records **and** their files? | 🙋 |
 | 37 | 🗄️ 📎 | **Database and uploaded files are both backed up.** They're usually stored in different places, so check each one has its own backup. | 🧑‍💻 |
-| 38 | 🗄️ | **You've tried restoring a backup** into a separate practice copy, and checked the data and files are really there. | 🧑‍💻 |
+| 38 | 🗄️ | **We successfully restored a backup** into an isolated, protected copy, checked the newest expected record and opened a sample of the restored files. | 🧑‍💻 |
 
 ### Works under real use
 

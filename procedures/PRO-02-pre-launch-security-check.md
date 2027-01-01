@@ -1,12 +1,12 @@
 # PRO-02 Pre-launch security check
 
-**When:** Before a Tier 2 or 3 app is used by anyone outside the builder's team, and again after any major change.
+**When:** Before a Tier 2 or 3 app is used by anyone outside the building team, and again after any major change.
 **Who:** The builder prepares; the technical reviewer verifies and signs off.
 **Controls:** SR-1 to SR-11, AS-1 to AS-5, CL-1 to CL-6, EB-2, EB-3, EB-7
 
 Record the result of each check as **Pass**, **Fail**, or **N/A** (with a reason). Any **Fail** blocks launch.
 
-**Which checks apply:** tags show the feature a check depends on (🗄️ saves data, 🔑 logins, 💳 payments, 👤 personal data, 🤖 AI features, 📎 uploads and links, ⏰ automations, 🚀 Tier 3 or high traffic). Untagged checks apply to every app. If the app doesn't have the feature, mark **N/A: no <feature>**. The builder's feature list from [Checklist E](../checklists/E-launch-checks-by-feature.md#step-1-which-items-apply-to-me) is the starting point; confirm it against the code. *(E-n)* numbers point to the plain-English version of each check.
+**Which checks apply:** tags show the feature a check depends on (🗄️ saves data, 🔑 logins, 💳 payments, 👤 personal data, 🤖 AI features, 📎 uploads and links, ⏰ automations, 🚀 Tier 2, Tier 3 or high traffic). Untagged checks apply to every app. If the app doesn't have the feature, mark **N/A: no <feature>**. The builder's feature list from [Checklist E](../checklists/E-launch-checks-by-feature.md#step-1-which-items-apply-to-me) is the starting point; confirm it against the code. *(E-n)* numbers point to the plain-English version of each check.
 
 Before running any scanner, test suite, or load test, confirm with the builder what will run and where. Never run them against production.
 
@@ -14,7 +14,7 @@ Before running any scanner, test suite, or load test, confirm with the builder w
 
 - [ ] Run a secret scanner over the whole repository and its history (for example GitHub secret scanning, `gitleaks`, or `trufflehog`). No live secrets found.
 - [ ] Open the live app in a browser, open the developer tools (F12), and search the page source and network requests for `key`, `secret`, `token`, `sk_`, `password`. Only publishable keys appear.
-- [ ] Every key used has the minimum permissions and a spending cap.
+- [ ] Every key has the minimum permissions. Each paid service has an effective spending limit.
 - [ ] Any key that was ever exposed has been **rotated** (replaced), not just removed ([PRO-04](PRO-04-leaked-key-response.md)). *(E-19)*
 - [ ] Development, staging, and production use separate credentials and databases. *(E-45)*
 
@@ -66,10 +66,10 @@ Before running any scanner, test suite, or load test, confirm with the builder w
 - [ ] ⏰ Scheduled-job and webhook endpoints can't be triggered by strangers (secret or signature required), and failed background work is retried a bounded number of times or reported. *(E-48)*
 - [ ] Calls to outside services have timeouts and a bounded number of retries with back-off. *(E-28)*
 - [ ] 🔑 🤖 Sign-up, login, and expensive endpoints have request limits per user and per IP. *(E-26)*
-- [ ] Email/SMS sending has caps and was tested in sandbox mode.
-- [ ] Budget caps and alerts are set on all paid services, with a known emergency cut-off. *(E-27)*
+- [ ] Email/SMS sending has caps and was tested in a closed test inbox with external delivery disabled.
+- [ ] Hard caps or approved, tested cut-offs and alerts are set on all paid services, with a known emergency cut-off. *(E-27)*
 
-## 6. Recovery *(VC-07, 08, 13)*
+## 6. Recovery *(VC-07, 08)*
 
 - [ ] Backups exist, are stored outside the production account's reach, and one restore has been tested.
 - [ ] 📎 Uploaded files are backed up separately from database records. *(E-37)*
@@ -105,14 +105,19 @@ Before running any scanner, test suite, or load test, confirm with the builder w
 
 ## Sign-off
 
-| Item | Value |
-|---|---|
-| Project | |
-| Tier | |
-| Builder | |
-| Reviewer | |
-| Date | |
-| Result | Pass / Fail |
-| Notes | |
+Use a separate [release record](../sample-policies/forms/Release-record.md) for each version. A booking form that starts taking deposits becomes Tier 3. Hold it until the engineering owner has approved this release, even if the reviewer has signed.
 
-Tip: the reviewer can ask Claude to run the `vibe-security-review` [skill](../plugin/skills/vibe-security-review/) to prepare findings. A person still checks and signs.
+| Item | Record |
+|---|---|
+| Project, exact version, tier and builder | |
+| Evidence for each applicable pass | |
+| N/A items and the reason for each | |
+| Failed or unknown results, including missing evidence | |
+| Dated successful recovery of data and separate files, where applicable | |
+| Rehearsal of the previous version, date and outcome | |
+| Person who received the test alert, date and evidence | |
+| Technical reviewer, decision, signature and date | |
+| Tier 3 engineering owner, decision, signature and date | |
+| Release decision and next review date | |
+
+Any failed or unanswered item blocks release. Neither an AI review nor a list of issues constitutes approval. A Tier 3 release requires both decisions for this version.

@@ -10,7 +10,7 @@
 | **Next review** | [12 months after effective date] |
 | **Classification** | Internal |
 
-> **How to use this template:** Replace every `[BRACKETED]` item. Delete these grey notes. Sections marked *(optional)* can be removed. Control IDs in brackets (for example `[EB-2]`) link each rule to the Vibe Coding Governance Toolkit and the real incidents behind it; you may keep or delete them.
+> **Editing note.** Fill in the bracketed choices, names, dates and links. Codes such as [EB-2] refer to controls in the toolkit. Delete this note before issue.
 
 ---
 
@@ -33,7 +33,7 @@ It does not replace the [Information Security Policy], [Acceptable Use Policy], 
 | Term | Meaning |
 |---|---|
 | **AI Agent** | An AI Tool that can take actions itself, such as running commands, editing files, or calling services. |
-| **Secret** | Any password, API key, access token, private key, or connection string. |
+| **Secret** | A password, secret key, access token, private key or private connection string. A deliberately public key requires verified access controls. |
 | **Production** | Any system, data, or environment used by real customers, employees, or business processes. |
 | **Development Environment** | A separate copy for building and testing, containing only test or anonymised data. |
 | **Destructive Action** | Any action that deletes, overwrites, moves in bulk, resets, or sends in bulk (files, data, infrastructure, messages). |
@@ -61,16 +61,16 @@ Before starting, Users **must** classify every AI-Assisted Project into the high
 
 | Tier | Description | Minimum requirements |
 |---|---|---|
-| **0 Sandbox** | Personal or learning use; test data only; not shared. | Sections 7 and 8 apply. |
-| **1 Internal** | Used within one team; no personal, confidential, or financial data. | Tier 0 + register the project + inform manager. |
-| **2 Sensitive** | Handles personal, confidential, customer, or financial data; uses logins; or is used outside the team. | Tier 1 + named Technical Reviewer + pre-launch security check (section 10). |
-| **3 Critical** | Production, customer-facing, payment, or business-critical systems; infrastructure. | Tier 2 + Engineering Owner approval of every release (section 11). |
+| **0 Sandbox** | Private, isolated experiment with invented data and no higher risks. | Checklist A before starting and B as you work. Reclassify before sharing. |
+| **1 Internal** | Ordinary work for one person or one team with none of the higher risks. | Checklists A to C. Register the project and tell your manager. |
+| **2 Sensitive** | Private, customer or financial data, logins, messages to others, outside users or public internet access. | Tier 1 plus a named technical reviewer before building, signed checks for this version, a successful rehearsal and working alerts. |
+| **3 Critical** | Payments, paid access, infrastructure or essential operations that cannot wait. | Tier 2 plus an engineering owner who checks the rehearsal and the named alert recipient and approves every release. |
 
 If unsure, Users **must** choose the higher tier. Users **must** re-classify a project when its use or data changes.
 
 ### 5.2 Reviewers [RT-2]
 
-Tier 2 projects **must** have a named Technical Reviewer before development begins. Tier 3 projects **must** have an Engineering Owner.
+Tier 2 and 3 projects must have a named Technical Reviewer before development. A Tier 3 prototype stays isolated until an Engineering Owner accepts responsibility for release.
 
 ### 5.3 Project Register [RT-5]
 
@@ -84,7 +84,7 @@ Every Tier 1+ project **must** be recorded in the Project Register with: name, o
 
 6.3 Users **must not** assume a platform's default settings are secure.
 
-6.4 Modes that let an AI Tool act without per-action human approval (for example "auto-run", "turbo", "YOLO", "bypass permissions") **must not** be used outside Tier 0. Where possible, [IT / Security] **will** enforce this through managed configuration.
+6.4 Approval is required unless a reviewer clears specific low-risk actions. Unrestricted modes are limited to isolated Tier 0 experiments with nothing else in reach. Destructive actions still require approval.
 
 6.5 Third-party apps and scripts that access [Google Workspace / Microsoft 365] data **must** be on the admin allowlist.
 
@@ -100,7 +100,7 @@ Every Tier 1+ project **must** be recorded in the Project Register with: name, o
 
 7.5 Secrets **must not** appear in code that runs in a user's browser or device, except keys designed to be public, and then only with access controls enabled (section 10.2).
 
-7.6 Every paid service used by an AI-Assisted Project **must** have a hard spending limit and alerts.
+7.6 Each paid service requires alerts and a hard spending limit or an approved, tested cut-off before use.
 
 7.7 Repositories **must** have secret scanning enabled where the platform supports it.
 
@@ -144,7 +144,7 @@ Every Tier 1+ project **must** be recorded in the Project Register with: name, o
 
 ## 10. Security review before release [SR-1 – SR-11]
 
-10.1 A Tier 2+ project **must not** be made available outside the building team until a Technical Reviewer has completed and signed the pre-launch security check ([link to PRO-02]).
+10.1 Before a Tier 2 or 3 project is shared outside the building team, the Technical Reviewer must sign [the check for this version](../procedures/PRO-02-pre-launch-security-check.md). Each applicable item must pass. Record a reason for each N/A. Unknown results block release.
 
 10.2 The check **must** confirm at least that:
 - no Secrets are exposed in code, history, or the browser;
@@ -166,17 +166,17 @@ Every Tier 1+ project **must** be recorded in the Project Register with: name, o
 
 ## 11. Release to Production (Tier 3)
 
-11.1 Tier 3 changes **must** be approved by the Engineering Owner and released through [COMPANY NAME]'s standard [change management process].
+11.1 The Engineering Owner must check the successful rollback rehearsal and the named recipient of the test alert, approve this exact version through [change management process] and direct its release. Use the [release record](forms/Release-record.md).
 
 11.2 AI Tools **must not** deploy directly to Production.
 
 ## 12. Incidents
 
-12.1 Users **must** immediately stop an AI Tool that has taken, or is taking, an unexpected or harmful action, and revoke its access if needed.
+12.1 Follow the emergency procedure. Stop the immediate harm first and stop the AI Tool and its remote jobs at the service. Call the authorised person immediately if you cannot confirm that activity has stopped. Preserve evidence privately.
 
-12.2 Users **must** report the incident to [security contact / channel] within [15 minutes / 1 hour], following [link to PRO-03].
+12.2 Alert [security contact / channel] and the Technical Reviewer or Engineering Owner immediately. Give them an update within 15 minutes. Follow [PRO-03](../procedures/PRO-03-ai-damage-incident-response.md).
 
-12.3 Any Secret that may have been exposed **must** be replaced (rotated) immediately, following [link to PRO-04]. Deleting it from a file or message is not sufficient.
+12.3 Have exposed Secrets revoked immediately. Verify that old credentials no longer work and arrange replacements following [PRO-04](../procedures/PRO-04-leaked-key-response.md).
 
 12.4 Incident reviews **will** be blame-free and focus on improving controls.
 
@@ -211,4 +211,4 @@ Every Tier 1+ project **must** be recorded in the Project Register with: name, o
 
 | Version | Date | Author | Change |
 |---|---|---|---|
-| 1.0 | [date] | [name] | Initial adoption, based on the Vibe Coding Governance Toolkit v0.1 |
+| 1.0 | [date] | [name] | Initial adoption, based on the Vibe Coding Governance Toolkit, handbook edition 4 |

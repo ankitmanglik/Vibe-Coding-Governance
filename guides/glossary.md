@@ -4,21 +4,22 @@
 |---|---|
 | **Agent** | An AI that doesn't just answer but *does* things: runs commands, edits files, calls services. |
 | **API** | A way for one program to talk to another (for example, your app asking an email service to send a message). |
-| **API key / token / secret** | A password that a program uses. Whoever has it can act as you. |
+| **Secret key / access token** | A private credential. Never display the value or paste it into chat. |
+| **Public key used by an app** | A key explicitly meant for public use. Check which data the service will release or change. |
 | **Authentication** | Checking *who* someone is (logging in). |
 | **Authorization** | Checking *what* someone is allowed to see or do. |
 | **Backup** | A separate copy you can restore from if the original is lost. |
 | **BOLA** | A bug where changing an ID (for example in a web address) lets you see someone else's data. |
 | **Browser / client / front end** | The part of an app that runs on the user's device. Anything here is visible to anyone. |
 | **Cache** | A saved copy of a page kept to make things faster. If set up wrongly, it can show one person's page to someone else. |
-| **Checkpoint / commit** | A save point in your project's history that you can go back to. |
+| **Checkpoint / commit** | A saved version of the files included. Keep separate backups of records and uploads. |
 | **CLAUDE.md** | A file in your project that Claude Code reads at the start of every session: a good place for your rules. |
 | **CSRF** | A trick where another website makes your logged-in browser do something without you knowing. |
 | **Database** | Where an app stores its information (users, orders, messages). |
 | **Deploy** | Put your app online so others can use it. |
-| **Dev / development** | Your practice copy. Mistakes here are fine. |
+| **Dev / development** | An isolated practice copy. Confirm its database, files and external services are separate. |
 | **Diff** | A view showing exactly what changed between two versions. |
-| **Environment variable / `.env`** | A safe place to store secrets outside your code. |
+| **Environment variable / .env** | Settings kept outside code. Keep secret files private and out of version history. Ignoring an already saved file does not remove it from earlier copies. |
 | **Git / GitHub** | Git is the undo history for your project; GitHub is a website that stores a copy of it online. |
 | **`.gitignore`** | A list of files Git should never save (like your `.env` secrets file). |
 | **Hook** | A small safety program that runs automatically before the AI does something, and can stop it. |

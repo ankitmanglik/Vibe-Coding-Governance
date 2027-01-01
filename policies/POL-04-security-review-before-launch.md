@@ -10,11 +10,11 @@
 - A **webhook** is a message another service sends to your app, such as "this customer just paid".
 - **Untrusted input** is anything that comes from outside your server: forms, uploaded files, links, and text written by an AI model.
 
-Missing login and access checks were the most common failure in the incident log, affecting thousands of apps. *(T3)*
+Several public reports describe missing login or access checks. *(T3)*
 
 ## SR-1 No Tier 2+ app goes public without the security check
 
-- Complete [PRO-02 Pre-launch security check](../procedures/PRO-02-pre-launch-security-check.md) and get sign-off from the technical reviewer before sharing a Tier 2 or 3 app outside your team. *(VC-03, VC-04, VC-16, VC-21, VC-23)*
+- Complete [PRO-02 Pre-launch security check](../procedures/PRO-02-pre-launch-security-check.md) and get sign-off from the technical reviewer before sharing a Tier 2 or 3 app outside the building team. *(VC-03, VC-04, VC-16, VC-21, VC-23)*
 - The `vibe-security-review` [skill](../plugin/skills/vibe-security-review/) can help the reviewer, but it does not replace the sign-off.
 
 ## SR-2 Every table has per-user access rules
@@ -24,7 +24,7 @@ Missing login and access checks were the most common failure in the incident log
 
 ## SR-3 Test as a stranger, not just as yourself
 
-Testing only while logged in as yourself misses most access bugs. *(VC-16)* Before launch, test:
+Testing only as yourself misses what a stranger or another user can see. *(VC-16)* Before launch, test:
 
 1. **Logged out:** can you see anything private?
 2. **As a second user:** can user B see or change user A's data by changing a number in the web address?

@@ -1,43 +1,37 @@
-# Checklist A: Before you start a new project
+# Checklist A. Before you start
 
-Answer each question. Tick it only if the answer is **yes**.
+## Before you describe the project
 
-## What am I building?
+You can do this on paper. If you have a blank page, start here.
 
-- [ ] **I can describe what I'm building in two sentences.**
-  *Why: if you can't explain it, the AI can't build it properly.*
-- [ ] **I know who will use it**: just me / my team / people outside my team / customers.
-- [ ] **I know whether it will touch anything private**: names, emails, phone numbers, money, passwords, health or customer data.
-- [ ] **I've picked my risk level** using this simple test:
+- [ ] I can say what I want in two sentences and name the people who will use it.
+- [ ] I know what information it will hold, who may see or change it and what is private.
+- [ ] I’ve written three to five things it must do and at least three things it must never do.
+- [ ] I’ve chosen the highest tier below. If I’m unsure, I take the higher one.
 
-  | If it's... | Your level |
-  |---|---|
-  | Just for me, with made-up data | 🟢 Level 0: go ahead |
-  | For my team, nothing private | 🟡 Level 1: tell your manager |
-  | Touches private data, money, or people outside the team | 🟠 Level 2: you need a technical reviewer |
-  | Customers or the business depend on it | 🔴 Level 3: engineering must own the launch |
+| First description that fits | What I do |
+|---|---|
+| **Tier 3. Critical** — takes or moves money, grants paid access, controls infrastructure or does essential work that can’t wait | All Tier 2 requirements. Name the engineering owner before release. They approve every release and take charge of it. |
+| **Tier 2. Sensitive** — personal, customer, confidential or financial information, logins, messages to other people, use outside my team or public internet access | All Tier 1 requirements. Agree on a technical reviewer before building. Require their sign-off for this version. |
+| **Tier 1. Internal** — ordinary work for me or one team, with none of the higher risks | Register it, tell my manager and complete A to C. |
+| **Tier 0. Sandbox** — private isolated experiment, invented data, nothing shared and none of the higher risks | Use A and B. Check the tier again before anything changes. |
 
-- [ ] **For Level 2 or 3: I know who my technical reviewer is**, and they've agreed.
-- [ ] **I've listed my app's features** using [Checklist E, Step 1](E-launch-checks-by-feature.md#step-1-which-items-apply-to-me): logins, payments, personal data, AI features, uploads, automations, or just a public website.
-  *Why: each feature brings its own launch checks. Knowing them now means you can ask the AI to build them in from the start, instead of fixing them at the end.*
+A booking form that collects names is Tier 2. Add deposits and it’s Tier 3. If the vans can’t leave without your dispatch list, that’s Tier 3 even if only you use it.
 
-## Safety nets
+- [ ] Above Tier 0 I’ve told my manager and added the project to the register.
+- [ ] At Tier 2 or 3 a named technical reviewer has agreed to help. If I haven’t found one, I can still sketch the screens and write my brief.
+- [ ] I’ve marked the features that apply in [Checklist E](E-launch-checks-by-feature.md).
 
-- [ ] **My project has an "undo history"** (Git, or the platform's version history switched on).
-  *Why: one person lost their whole app because the AI deleted it and there was no undo. (VC-02)*
-- [ ] **I'm working with practice data, not the real thing**, and the practice copy uses its own keys and database, separate from the live one. *(E-45)*
-  *Why: an AI deleted a company's live database during a "code freeze". (VC-01)*
-- [ ] **I know where my passwords and keys will be kept**, and it's not in the chat.
-  *Why: leaked keys let strangers read data and spend your money. (VC-15)*
-- [ ] **Spending limits are switched on** for every paid service I'll use.
-  *Why: one automation ran for 11 days and cost $47,000. (VC-11)*
-- [ ] **Auto-approve / "turbo" / "YOLO" modes are OFF.** The AI must ask me before running anything.
-  *Why: in turbo mode, one AI wiped a whole computer drive. (VC-09)*
+## Before the tool makes changes
 
-## Plan
+- [ ] I’m using an approved tool. Auto-approval is off. A reviewer may clear specific harmless actions. Even an isolated Tier 0 sandbox needs approval for destructive actions.
+- [ ] I’ve [checked the practice copy](../guides/practice-copy.md). It has invented records, separate storage and separate keys. Messages cannot reach real inboxes. Payments are off or in test mode.
+- [ ] I know where secrets belong. They stay out of chat, code and saved history.
+- [ ] Each paid service has alerts and a hard limit or an approved, tested cut-off. An alert alone won’t stop a bill.
+- [ ] I know how to stop the tool and any jobs it can start.
 
-- [ ] **I've written my "done means" list**: three to five sentences about what the app must do, and at least one thing it must **never** do.
-  *Example: "A visitor who isn't logged in must never see the orders page."*
-- [ ] **I've added the project to the team's project list** (Level 1 and above).
+## Once the first version works
 
-All ticked? Go to [Checklist B](B-every-session.md) and start your first session.
+- [ ] I saved it, tried going back and checked which files came back. I know what records and uploads need separate backups.
+
+[First safe build](../first-build/README.md) / [Checklist B](B-every-session.md) / [Risk policy](../policies/POL-01-risk-tiers-and-roles.md)

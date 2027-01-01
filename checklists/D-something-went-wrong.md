@@ -1,26 +1,27 @@
-# Checklist D: Something went wrong
-
-The AI deleted something, changed something you didn't ask for, sent things, or won't stop. **Stay calm and go in order.** Full details are in [PRO-03](../procedures/PRO-03-ai-damage-incident-response.md).
+# Checklist D. Something went wrong
 
 ## Right now
 
-- [ ] **Stop the AI.** Press stop, close the app, or close the laptop. Don't wait.
-- [ ] **If it's still doing things,** turn off its access: in the service's settings, delete or disable the key it's using.
-- [ ] **If it's sending emails or messages,** pause sending in your email service.
+- [ ] **Stop the thing doing the damage.** Pause outgoing messages at the provider. Restrict access to exposed records using the agreed emergency procedure. Call the person authorised to act immediately if you can’t do it yourself.
+- [ ] **Raise the alarm straight away.** Alert your security contact and reviewer or engineering owner. If you are working alone, call the person you agreed would help. If a colleague is there, let them call while you stop the damage.
+- [ ] **Stop the tool and its jobs.** Check the service where each job runs. Closing a chat or laptop may leave it running. If you can’t confirm it has stopped, get help immediately.
+- [ ] **Cut off access.** Have the authorised person disable any exposed secret immediately and [follow the leaked-key drill](../procedures/PRO-04-leaked-key-response.md). Never put a key in your report.
+- [ ] **Keep the evidence.** Record times and keep the messages and chat in a protected place. Leave the chat alone. Don’t type in it, ask it to investigate or try to undo anything.
 
-## Next 15 minutes
+## Within 15 minutes
 
-- [ ] **Don't ask the same AI chat to fix it.** It may not know what it did, and it may say things that aren't true.
-  *Why: one AI said recovery was impossible when a backup actually existed. (VC-01)*
-- [ ] **Take screenshots** and save the chat.
-- [ ] **Tell someone.** Your reviewer, your manager, or the security contact. Say what tool, what you asked, what happened, and what you've done so far.
+- [ ] Check again for queued work and further effects.
+- [ ] Update the person you alerted. Which tool? What did you ask? What happened? Who could be affected? What have you done? Leave out private details.
+- [ ] Get appropriate advice about notifying people or regulators if private information may have been exposed.
 
 ## Getting things back
 
-- [ ] **Code or files:** go back to your last checkpoint (ask your reviewer if unsure how).
-- [ ] **Data:** restore from a backup with your reviewer's help.
-- [ ] **A password or key was exposed:** follow [PRO-04](../procedures/PRO-04-leaked-key-response.md). **Replace the key.** Deleting the message isn't enough.
+- [ ] Keep a protected copy of the damaged state before repair. Ask the responsible person to check the version history, backups and provider recovery options.
+- [ ] Restore records and files to a separate, protected location first. Check the latest expected record and open a sample file. Save points for code do not normally restore either.
+- [ ] Have the responsible person confirm the cause is dealt with and the checks pass before reopening. At Tier 3 the engineering owner approves the release.
 
-## Afterwards
+## Within the week
 
-- [ ] **Write three lines:** what happened, what would have stopped it, what you'll do differently. No blame; this is how everyone gets safer.
+Write three lines. What happened? What would have stopped it? What will work differently from now on? Share the lesson without personal details or blame.
+
+[Full procedure](../procedures/PRO-03-ai-damage-incident-response.md)

@@ -11,7 +11,7 @@ A good session is short, has one goal, and ends with something saved that works.
    5 min        5–10 min       repeat 3–6 times           10 min        5 min
 ```
 
-Aim for **60–90 minutes**. Longer sessions are where AIs forget rules and make sweeping changes. *(VC-10, VC-30)*
+Aim for an hour. Stop building after 45 minutes to leave time to check, save and write a handover note.
 
 ---
 

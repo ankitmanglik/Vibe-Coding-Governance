@@ -1,37 +1,42 @@
-# PRO-03 When an AI tool damages something
+# PRO-03. When an AI tool damages something
 
-**When:** An AI tool deleted, overwrote, sent, or changed something it shouldn't have, or won't stop.
-**Who:** Whoever notices. Don't wait for permission to do step 1.
-**Controls:** CL-4, EB-1, EB-3, VO-2
+Use your agreed emergency procedure. The person who spots the problem can raise the alarm. Know in advance who can take a service offline. Keep this beside [Checklist D](../checklists/D-something-went-wrong.md).
 
-## 1. Stop it (first 2 minutes)
+## Right now
 
-- Stop the AI: press its stop button, close the app, or shut the laptop lid if that's fastest. *(VC-10)*
-- If it acts through a key or connection, **revoke or disable that key** in the service's settings. This stops it even if the app keeps running.
-- If it is sending emails or messages, pause sending in the email provider. *(VC-28)*
+- [ ] **Stop the thing doing the damage.** Pause outgoing messages at the provider. Restrict access to exposed records using the agreed emergency procedure. Call the person authorised to act immediately if you can’t do it yourself.
+- [ ] **Raise the alarm straight away.** Alert your security contact and reviewer or engineering owner. If you are working alone, call the person you agreed would help. If a colleague is there, let them call while you stop the damage.
+- [ ] **Stop the tool and its jobs.** Check the service where each job runs. Closing a chat or laptop may leave it running. If you can’t confirm it has stopped, get help immediately.
+- [ ] **Cut off access.** Have the authorised person disable any exposed secret immediately and [follow the leaked-key drill](PRO-04-leaked-key-response.md). Never put a key in your report.
+- [ ] **Keep the evidence.** Record times and keep the messages and chat in a protected place. Leave the chat alone. Don’t type in it, ask it to investigate or try to undo anything.
 
-## 2. Don't make it worse
+## Within 15 minutes
 
-- **Do not** ask the same AI session to "fix it" or "undo it" yet. It may not know what it did, and it may report things that are untrue. *(VC-01, VC-14)*
-- Don't run cleanup or restore commands you don't understand.
-- Take screenshots of what you see and save the chat or log.
+- [ ] Check again for queued work and further effects.
+- [ ] Update the person you alerted. Which tool? What did you ask? What happened? Who could be affected? What have you done? Leave out private details.
+- [ ] Get appropriate advice about notifying people or regulators if private information may have been exposed.
 
-## 3. Tell someone (within 15 minutes)
+## Getting things back
 
-- Tier 2–3, or anything affecting other people: message your security contact and engineering owner.
-- Say: what tool, what you asked it to do, what it did, what is affected, and what you have already done.
+- [ ] Keep a protected copy of the damaged state before repair. Ask the responsible person to check the version history, backups and provider recovery options.
+- [ ] Restore records and files to a separate, protected location first. Check the latest expected record and open a sample file. Save points for code do not normally restore either.
+- [ ] Have the responsible person confirm the cause is dealt with and the checks pass before reopening. At Tier 3 the engineering owner approves the release.
 
-## 4. Recover
+## Within the week
 
-- **Files or code:** go back to your last Git save point (your reviewer can help). *(VC-02, VC-14)*
-- **Database:** restore from backup or the platform's point-in-time recovery. Don't believe "rollback is impossible" until you've checked yourself. *(VC-01)*
-- **Cloud provider:** contact their support quickly. Providers sometimes hold internal snapshots. *(VC-07)*
+Write three lines. What happened? What would have stopped it? What will work differently from now on? Share the lesson without personal details or blame.
 
-## 5. Learn (within a week)
+## Before you need this
 
-Write a short note, with no blame:
-1. What happened?
-2. Which control in this toolkit would have prevented it, and why wasn't it in place?
-3. What will change?
+Fill in the responsible person and an alternative for each service. Rehearse on a separate practice copy with made-up data. Keep a protected copy of this sheet somewhere you can reach if your laptop stops working.
 
-Share it, and consider adding it to [`incidents.csv`](../incidents/incidents.csv) through a contribution to this toolkit.
+| What I need | Where I do it | Who can help and how to reach them |
+|---|---|---|
+| Pause sending and check the queue | | |
+| Restrict access or take the app offline | | |
+| Stop the tool and its remote jobs | | |
+| Disable a key without recording its value here | | |
+| Contact security, the reviewer and the engineering owner | | |
+| Restore a separate copy | | |
+
+If the provider might have a recovery copy, contact support quickly. For an already-sent message, agree one clear correction with the person responsible. Record incident times and retain private evidence securely. The first update is due within 15 minutes of discovery, even if recovery takes longer.

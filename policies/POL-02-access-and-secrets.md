@@ -2,7 +2,7 @@
 
 **Purpose:** Stop secret keys from leaking, and stop AI tools from having more power than the task needs.
 
-**Plain-English background:** A *secret* (also called an API key, token, or password) is like a house key for a service. Anyone who has it can act as you, spend your money, or read your data. AI agents will use any key they can find, including a key that can delete everything. *(VC-08, VC-13)*
+A secret key acts like a password. A key that the service explicitly designed to be public is different. Check the access rules behind it.
 
 ## AS-1 Never paste secrets into chat or code
 
@@ -13,7 +13,7 @@
 ## AS-2 Least privilege: the smallest key that does the job
 
 - Give AI tools only keys scoped to **one project, one environment, and the minimum actions** (for example, read-only).
-- **AI tools never receive production, admin, owner, or billing keys.** *(VC-08, VC-12, VC-13)*
+- **AI tools never receive production, admin, owner, or billing keys.** *(VC-08, VC-12)*
 - Prefer keys that expire (hours or days, not forever).
 - Delete keys you no longer use.
 
@@ -21,7 +21,7 @@
 
 - Add `.env` and similar files to `.gitignore` before the first commit.
 - Turn on secret scanning in your code host (for example, GitHub secret scanning and push protection).
-- The [guardrail hook](../guardrails/) warns when the AI tries to write something that looks like a key into a file. *(VC-13, VC-15, VC-21)*
+- The [guardrail hook](../guardrails/) warns when the AI tries to write something that looks like a key into a file. *(VC-08, VC-15, VC-21)*
 
 ## AS-4 Anything in the browser is public
 
@@ -30,7 +30,7 @@
 
 ## AS-5 Spending limits on every key
 
-- Every paid API key (AI models, email, SMS, cloud) must have a hard monthly spending cap and an alert at 50% and 80%. *(VC-11, VC-20)*
+- Each paid service must have a hard spending limit or an approved and tested cut-off, with alerts at 50% and 80% to a named person.
 
 ## What to do if a secret leaks
 

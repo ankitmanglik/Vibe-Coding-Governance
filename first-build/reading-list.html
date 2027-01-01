@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>My first reading list · Who Checked It?</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#171f22;--gold:#ffbe13;--mint:#075c52;--rule:#b6b5aa}
+body{margin:0;background:#f7f5ec;color:var(--ink);font:1rem/1.55 system-ui,sans-serif;border-top:8px solid var(--gold)}
+main{max-width:68rem;margin:auto;padding:clamp(1rem,4vw,3rem)}
+header{display:flex;justify-content:space-between;align-items:center;gap:.4rem;flex-wrap:wrap;font-weight:750;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em}
+.tag{padding:.24rem .68rem;background:var(--gold);color:#141414}
+h1,h2,h3,p{margin:0 0 .7rem}h1{font: bold clamp(2.4rem,6vw,4.2rem)/1.08 Georgia,serif;margin-top:1.5rem;letter-spacing:-.035em}
+h2{font-size:1.23rem;line-height:1.25} .lead{font:1.2rem/1.55 Georgia,serif;max-width:47rem}
+.layout{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem;margin:1.4rem 0 1rem}
+section,article{min-width:0;background:#fff;padding:clamp(1rem,2.3vw,1.65rem);border:1px solid var(--rule);border-radius:.45rem}
+article{background:#fefdf8;box-shadow:4px 4px 0 #d3d3c7;display:flex;flex-direction:column}
+label{cursor:pointer}textarea{padding:.7rem;background:white;color:inherit;border:1px solid #687174;resize:vertical;width:100%;font:1rem/1.6 system-ui,sans-serif;border-radius:.2rem;margin:.45rem 0}
+button{background:white;color:var(--ink);font:600 .98rem system-ui,sans-serif;min-height:2.85rem;border:1px solid #465354;cursor:pointer;padding:.55rem .8rem;border-radius:.28rem}
+button:disabled{color:#61625e;background:#efefeb;border-color:#c5c5bc;cursor:default}
+button:hover:enabled{box-shadow:0 2px 0 #171f22}
+button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #166cbb;outline-offset:3px}
+.primary{background:var(--mint);color:white}.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin:.8rem 0}
+#save:enabled{background:var(--gold);border-color:var(--gold)}
+#versions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:.6rem}
+#booklist{min-height:7rem;overflow-wrap:anywhere}
+#booklist label{display:flex;align-items:flex-start;padding:1rem 0;border-bottom:1px solid var(--rule);gap:.62rem;font:1.3rem/1.3 Georgia,serif}
+input{flex:none;width:1.25rem;height:1.25rem;accent-color:var(--mint)}
+input:checked+span{text-decoration:line-through;color:#59655c}
+#count{color:var(--mint);font-weight:700;margin:.6rem 0 1.3rem}
+#msg{font-size:.94rem;font-weight:600;margin:.65rem 0}
+#status,.hint,footer{font-size:.91rem;color:#444f50}
+summary{font-weight:700;cursor:pointer;padding:.52rem 0}
+li{margin-bottom:.55rem}ol{padding-left:1.45rem}footer{margin-top:1rem;border-top:1px solid var(--rule);padding-top:1rem} .end{margin-top:auto}
+@media(max-width:720px){.layout{grid-template-columns:1fr;gap:.76rem}h1{margin-top:1rem}article{box-shadow:none}}
+@media print{body{background:white}.layout{display:block}section,button,details,footer{display:none}article{box-shadow:none}}
+</style></head><body><main>
+<header><span>Who Checked It? &nbsp; / &nbsp; First safe build</span><span class="tag">Works offline</span></header>
+<h1>My first reading list</h1>
+<p class="lead">Three books, one small change and a mistake you can afford to make. You’ll know you’ve finished when you’ve got the right three back.</p>
+<noscript>Open the saved file in a browser with local scripts enabled, or do the exercise on paper in the book.</noscript>
+<div class="layout">
+<section aria-labelledby="edit"><h2 id="edit">1. Give the page its titles</h2>
+<label for="titles">Type or paste one invented title per line.</label>
+<textarea id="titles" rows="4" maxlength="500" placeholder="Start with three titles" spellcheck="false"></textarea>
+<div class="actions"><button type="button" id="sample">Use the example</button><button class="primary" type="button" id="build">Build my list</button></div>
+<div id="versions"><button id="save" type="button" disabled>Save point</button><button type="button" id="undo" disabled>Go back</button></div>
+<div id="status">No save point yet.</div>
+<p role="status" id="msg" aria-live="polite">Use the example if you haven’t got a chat open.</p>
+</section>
+<article aria-labelledby="test"><h2 id="test">2. Try your reading list</h2>
+<div id="booklist"><p class="hint">Your list will appear here. Once you’ve built it, tick the middle book.</p></div>
+<div id="count" aria-live="polite"></div>
+<div class="end"><button id="download" type="button" disabled>Save my page</button>
+<p class="hint" style="margin-top:.55rem">Saves a separate, working HTML page. It opens with all the boxes unticked.</p></div>
+</article>
+</div>
+<details open><summary>Try to break it</summary>
+<ol>
+<li>Choose <b>Use the example</b> and <b>Build my list</b>. Check the three titles. Tick the middle book. Expect “1 of 3 read”. Untick it and choose <b>Save point</b>.</li>
+<li>Change <i>A Very Small Lighthouse</i> to <i>Two Very Small Lighthouses</i>. Build again. Check the other two names and the count. Choose <b>Save point</b> again.</li>
+<li>Delete the last line. Build again. Try ticking the middle book. How many titles are there? Leave the save point alone.</li>
+<li>Choose <b>Go back</b>. The third book and the two lighthouses should both be there. Tick the middle book again. Count the titles yourself. Then choose <b>Save my page</b> and open the saved file.</li>
+</ol></details>
+<footer>Nothing on this page goes online. Keep your own details out of the exercise. A save point remembers the titles and their order in this tab only. Rebuilding clears the ticks. Closing or reloading loses the save point. Save your page before you leave.</footer>
+</main>
+<script>
+'use strict';
+const get = id => document.getElementById(id);
+const sample = ['The Bus to Puddle End','A Very Small Lighthouse','The Missing Teacup'];
+let current=[],saved=[],number=0;
+const announce=s=>get('msg').textContent=s;
+const fields=()=>get('titles').value.split(/\r?\n/).map(s=>s.trim()).filter(Boolean);
+function dirty(){
+ const diff=JSON.stringify(fields())!==JSON.stringify(current);
+ get('save').disabled=get('download').disabled=diff||current.length===0;
+ if(diff)announce('Choose Build my list to see the change.');
+}
+function tally(){
+ const total=get('booklist').querySelectorAll(':checked').length;
+ get('count').textContent=total+' of '+current.length+' read';
+}
+function draw(rows){
+ current=rows.slice();const list=get('booklist');list.replaceChildren();
+ for(const book of rows){
+  const label=document.createElement('label'),box=document.createElement('input'),span=document.createElement('span');
+  box.type='checkbox';box.addEventListener('change',tally);span.textContent=book;label.append(box,span);list.append(label);
+ }
+ tally();dirty();
+}
+get('titles').addEventListener('input',dirty);
+get('sample').onclick=()=>{get('titles').value=sample.join('\n');dirty();announce('The example is ready. Choose Build my list.');};
+get('build').onclick=()=>{
+ const rows=fields();
+ if(rows.length===0||rows.length>8){announce('Use one to eight lines. Three will do nicely.');return;}
+ draw(rows);announce('Built '+rows.length+' '+(rows.length===1?'title.':'titles.')+' Count them yourself.');
+};
+get('save').onclick=()=>{
+ saved=current.slice();number++;
+ get('undo').disabled=false;
+ get('status').textContent='Save point '+number+' · '+saved.length+' titles · '+(saved.length>1?saved[1]:saved[0]);
+ announce('Saved in this tab. The next save point will replace this one.');
+};
+get('undo').onclick=()=>{
+ get('titles').value=saved.join('\n');draw(saved);announce('Back to save point '+number+'. Check the titles and try a tick.');
+};
+get('download').onclick=()=>{
+ const body=get('booklist').cloneNode(true);
+ for(const c of body.querySelectorAll('input'))c.removeAttribute('checked');
+ const page='<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src \'none\';style-src \'unsafe-inline\';base-uri \'none\';form-action \'none\'"><title>My reading list</title><style>body{max-width:36rem;padding:1.2rem;margin:5vh auto;font:1.22rem/1.55 Georgia,serif;border-top:8px solid #ffbe13;color:#171f22;overflow-wrap:anywhere}label{display:flex;align-items:flex-start;gap:.65rem;cursor:pointer;padding:1rem 0;border-bottom:1px solid #ccc}input{width:1.25rem;height:1.25rem;flex:none;accent-color:#075c52}input:checked+span{text-decoration:line-through;color:#496055}</style></head><body><h1>My reading list</h1>'+body.outerHTML+'<p>Tick a book when you finish it. This page keeps the titles. The ticks are just for this visit.</p></body></html>';
+ const href=URL.createObjectURL(new Blob([page],{type:'text/html;charset=utf-8'}));
+ const a=document.createElement('a');a.href=href;a.download='my-reading-list.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(href),10000);announce('Look for my-reading-list.html in your downloads. Open it and try a box.');
+};
+</script></body></html>

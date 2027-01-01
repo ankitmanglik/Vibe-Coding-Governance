@@ -4,7 +4,9 @@ Use this each time you sit down to build. It takes two minutes.
 
 ## At the start
 
-- [ ] **I've saved a copy (checkpoint) of where things are now.**
+- [ ] I know [which copy I’m in](../guides/practice-copy.md). If this is the first build I will save the first working version before making another change.
+
+- [ ] **If a working version exists, I have a save point for it.**
   *In Git this is a "commit". On app builders it may be called a "version" or "checkpoint".*
 - [ ] **I know the ONE thing I want to get done this session.**
   *Small goals work. "Add a contact form" is good. "Make the app better" is not.*
@@ -20,10 +22,10 @@ Every time the AI asks to run something, ask yourself:
 |---|---|
 | Delete, move, or "clean up" files | ❌ **Stop. Ask it to list exactly what will be affected first.** |
 | Touch a database, "reset", or "migrate" | ❌ **Stop. Is this the practice copy? If unsure, say no.** |
-| Send emails or messages | ❌ **Stop. Only in test mode, to yourself.** |
-| Install something | ⚠️ Ask it: "Is this a well-known, widely used package?" |
-| See a password or key | ❌ **Never paste it. Put it in the secret settings instead.** |
-| Change one or two files for your request | ✅ Usually fine. Check the result. |
+| Send emails or messages | Stop. Use test mode and a test inbox with external delivery disabled. |
+| Install something | Check the exact name and publisher against the official source. Ask for help if unsure. |
+| Read a password or secret key | Stop. Keep the value out of chat and in the approved secret settings. |
+| Change one or two files for your request | Check which files and why. A single change to a login rule matters. |
 
 And:
 

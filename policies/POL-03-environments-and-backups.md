@@ -17,7 +17,7 @@ In the incident log, eight separate failures were the AI deleting something with
 
 ## EB-2 AI works only in a development copy
 
-- AI tools work on a development copy with test data, never directly on production. *(VC-01, VC-07, VC-08)*
+- AI tools work only on the [isolated practice copy](../guides/practice-copy.md). Use invented data and separate credentials. No live files, real messages or payments.
 - Production data must not be reachable from the AI's environment: no production connection strings, no production keys ([AS-2](POL-02-access-and-secrets.md)).
 - Development, staging, and production each have their own credentials and databases. *(E-45)*
 - Database changes (migrations) are tried first on a staging copy with realistic data, never for the first time on production. *(E-12)*
@@ -25,7 +25,7 @@ In the incident log, eight separate failures were the AI deleting something with
 
 ## EB-3 Backups stored separately, and tested
 
-- Backups must live **somewhere the production key cannot delete**: a different account, project, or storage location. *(VC-08, VC-13)*
+- Backups must live **somewhere the production key cannot delete**: a different account, project, or storage location. *(VC-08)*
 - Back up database records **and** uploaded files; they usually live in different places and need separate backups. *(E-37)*
 - Test a restore at least once per quarter for Tier 2 and 3, into an isolated environment, and check that both the data and the files are really there. A backup you have never restored is a hope, not a backup. *(E-38)*
 - Turn on the platform's point-in-time recovery or deletion protection where offered. *(VC-07)*

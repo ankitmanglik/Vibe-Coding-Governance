@@ -1,21 +1,28 @@
 # Vibe Coding Governance Toolkit
 
-Open source **policies, procedures, checklists, guides, Claude skills, and guardrails** that let anyone in an organization build software with AI ("vibe coding") without deleting production, leaking keys, or shipping apps that let strangers in.
+**Companion to Who Checked It? — The Vibe Coding Handbook, version 4**
+1 January 2027
 
-Every rule here traces back to a real, public incident from 2025–2026. See the [incident log](incidents/incidents.csv) and the [traceability table](incidents/TRACEABILITY.md).
+If you’ve made something with AI and someone’s asked for the link, start with [Checklist C](checklists/C-before-you-share.md). If you’ve only got an idea, give yourself ten minutes with [Your First Safe Build](first-build/README.md). It’s a reading list. You’ll break it on purpose.
+
+**Something going wrong now?** [Stop the damage and raise the alarm](checklists/D-something-went-wrong.md). For an exposed password or secret key, [disable it immediately](procedures/PRO-04-leaked-key-response.md).
+
+[Before you build](checklists/A-before-you-start.md) / [Is the practice copy separate?](guides/practice-copy.md) / [Release record](sample-policies/forms/Release-record.md) / [Source register](incidents/incidents.csv)
 
 ## Why this exists
 
-Thirty public incidents show the same six failures repeating:
+I wanted to know what I’d have to check before I sent somebody the link. The [29 reports, studies and discussions](incidents/TRACEABILITY.md) turn up six related problems. Some are personal accounts, others are research or company responses. VC-08 was another account of VC-08.
 
-| | Failure | Example |
-|---|---|---|
-| T1 | AI deletes things and there's no backup | An agent wiped a production database during a code freeze, then said rollback was impossible. |
-| T2 | Keys and permissions too broad or exposed | An over-scoped token let an agent delete a database **and** its backups in one call. |
-| T3 | Missing login and data-access checks | Thousands of AI-built apps exposed user data because access rules were never switched on. |
-| T4 | Runaway loops and costs | A multi-agent loop ran for 11 days and cost $47,000. |
-| T5 | Unreviewed changes, over-confident AI | Agents rewrote working code, and one claimed "no issues" in code sending thousands of emails. |
-| T6 | Platform dependence | Outages, policy blocks, and fixes applied only to new projects. |
+| Theme | What I’d ask |
+|---|---|
+| Destructive changes | If I lost it, could I get it back? |
+| Keys | What can that key do, and who else has it? |
+| Access | Can one customer see another’s records? |
+| Automatic jobs | Who’ll hear if it keeps trying all night? The cost in VC-11 remains unresolved. |
+| Unchecked changes | What did the AI change that I didn’t ask for? |
+| Platforms | Can I still get to my work if the service changes? |
+
+A form that takes names needs a signed technical review. If it starts taking deposits, it becomes Tier 3 and the engineering owner must approve each release as well. Keep the [decision for that exact version](sample-policies/forms/Release-record.md).
 
 ## Start here
 
@@ -93,7 +100,7 @@ The skills then show up as `vibe-coding-governance:safe-vibe-coding`, `vibe-codi
 
 ## Status
 
-Version 0.1, a first draft for review. The guardrail hook hasn't been tested yet; try it in a sandbox project first.
+Handbook edition 4. The optional guardrail hook remains untested. Ask a reviewer to assess it in an isolated sandbox before considering use. The handbook edition number is separate from plugin versions.
 
 ## Contributing
 

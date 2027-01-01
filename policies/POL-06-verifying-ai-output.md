@@ -6,8 +6,8 @@
 
 ## VO-1 Small changes, one at a time
 
-- Ask for one change at a time. Check it works. Save (commit). Then ask for the next. *(VC-02, VC-05, VC-06, VC-30)*
-- Avoid "rewrite the whole thing" requests on working projects; they cause "state drift", where unrelated parts quietly break. *(VC-30)*
+- Ask for one change at a time. Check it works. Save (commit). Then ask for the next. *(VC-02, VC-05, VC-06)*
+- Ask for one change, then check that the rest still works. A large rewrite makes that harder.
 - Look at what changed (the "diff") before accepting. If you can't read it, at least check *which files* changed and whether that makes sense.
 
 ## VO-2 Verify claims yourself

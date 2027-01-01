@@ -6,25 +6,25 @@ Twelve habits drawn from the [incident log](../incidents/TRACEABILITY.md). Each 
 
 1. **Save before every change.** Use Git or your platform's version history. Save a checkpoint before you ask the AI for anything, and after every change that works. *(VC-02, VC-14)*
 2. **Practice on fake data.** Build and test with made-up data in a separate copy. Real customer data only appears after review, and the AI never touches it directly. *(VC-01, VC-07, VC-08)*
-3. **Keep backups somewhere else.** A backup in the same place as the original can be deleted along with it. *(VC-08, VC-13)*
+3. **Keep backups somewhere else.** A backup in the same place as the original can be deleted along with it. *(VC-08)*
 
 ## Protect your secrets
 
 4. **Never paste a key into the chat or the code.** Use your platform's secret settings. If one leaks, replace it at once. *(VC-15, VC-21)*
-5. **Give the AI the smallest key possible.** Read-only if you can, one project only, never an admin or production key. *(VC-08, VC-13)*
-6. **Put a spending limit on everything.** AI, email, cloud. Hard caps, not just warnings. *(VC-11)*
+5. **Give the AI the smallest key possible.** Read-only if you can, one project only, never an admin or production key. *(VC-08)*
+6. **Limit spending.** Use alerts plus a hard cap or an approved, tested cut-off. If you cannot stop the spending, leave out the service.
 
 ## Stay in control of the AI
 
 7. **Keep "auto-approve" off.** Read every command before you allow it. If you don't understand it, ask for a plain-words explanation, or say no. *(VC-09)*
-8. **One small change at a time.** Big "rewrite everything" requests cause hidden breakage. *(VC-30)*
+8. **One small change at a time.** Check what else changed before you save.
 9. **Write your rules down, not just in chat.** Keep project rules in a file the AI reads each session (like `CLAUDE.md`), and start fresh chats for long work. *(VC-10)*
 10. **Trust, but verify.** When the AI says "fixed" or "safe", check it. When it says "impossible", double-check. *(VC-01, VC-28)*
 
 ## Before anyone else uses it
 
-11. **Test as a stranger.** Logged out, and as a second user. Most data leaks in AI-built apps are found this way. *(VC-16, VC-18)*
-12. **Get a second pair of eyes.** Anything with private data, money, or outside users needs a technical reviewer. Asking early is cheaper than fixing later. *(VC-03, VC-20)*
+11. **Test as a stranger.** Logged out, and as a second user. Try your own practice copy with two invented accounts. *(VC-16, VC-18)*
+12. **Get a second pair of eyes.** Use [the highest applicable tier](../policies/POL-01-risk-tiers-and-roles.md). Tier 2 and 3 need a technical reviewer. At Tier 3 the engineering owner approves each release. Asking early is cheaper than fixing later. *(VC-03, VC-20)*
 
 ## Good prompts vs risky prompts
 

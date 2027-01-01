@@ -10,24 +10,24 @@ Pick the **highest** tier that fits. If you are unsure, pick the higher one.
 
 | Tier | Plain description | Examples | What is required |
 |---|---|---|---|
-| **0 Sandbox** | Just for you, no real data, nothing shared. | Learning project, a game, a prototype with fake data. | Checklist A (before you start). |
-| **1 Internal** | Used by you or your team, no personal or confidential data. | A script that tidies a shared spreadsheet of public info. | Checklists A–C. Tell your manager it exists. |
-| **2 Sensitive** | Touches personal data, customer data, money, logins, or is shared outside your team. | A form that collects email addresses; a tool connected to your CRM. | Everything in Tier 1, **plus** the [pre-launch security check](../procedures/PRO-02-pre-launch-security-check.md) signed off by a named technical reviewer. |
-| **3 Critical** | Production systems, customer-facing products, payments, or anything the business depends on. | A public app, a checkout flow, infrastructure changes. | Everything in Tier 2, **plus** an engineering owner who approves every release. Non-technical builders may prototype, but engineering ships. |
+| **0 Sandbox** | Private, isolated experiment with invented data and no higher risks. | A reading list made with invented titles. | Checklist A before starting and B as you work. Reclassify before sharing. |
+| **1 Internal** | Ordinary work for one person or one team with none of the higher risks. | A local sorter for public route codes. | Checklists A to C. Register the project and tell your manager. |
+| **2 Sensitive** | Private, customer or financial data, logins, messages to others, outside users or public internet access. | A public booking form that takes names. | Tier 1 plus a named technical reviewer before building, signed checks for this version, a successful rehearsal and working alerts. |
+| **3 Critical** | Payments, paid access, infrastructure or essential operations that cannot wait. | Add deposits to that form, or run a dispatch list without which the vans cannot leave. | Tier 2 plus an engineering owner who checks the rehearsal and the named alert recipient and approves every release. |
 
-Record the tier in the project's `README` or in the [project register](#rt-5-keep-a-project-register).
+Count uncertainty as yes and choose the highest applicable tier. A public address alone means at least Tier 2. A single essential operation is enough for Tier 3. Check again after a change. Record the tier in the project's `README` or in the [project register](#rt-5-keep-a-project-register).
 
 ## RT-2 Reviewers by tier
 
-- **Tier 0–1:** self-review using the checklists.
-- **Tier 2:** a named technical reviewer (someone who can read code) signs off before anyone outside the team uses it.
-- **Tier 3:** an engineering owner approves each release. AI agents never get direct access to production. *(VC-12)*
+- **Tier 0–1.** Self-review. A Tier 0 project stays private.
+- **Tiers 2 and 3.** Agree on a named reviewer before building. They sign the [pre-launch check](../procedures/PRO-02-pre-launch-security-check.md) for this version. A fail, unknown answer or missing approval holds the release. Each N/A needs a reason.
+- **Tier 3.** The [engineering owner approves and directs every release](../sample-policies/forms/Release-record.md). They check the rehearsal and who received the test alert. The AI never accesses the live system.
 
 ## RT-3 Approved tools and modes
 
 - Use only AI coding tools on the organization's approved list (see [POL-07](POL-07-platforms.md)).
 - **Auto-approve modes are forbidden outside Tier 0.** These go by names like "Turbo", "YOLO", "auto-run", "bypass permissions", or "dangerously skip permissions". They let the AI run commands without asking you. *(VC-09, VC-10)*
-- Organizations using Claude Code should deploy the [guardrail settings](../guardrails/) as managed settings, so this is enforced rather than just requested.
+- A reviewer may clear specific harmless actions such as listing filenames in the practice folder. Keep approval on for destructive actions. [Example settings](../guardrails/) require review. The hook is untested.
 
 ## RT-4 Training before use
 

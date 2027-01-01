@@ -24,11 +24,11 @@ Help the builder decide, honestly, whether their project is ready for other peop
 
 4. **Tier 2–3:** tell the user a technical reviewer must complete `procedures/PRO-02` and sign off. Offer to run the `vibe-security-review` skill to prepare findings for the reviewer.
 
-5. **Tier 3:** remind them that an engineering owner approves the release, and that AI tools don't deploy to production directly.
+5. **Tier 3:** remind them that an engineering owner must approve this exact version after checking the rollback rehearsal and the named alert recipient, and that AI tools don't deploy to production directly.
 
 6. **Give a verdict:**
-   - ✅ **Ready** (every item passed for this tier)
-   - ⚠️ **Ready after fixes** (list the fixes, smallest first)
+   - ✅ **Ready** (every applicable item passed for this version, each N/A is explained and all required human approvals are documented)
+   - ⚠️ **Hold for fixes or missing evidence** (list the fixes, smallest first)
    - ❌ **Not ready** (explain the blocking risks in plain words)
 
 ## Rules
@@ -36,3 +36,5 @@ Help the builder decide, honestly, whether their project is ready for other peop
 - Never deploy, publish, or change who can see the app yourself as part of this skill.
 - Never run tests or scanners without the user's explicit OK.
 - If the user wants to launch anyway with failures, record which items failed and recommend they get written acceptance from their manager or security contact.
+
+Use the highest applicable tier. A public booking form collecting names is Tier 2 and accepting deposits makes it Tier 3. Tiers 2 and 3 require evidence of successful recovery where applicable, a rollback rehearsal and a named alert recipient. Tier 0 remains private. Missing evidence or approval blocks release. Never grant approval yourself.

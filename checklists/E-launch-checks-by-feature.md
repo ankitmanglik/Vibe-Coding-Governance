@@ -16,7 +16,7 @@ Tick every feature your app has. Then do the items listed next to each ticked fe
 | 💳 **Payments** | It charges money, has paid plans, discounts, or subscriptions. | 29, 30, 31, 32, 46 |
 | 👤 **Personal data** | It stores names, emails, phone numbers, addresses, health, or customer details. | 33, 35, 36 |
 | 🤖 **AI features** | Your app itself talks to an AI model (a chatbot, "summarize this", AI-written replies). | 21, 25, 26, 28, 42 |
-| 📎 **Uploads & links** | Users can upload files (photos, PDFs) or paste a web link that the app opens or imports. | 17, 22, 23, 33, 37 |
+| 📎 **Uploads & links** | Users can upload files (photos, PDFs) or paste a web link that the app opens or imports. | 17, 22, 23, 33, 37, 38 |
 | ⏰ **Automations** | Things happen on their own: scheduled jobs, automatic emails, background tasks, connections to other services. | 28, 42, 48 |
 | 🚀 **Real launch** | It's Tier 2 or 3 (see [Checklist A](A-before-you-start.md)), or you expect lots of users. | 43, 49, 50 |
 
@@ -51,7 +51,7 @@ Each item below says who can do it:
 | # | Applies if | Check | Who |
 |---|---|---|---|
 | 13 | 🔑 | **Sign up works for a brand-new person.** Sign up with an email address you've never used on the app (for example a free Gmail). The welcome or confirmation email arrives and its link works. | 🙋 |
-| 14 | 🔑 | **Password reset works, and old links don't.** Reset your password. Then try the same reset link again, and try a link that's a day old. Both should be refused. | 🙋 |
+| 14 | 🔑 | **Password reset works.** Use the test inbox. Confirm that a used link and one past its expiry time both fail. | 🙋 |
 | 15 | 🔑 | **Logging out really logs you out.** Log out, then press the browser's Back button. You should not see private pages. If an admin removes someone's access, that person is locked out straight away. | 🙋 |
 | 16 | 🔑 | **The server checks who you are on every private request**, not just the screen. *Ask the AI: "List every private page and data request. For each, show me the line where the server checks the user is logged in and allowed."* | 🧑‍💻 |
 | 17 | 🔑 📎 | **Nobody can see someone else's records or files.** This is the "neighbour test" in Checklist C. Also try it with file links: copy the link to one of user A's uploaded files and open it as user B or logged out. | 🙋 🧑‍💻 |
@@ -63,7 +63,7 @@ Each item below says who can do it:
 |---|---|---|---|
 | 19 | 🌐 | **No secret keys are exposed.** Covered by the "Are secrets hidden?" section of Checklist C. If a key was ever exposed, **replace it** ([PRO-04](../procedures/PRO-04-leaked-key-response.md)); deleting it is not enough. | 🙋 🧑‍💻 |
 | 20 | 🗄️ | **Database searches can't be hijacked by what people type.** *Ask the AI: "Do any database queries build SQL by joining text from users? They should all use parameterized queries."* | 🧑‍💻 |
-| 21 | 🤖 🗄️ | **Text typed by users, or written by your app's AI, is shown as plain text.** Type `<b>hello</b>` into a form or chat box. If it shows up **bold**, the app is running what people type: a security hole. | 🙋 🧑‍💻 |
+| 21 | 🤖 🗄️ | **Plain text stays plain.** Check saved entries and any generated text against the intended display. Report unexpected formatting. A reviewer checks how the app handles content. Formatting alone cannot establish whether code ran. | 🙋 🧑‍💻 |
 | 22 | 📎 | **Uploads are limited.** Only the file types you expect (for example images), a maximum size, and nothing runs when uploaded. Try uploading a huge file and a file with the wrong type: both should be refused politely. | 🙋 🧑‍💻 |
 | 23 | 📎 | **"Import from a link" can't be pointed at private places.** *Ask the AI: "If a user pastes a link, could they make the server open an internal address (like localhost or 169.254.169.254)? Show me what blocks it."* | 🧑‍💻 |
 | 24 | 🌐 | **Borrowed code (packages) has no known security holes.** *Ask the AI: "Check our packages for known vulnerabilities and tell me which need updating."* (Say yes only after you see what it will run.) | 🧑‍💻 |
@@ -90,7 +90,7 @@ Each item below says who can do it:
 | 35 | 👤 | **Logs don't record secrets or personal details.** *Ask the AI: "Do we log passwords, keys, card details, or personal data anywhere? Show me."* | 🧑‍💻 |
 | 36 | 👤 | **You've decided how long you keep data, and how to delete it.** Write it down. If someone asks you to delete their account, can you remove their records **and** their files? | 🙋 |
 | 37 | 🗄️ 📎 | **Database and uploaded files are both backed up.** They're usually stored in different places, so check each one has its own backup. | 🧑‍💻 |
-| 38 | 🗄️ | **We successfully restored a backup** into an isolated, protected copy, checked the newest expected record and opened a sample of the restored files. | 🧑‍💻 |
+| 38 | 🗄️ 📎 | **We successfully restored a backup** into an isolated, protected copy, checked the newest expected record and opened a sample of any restored files. Record the result and date. | 🧑‍💻 |
 
 ### Works under real use
 
@@ -119,11 +119,11 @@ Each item below says who can do it:
 | # | Applies if | Check | Who |
 |---|---|---|---|
 | 45 | 🗄️ | **Practice and live versions use different keys and databases.** Already a rule ([POL-03](../policies/POL-03-environments-and-backups.md)): check it's really true. | 🧑‍💻 |
-| 46 | 🔑 💳 | **The live app points at live addresses.** Click links in emails sent from the live app (sign-up, password reset, receipts): they must go to your real web address, not "localhost" or a test address. Payment and login settings use the live app's address. | 🙋 🧑‍💻 |
+| 46 | 🔑 💳 | **The authorised release owner verified live destinations separately.** Login, reset, receipt and payment settings point to the intended live app. Keep practice mail in the test inbox with real delivery off. | 🧑‍💻 |
 | 47 | 🌐 | **The connection is secure.** The address starts with `https://` and the browser shows a padlock. A reviewer also checks cookie and security-header settings. | 🙋 🧑‍💻 |
 | 48 | ⏰ | **Automatic jobs can't be triggered by strangers**, and if one fails it is retried or someone is told. | 🧑‍💻 |
-| 49 | 🚀 | **You'll find out when it breaks.** Error tracking and an uptime check are set up, and alerts go to a person who will read them. | 🧑‍💻 |
-| 50 | 🚀 | **You've practised going back to the previous version**, including what happens to the database and settings. | 🧑‍💻 |
+| 49 | 🚀 | **A test alert reached the named person.** Check error reporting and availability monitoring. Record who received the alert and when. | 🧑‍💻 |
+| 50 | 🚀 | **We successfully rehearsed going back to the previous version.** Check the records, files and settings as well. Keep dated evidence with the release record. | 🧑‍💻 |
 
 ## Where these live in the rest of the toolkit
 

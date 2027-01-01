@@ -11,7 +11,7 @@ If you’ve made something with AI and someone’s asked for the link, start wit
 
 ## Why this exists
 
-I wanted to know what I’d have to check before I sent somebody the link. The [29 reports, studies and discussions](incidents/TRACEABILITY.md) turn up six related problems. Some are personal accounts, others are research or company responses. VC-08 was another account of VC-08.
+I wanted to know what I’d have to check before I sent somebody the link. The [29 reports, studies and discussions](incidents/TRACEABILITY.md) turn up six related problems. Some are personal accounts. Others are research or company responses. We counted the two accounts of the PocketOS incident once. Look for VC-08 if you remember it as VC-13.
 
 | Theme | What I’d ask |
 |---|---|
@@ -43,7 +43,8 @@ A form that takes names needs a signed technical review. If it starts taking dep
 ## What's inside
 
 ```
-sample-policies/ Ready-to-adopt master policy, forms, adoption guide, ISO 27001 / SOC 2 mapping
+first-build/    A reading list you can build, break and restore offline
+sample-policies/ Editable master policy, release record, forms and ISO 27001 / SOC 2 mapping
 policies/       Org rules, each control with an ID (e.g. EB-2) and the incidents behind it
   POL-01 Risk tiers and roles          POL-05 Cost and automation limits
   POL-02 Access and secrets            POL-06 Verifying AI output

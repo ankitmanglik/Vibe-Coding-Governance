@@ -25,7 +25,7 @@ For **Tier 2 and 3** projects, your technical reviewer must also complete the [f
 - [ ] **Free Lunch.** In test mode, an ordinary user could not use a restricted feature or change a protected price or payout. *(E-29)*
 - [ ] 💳 **The "unhappy payment test".** In the payment provider's test mode, try a card that fails, a cancellation, and a refund. Access changes correctly each time. *(E-32)*
 - [ ] 🔑 💳 The authorised release owner checked the destination of live links separately. The practice copy cannot send mail to customers. *(E-46)*
-- [ ] **The "bold test".** Type `<b>hello</b>` into a form or chat box. If it appears **bold**, the app is running what people type. Tell your reviewer. *(E-21)*
+- [ ] **Plain text.** Where a field should show exactly what you typed, compare your entry with the saved result. If unexpected formatting appears, ask the reviewer to check how it is displayed. *(E-21)*
 - [ ] 📎 **The "wrong file test".** Try uploading a huge file and a file of the wrong type. Both are refused politely. *(E-22)*
 - [ ] 🤖 **The "nosy AI test".** Logged in as B, ask the app's AI to show you A's data or do an admin task. It refuses. *(E-25)*
 - [ ] 🔑 **The "two devices test".** Log in as A on one device and B on another. B never sees A's name or data, even briefly. *(E-34)*

@@ -31,7 +31,7 @@ And:
 
 - [ ] **One change at a time.** Ask → check it works → save a checkpoint → next.
 - [ ] **When the AI says "done" or "fixed", I checked it myself.**
-  *Why: AIs have said "no issues" about code that was sending thousands of emails. (VC-28)*
+  *Why: One builder reported that the AI saw no problem with a welcome email sent 1,832 times. (VC-28)*
 - [ ] **If the same problem comes back three times, I stop and ask a person.**
 
 ## At the end

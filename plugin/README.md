@@ -1,6 +1,6 @@
 # Vibe Coding Governance
 
-Four Claude skills that keep you safe when you build software with AI and don't read the code yourself. Every rule comes from a real, public incident: deleted databases, leaked keys, apps that let strangers see other people's data, and runaway costs.
+Four Claude skills for people building software with AI who don’t read code. The advice draws on [public reports, research and discussions](../incidents/TRACEABILITY.md). You and your reviewer still need to check the results.
 
 ## The skills
 

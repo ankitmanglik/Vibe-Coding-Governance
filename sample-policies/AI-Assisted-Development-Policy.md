@@ -63,7 +63,7 @@ Before starting, Users **must** classify every AI-Assisted Project into the high
 |---|---|---|
 | **0 Sandbox** | Private, isolated experiment with invented data and no higher risks. | Checklist A before starting and B as you work. Reclassify before sharing. |
 | **1 Internal** | Ordinary work for one person or one team with none of the higher risks. | Checklists A to C. Register the project and tell your manager. |
-| **2 Sensitive** | Private, customer or financial data, logins, messages to others, outside users or public internet access. | Tier 1 plus a named technical reviewer before building, signed checks for this version, a successful rehearsal and working alerts. |
+| **2 Sensitive** | Private, customer or financial data, logins, messages to others, outside users or public internet access, even without a login. | Tier 1 plus a named technical reviewer before building, signed checks for this version, a successful rehearsal and working alerts. |
 | **3 Critical** | Payments, paid access, infrastructure or essential operations that cannot wait. | Tier 2 plus an engineering owner who checks the rehearsal and the named alert recipient and approves every release. |
 
 If unsure, Users **must** choose the higher tier. Users **must** re-classify a project when its use or data changes.
@@ -74,7 +74,7 @@ Tier 2 and 3 projects must have a named Technical Reviewer before development. A
 
 ### 5.3 Project Register [RT-5]
 
-Every Tier 1+ project **must** be recorded in the Project Register with: name, owner, tier, platform and location, data used, reviewer, and last review date. Projects **must** be reviewed [at least annually] and retired projects removed or archived.
+Every Tier 1+ project **must** be recorded in the Project Register with: name, owner, tier, platform and location, data used, reviewer, and last review date. Projects **must** be reviewed [at least every six months] and whenever their purpose, tier or use changes and retired projects removed or archived.
 
 ## 6. Approved AI Tools and platforms [RT-3, PL-1, PL-2, PL-6]
 
@@ -120,7 +120,7 @@ Every Tier 1+ project **must** be recorded in the Project Register with: name, o
 
 8.7 Development, staging, and Production **must** use separate credentials. Backups **must** cover both database records and stored files, and restore tests **must** verify both in an isolated environment.
 
-8.8 Tier 2+ projects **must** have error tracking and alerts, and a rehearsed way to roll back to the previous release.
+8.8 Tier 2 and 3 projects **must** have error tracking, proof that a test alert reached a named person and a successful recovery rehearsal. For a [first launch](../guides/first-launch.md), demonstrate how to withdraw the service and continue the work without it. For later releases, rehearse returning to the previous version. Account for records, files and work in progress.
 
 ## 9. Working with AI output [VO-1 – VO-6, CL-1 – CL-6]
 
@@ -154,19 +154,21 @@ Every Tier 1+ project **must** be recorded in the Project Register with: name, o
 - state-changing requests are protected against CSRF;
 - payment and entitlement checks are enforced on the server;
 - loops and messaging have limits;
-- backups and version history exist;
+- version history and an independent copy exist, records and uploads have been restored and verified where applicable, and the results required by section 8.8 are recorded for the proposed version;
 - incoming data, uploads, and AI output are treated as untrusted;
 - payment notifications are verified and safe to receive twice;
 - AI features inside the app act only with the signed-in user's permissions; and
 - personal data is private in storage, caches, and logs, with a written retention period.
 
-10.2a The checks required depend on the project's features (logins, payments, personal data, AI features, uploads, automations), as listed in [link to Checklist E]. Checks for features the project does not have are recorded as not applicable.
+10.2a Combine the general, feature and tier checks in [Checklist E](../checklists/E-launch-checks-by-feature.md#step-1-which-items-apply-to-me). For local adoption, insert [internal checklist location] here. Record reasons for exclusions. Public pages without logins still require the Tier 2 checks unless a higher tier applies.
+
+10.2b The reviewer uses the isolated proposed version. The authorised release owner verifies live destinations and settings before opening access and returns dated evidence for that version. Keep secrets and private data out of the record. An outstanding confirmation means **Hold**. [A signed review can record a hold](forms/Release-example.md). The reviewer must verify closure before clearance.
 
 10.3 The security check **must** be repeated after any major change, and when a platform announces a security fix that may affect existing projects.
 
 ## 11. Release to Production (Tier 3)
 
-11.1 The Engineering Owner must check the successful rollback rehearsal and the named recipient of the test alert, approve this exact version through [change management process] and direct its release. Use the [release record](forms/Release-record.md).
+11.1 The Engineering Owner must check the successful recovery rehearsal and the named recipient of the test alert, approve this exact version through [change management process] and direct its release. Use the [release record](forms/Release-record.md).
 
 11.2 AI Tools **must not** deploy directly to Production.
 
@@ -211,4 +213,4 @@ Every Tier 1+ project **must** be recorded in the Project Register with: name, o
 
 | Version | Date | Author | Change |
 |---|---|---|---|
-| 1.0 | [date] | [name] | Initial adoption, based on the Vibe Coding Governance Toolkit, handbook edition 4 |
+| 1.0 | [date] | [name] | Initial adoption, based on the Vibe Coding Governance Toolkit, handbook edition 5 |

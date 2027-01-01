@@ -4,7 +4,7 @@ Use only your authorised [practice copy and two test accounts](../guides/practic
 
 For **Tier 2 and 3** projects, your technical reviewer must also complete the [full security check](../procedures/PRO-02-pre-launch-security-check.md). This list is your part.
 
-**First, find out which checks apply to you.** Open [Checklist E, Step 1](E-launch-checks-by-feature.md#step-1-which-items-apply-to-me) and tick the features your app has. Items below marked with a tag (🔑 logins, 💳 payments, 📎 uploads, 🤖 AI features, 👤 personal data) only apply if your app has that feature. Numbers like *(E-13)* point to the matching item in Checklist E.
+**Check the [tier](A-before-you-start.md) again.** A public page counts even if there’s nowhere to sign in. Open [Checklist E, Step 1](E-launch-checks-by-feature.md#step-1-which-items-apply-to-me) and combine Everyone, all your features and any launch checks required by your tier or traffic. Count each item once. Items below marked with a tag (🔑 logins, 💳 payments, 📎 uploads, 🤖 AI features, 👤 personal data) only apply if your app has that feature. Numbers like *(E-13)* point to the matching item in Checklist E.
 
 ## Does it work for a real person?
 
@@ -14,7 +14,7 @@ For **Tier 2 and 3** projects, your technical reviewer must also complete the [f
 - [ ] **It always tells you what's happening:** loading, nothing to show yet, something went wrong, it worked. *(E-3)*
 - [ ] **The "silly inputs test".** Leave boxes empty, type letters in number boxes, paste a huge paragraph. You get a friendly message, not a crash, and what you typed is still there. *(E-5, E-40)*
 - [ ] **The "impatient user test".** Double-click Submit or Pay. Save the same thing in two tabs. Nothing is duplicated or lost. *(E-41)*
-- [ ] **The "keyboard only test".** Using only Tab and Enter, you can reach and use everything, and text is easy to read. *(E-6)*
+- [ ] **The "keyboard only test".** Set the mouse aside. Use Tab and Shift+Tab to move, Space to tick a box, Enter to follow a link and arrow keys where needed. Can you see where you are and finish the job? *(E-6)*
 
 ## Can strangers get in, or get more than they should?
 
@@ -33,7 +33,7 @@ For **Tier 2 and 3** projects, your technical reviewer must also complete the [f
 ## Are secrets hidden?
 
 - [ ] I checked where each service keeps its secrets. Never display a password, key or token value. Check the rules behind any deliberately public key.
-- [ ] **Ask the AI:** "Is any secret key visible in the browser? Show me how you checked."
+- [ ] **Ask the AI:** "Could a secret reach the browser? Explain how you checked. Never show the secret."
 - [ ] **Ask your reviewer** to run a secret scanner (Tier 2+).
 
 ## Can it run away?
@@ -53,7 +53,9 @@ For **Tier 2 and 3** projects, your technical reviewer must also complete the [f
 
 - [ ] **Tier 0.** Nobody else uses it. I’ll take the quiz again before sharing.
 - [ ] **Tier 1 and above.** I’ve finished the applicable checks, registered the project and told my manager.
-- [ ] **Tiers 2 and 3.** The reviewer signed [the check for this version](../procedures/PRO-02-pre-launch-security-check.md). Every applicable check passed. We recorded reasons for the others, rehearsed going back and checked that the alert reached a named person.
+- [ ] **Tiers 2 and 3.** The reviewer signed [the check for this version](../procedures/PRO-02-pre-launch-security-check.md). Every applicable check passed. We recorded reasons for the others, successfully rehearsed recovery and checked that the test alert reached a named person. On a [first launch](../guides/first-launch.md), we practised running the service without the app. On later releases we tried the previous version.
 - [ ] **Tier 3.** The engineering owner checked the rehearsal and alert, approved this exact release and takes charge of it.
+
+Record who will finish each open item and when you’ll check again. A signed report can say **Hold**. See the [completed example](../sample-policies/forms/Release-example.md).
 
 Complete the [release record](../sample-policies/forms/Release-record.md). A booking form taking deposits is Tier 3. A reviewer’s signature alone leaves it on hold.

@@ -12,7 +12,7 @@ Pick the **highest** tier that fits. If you are unsure, pick the higher one.
 |---|---|---|---|
 | **0 Sandbox** | Private, isolated experiment with invented data and no higher risks. | A reading list made with invented titles. | Checklist A before starting and B as you work. Reclassify before sharing. |
 | **1 Internal** | Ordinary work for one person or one team with none of the higher risks. | A local sorter for public route codes. | Checklists A to C. Register the project and tell your manager. |
-| **2 Sensitive** | Private, customer or financial data, logins, messages to others, outside users or public internet access. | A public booking form that takes names. | Tier 1 plus a named technical reviewer before building, signed checks for this version, a successful rehearsal and working alerts. |
+| **2 Sensitive** | Private, customer or financial data, logins, messages to others, outside users or public internet access, even without a login. | A public booking form that takes names. | Tier 1 plus a named technical reviewer before building, signed checks for this version, a successful rehearsal and working alerts. |
 | **3 Critical** | Payments, paid access, infrastructure or essential operations that cannot wait. | Add deposits to that form, or run a dispatch list without which the vans cannot leave. | Tier 2 plus an engineering owner who checks the rehearsal and the named alert recipient and approves every release. |
 
 Count uncertainty as yes and choose the highest applicable tier. A public address alone means at least Tier 2. A single essential operation is enough for Tier 3. Check again after a change. Record the tier in the project's `README` or in the [project register](#rt-5-keep-a-project-register).
@@ -39,7 +39,7 @@ Before building anything above Tier 0, a person must read:
 
 ## RT-5 Keep a project register
 
-Keep one shared list (a spreadsheet is fine) of every vibe-coded project above Tier 0, with: name, owner, tier, where it lives, what data it touches, reviewer, and the date it was last reviewed. A project that nobody remembers is a project nobody secures. *(VC-17, VC-26)*
+Keep one shared list (a spreadsheet is fine) of every vibe-coded project above Tier 0, with: name, owner, tier, where it lives, what data it touches, reviewer, and the date it was last reviewed. Record the next review within six months. Reassess sooner if the use, features or tier change. A project that nobody remembers is a project nobody secures. *(VC-17, VC-26)*
 
 ## Roles
 

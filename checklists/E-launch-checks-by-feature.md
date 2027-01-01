@@ -20,9 +20,9 @@ Tick every feature your app has. Then do the items listed next to each ticked fe
 | ⏰ **Automations** | Things happen on their own: scheduled jobs, automatic emails, background tasks, connections to other services. | 28, 42, 48 |
 | 🚀 **Real launch** | It's Tier 2 or 3 (see [Checklist A](A-before-you-start.md)), or you expect lots of users. | 43, 49, 50 |
 
-**Just a public website** (no logins, nothing saved, no payments)? Do only the 🌐 **Everyone** items. That's 14 checks, most of them clicking around.
+**Just a public page?** A page that anyone can visit is at least Tier 2, even if it has no login. With no other features, take the 14 Everyone items and add 43, 49 and 50 from Real launch. That gives you 17 to consider. Record a reason beside anything that doesn’t apply. If you add a feature, add its row as well.
 
-An item number can appear under more than one tag. Do it once.
+Combine Everyone, every feature that applies and the Real launch row for Tiers 2 and 3 or high traffic. Use the highest applicable tier. Do each item once, even if it appears in several rows.
 
 ## Step 2: Who does each check?
 
@@ -44,7 +44,7 @@ Each item below says who can do it:
 | 3 | 🌐 | **Always tells you what's happening.** While loading, it shows it's loading. With nothing to show, it says so ("No orders yet"). When something fails, it says what went wrong. When something works, it confirms it. | 🙋 |
 | 4 | 🌐 | **Every button and link works.** Click every one. None do nothing, go to a blank page, or show "404". | 🙋 |
 | 5 | 🌐 | **Forms keep what you typed after a mistake.** Fill in a long form, make one field wrong, submit. You should only need to fix that field, not retype everything. | 🙋 |
-| 6 | 🌐 | **Usable by everyone.** Text is easy to read against its background. You can use the whole app with just the keyboard (Tab and Enter). Every form box has a label. You can see which box is selected. | 🙋 |
+| 6 | 🌐 | **Usable by everyone.** Text is easy to read against its background. You can finish without a mouse. Try Tab and Shift+Tab to move, Enter for a link, Space for a checkbox and arrows for a group of options. Every form box has a label. You can see which box is selected. | 🙋 |
 
 ### Logging in *(details in [Checklist C](C-before-you-share.md))*
 
@@ -120,10 +120,10 @@ Each item below says who can do it:
 |---|---|---|---|
 | 45 | 🗄️ | **Practice and live versions use different keys and databases.** Already a rule ([POL-03](../policies/POL-03-environments-and-backups.md)): check it's really true. | 🧑‍💻 |
 | 46 | 🔑 💳 | **The authorised release owner verified live destinations separately.** Login, reset, receipt and payment settings point to the intended live app. Keep practice mail in the test inbox with real delivery off. | 🧑‍💻 |
-| 47 | 🌐 | **The connection is secure.** The address starts with `https://` and the browser shows a padlock. A reviewer also checks cookie and security-header settings. | 🙋 🧑‍💻 |
+| 47 | 🌐 | **The app uses HTTPS.** The address begins with `https://`. Report any browser warning. The reviewer checks connection, cookie and security settings. | 🙋 🧑‍💻 |
 | 48 | ⏰ | **Automatic jobs can't be triggered by strangers**, and if one fails it is retried or someone is told. | 🧑‍💻 |
 | 49 | 🚀 | **A test alert reached the named person.** Check error reporting and availability monitoring. Record who received the alert and when. | 🧑‍💻 |
-| 50 | 🚀 | **We successfully rehearsed going back to the previous version.** Check the records, files and settings as well. Keep dated evidence with the release record. | 🧑‍💻 |
+| 50 | 🚀 | **We rehearsed recovery successfully.** On the [first launch](../guides/first-launch.md), switch off the practice app and carry on by the agreed alternative. After that, try the previous version. Check records, files and settings as applicable. Record who did what, the date and the result. | 🧑‍💻 |
 
 ## Where these live in the rest of the toolkit
 

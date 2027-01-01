@@ -1,13 +1,13 @@
 # POL-03 Environments, backups, and destructive actions
 
-**Purpose:** Make sure an AI mistake can always be undone.
+**Purpose:** Keep a way to recover and check that it works before you need it.
 
 **Plain-English background:**
 - **Git** is an "undo history" for your whole project. Each save point is called a *commit*.
 - **Development (dev)** is a practice copy where mistakes are fine. **Production (prod)** is the real thing that real people use.
 - A **destructive action** is anything that deletes, overwrites, or resets data or files.
 
-In the incident log, eight separate failures were the AI deleting something with no way back. *(T1)*
+Some of the [accounts of lost work](../incidents/TRACEABILITY.md) end in recovery. Others end with somebody starting again. Find out which copies you could actually use.
 
 ## EB-1 Git from minute one
 
@@ -34,7 +34,7 @@ In the incident log, eight separate failures were the AI deleting something with
 
 - The AI must ask, and a person must say yes, before: deleting or moving files in bulk, deleting databases or tables, resetting Git history, force-pushing, running infrastructure teardown commands, or sending messages in bulk. *(VC-01, VC-07, VC-08, VC-09, VC-10, VC-14)*
 - Confirmations must show **exactly what will be affected**, not just "OK to proceed?".
-- In Claude Code, this is enforced by the [guardrail settings and hook](../guardrails/).
+- The optional [guardrail settings and hook](../guardrails/) need separate assessment and testing before use. Keep the human approval step.
 
 ## EB-5 A code freeze means the AI has no write access
 
@@ -46,5 +46,5 @@ In the incident log, eight separate failures were the AI deleting something with
 
 ## EB-7 Know when it breaks, and how to go back (Tier 2 and 3)
 
-- Error tracking, uptime checks, and alerts go to a named person. *(E-49)*
-- Rolling back to the previous release has been rehearsed, including whether the database and settings still work with the older version. *(E-50)*
+- Set up error tracking and availability checks. Record the name and time when the test alert reaches the person on duty. *(E-49)*
+- Rehearse carrying on without the app at [first launch](../guides/first-launch.md). On an update, rehearse going back to the earlier release. Check the records, files, settings and work in progress. Record the date and successful result. *(E-50)*

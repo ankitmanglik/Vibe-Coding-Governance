@@ -47,7 +47,7 @@ Testing only as yourself misses what a stranger or another user can see. *(VC-16
 
 ## SR-7 Feature checks match what the app does
 
-- Before launch, the builder lists the app's features (logins, payments, personal data, AI features, uploads, automations) using [Checklist E](../checklists/E-launch-checks-by-feature.md#step-1-which-items-apply-to-me). Every check tagged with one of those features must pass; checks for features the app doesn't have are recorded as N/A.
+- Before launch, the builder lists the app's features (logins, payments, personal data, AI features, uploads, automations) using [Checklist E](../checklists/E-launch-checks-by-feature.md#step-1-which-items-apply-to-me). Combine Everyone, the features and the launch row for Tiers 2 and 3 or high traffic. Public access alone is Tier 2. Every applicable item must pass. Record a reason for each exclusion.
 - A new feature added after launch (for example, adding payments to a free app) triggers the checks for that feature before it goes live.
 
 ## SR-8 Treat everything users send as untrusted

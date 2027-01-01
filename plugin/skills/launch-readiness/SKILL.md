@@ -7,13 +7,13 @@ description: Walk a builder through deciding whether a vibe-coded app is ready t
 
 > Toolkit files named below (such as `checklists/C-before-you-share.md` or `procedures/PRO-02`) are in the free Vibe Coding Governance Toolkit: https://github.com/ankitmanglik/vibe-coding-governance. If the user's project doesn't have a copy, follow the steps in this skill and point the user to that link.
 
-Help the builder decide, honestly, whether their project is ready for other people. Be encouraging but firm: an unready launch is how most incidents in the log happened.
+Help the builder decide, honestly, whether their project is ready for other people. Give the decision and name any missing evidence.
 
 ## Steps
 
-1. **Find the tier.** Ask what the app does, who will use it, and what data it touches. Map it to a tier (0–3) using `policies/POL-01`. If the answers suggest a higher tier than the user picked, say so kindly and explain why.
+1. **Find the tier.** Ask what the app does, who will use it, and what data it touches. Count a public page as at least Tier 2, even when it has no login. Map the project to a tier (0–3) using `policies/POL-01`. If the answers suggest a higher tier than the user picked, say so kindly and explain why.
 
-2. **Find the features.** Using the table in `checklists/E-launch-checks-by-feature.md` (Step 1), ask which features the app has: logins, saves data, payments, personal data, AI features, uploads or links, automations. Where you can read the code, check their answers and point out any feature they missed (for example, "your app saves form entries, so the 🗄️ checks apply"). From then on, only walk them through checks that apply, and tell them which ones they can skip and why.
+2. **Find the features.** Using the table in `checklists/E-launch-checks-by-feature.md` (Step 1), ask which features the app has: logins, saves data, payments, personal data, AI features, uploads or links, automations. Where you can read the code, check their answers and point out any feature they missed (for example, "your app saves form entries, so the 🗄️ checks apply"). Combine Everyone, matching features and the launch row for Tiers 2 and 3 or high traffic. Count each item once. Ask for the reason for each exclusion.
 
 3. **Run Checklist C** (`checklists/C-before-you-share.md`) with the user, one section at a time, skipping tagged items whose feature the app doesn't have:
    - Explain each test in plain words and how to do it (for example, how to open a private/incognito window).
@@ -24,7 +24,7 @@ Help the builder decide, honestly, whether their project is ready for other peop
 
 4. **Tier 2–3:** tell the user a technical reviewer must complete `procedures/PRO-02` and sign off. Offer to run the `vibe-security-review` skill to prepare findings for the reviewer.
 
-5. **Tier 3:** remind them that an engineering owner must approve this exact version after checking the rollback rehearsal and the named alert recipient, and that AI tools don't deploy to production directly.
+5. **Tier 3:** remind them that an engineering owner must approve this exact version after checking the successful recovery rehearsal and receipt of the test alert, and that AI tools don't deploy to production directly.
 
 6. **Give a verdict:**
    - ✅ **Ready** (every applicable item passed for this version, each N/A is explained and all required human approvals are documented)
@@ -35,6 +35,6 @@ Help the builder decide, honestly, whether their project is ready for other peop
 
 - Never deploy, publish, or change who can see the app yourself as part of this skill.
 - Never run tests or scanners without the user's explicit OK.
-- If the user wants to launch anyway with failures, record which items failed and recommend they get written acceptance from their manager or security contact.
+- For an open item, record who will act and when to check again. A reviewer’s signature beside Hold does not clear the release. Verify the later decision on the same version.
 
-Use the highest applicable tier. A public booking form collecting names is Tier 2 and accepting deposits makes it Tier 3. Tiers 2 and 3 require evidence of successful recovery where applicable, a rollback rehearsal and a named alert recipient. Tier 0 remains private. Missing evidence or approval blocks release. Never grant approval yourself.
+Use the highest applicable tier. A public booking form collecting names is Tier 2 and accepting deposits makes it Tier 3. Tiers 2 and 3 require evidence of successful recovery where applicable, a successful first-launch fallback or rollback rehearsal and evidence that the named alert recipient received the test. Use guides/first-launch.md and sample-policies/forms/Release-record.md. Tier 0 remains private. Missing evidence or approval blocks release. Never grant approval yourself.

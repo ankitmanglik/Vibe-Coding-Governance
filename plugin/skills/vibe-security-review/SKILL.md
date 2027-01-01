@@ -18,7 +18,7 @@ Produce findings that a technical reviewer can verify and a non-technical builde
 
 ## What to check
 
-First, work out which features the app has (logins, saves data, payments, personal data, AI features, uploads or URL fetching, scheduled jobs). Mark checks for missing features **N/A**, naming the missing feature. The full feature map is in `checklists/E-launch-checks-by-feature.md`.
+First, work out which features the app has (logins, saves data, payments, personal data, AI features, uploads or URL fetching, scheduled jobs). Mark checks for missing features **N/A**, naming the missing feature. Include the general and tier checks as well. Public access alone is at least Tier 2. Request the reviewer’s evidence for the first-launch alternative or return to a previous version and for test alert receipt. Live settings are verified separately by the authorised release owner. Never connect to production. The full feature map is in `checklists/E-launch-checks-by-feature.md`.
 
 Work through each area. For each item record **Pass / Fail / Not verified / N/A**, with evidence (file and line, or the reason).
 

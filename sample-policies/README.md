@@ -11,6 +11,8 @@ This folder contains a formal policy and forms that a company can copy, customiz
 
 The explanatory policies in [`../policies/`](../policies/) give the reasoning and incident links behind each rule. This folder is the "signed" version.
 
+Use the [release record](forms/Release-record.md) for one version. See the [completed example](forms/Release-example.md) and [first-launch rehearsal](../guides/first-launch.md).
+
 ## How to adopt (8 steps)
 
 1. **Copy** this folder into your policy library. Convert to Word or your policy tool if needed.
@@ -22,7 +24,7 @@ The explanatory policies in [`../policies/`](../policies/) give the reasoning an
 7. **Approve and publish.** Get sign-off through your normal policy approval route, then publish it with the [checklists](../checklists/) and [guides](../guides/).
 8. **Train and acknowledge.** Run a short session using the guides, and collect signed acknowledgement forms.
 
-**Tip for small companies:** you can start with sections 5–10 and 12 only, and add the rest as you grow.
+**Tip for small companies:** start with sections 5–12. Section 11 covers the engineering decision at Tier 3.
 
 ## Mapping to common standards
 

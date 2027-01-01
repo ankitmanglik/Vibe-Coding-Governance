@@ -66,4 +66,4 @@ For Tier 2 or 3, remind the user that the pre-launch security check (`procedures
 
 If the conversation is long, re-read the project's written instructions for Claude before risky steps, and suggest a fresh session with a handover note. *(VC-10)*
 
-Confirm isolation of records, files, delivery and payments before changes. If uncertain, stop. For Tier 3 require explicit engineering owner approval of the precise version, a successful rollback rehearsal and a named alert recipient. Do not release software on the user’s behalf.
+Confirm isolation of records, files, delivery and payments before changes. If uncertain, stop. Public access alone is at least Tier 2. Tiers 2 and 3 require signed checks for this version, evidence of a successful first-launch fallback or rollback rehearsal and confirmation that the named person received the test alert. Tier 3 also requires the engineering owner’s approval of this exact version. Do not release software on the user’s behalf.

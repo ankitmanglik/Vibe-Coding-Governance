@@ -1,13 +1,13 @@
 # Vibe Coding Governance Toolkit
 
-**Companion to Who Checked It? — The Vibe Coding Handbook, version 4**
+**Companion to Who Checked It? — The Vibe Coding Handbook, version 5**
 1 January 2027
 
 If you’ve made something with AI and someone’s asked for the link, start with [Checklist C](checklists/C-before-you-share.md). If you’ve only got an idea, give yourself ten minutes with [Your First Safe Build](first-build/README.md). It’s a reading list. You’ll break it on purpose.
 
 **Something going wrong now?** [Stop the damage and raise the alarm](checklists/D-something-went-wrong.md). For an exposed password or secret key, [disable it immediately](procedures/PRO-04-leaked-key-response.md).
 
-[Before you build](checklists/A-before-you-start.md) / [Is the practice copy separate?](guides/practice-copy.md) / [Release record](sample-policies/forms/Release-record.md) / [Source register](incidents/incidents.csv)
+[Before you build](checklists/A-before-you-start.md) / [Is the practice copy separate?](guides/practice-copy.md) / [Release record](sample-policies/forms/Release-record.md) / [Worked decision](sample-policies/forms/Release-example.md) / [First launch](guides/first-launch.md) / [Source register](incidents/incidents.csv)
 
 ## Why this exists
 
@@ -101,7 +101,7 @@ The skills then show up as `vibe-coding-governance:safe-vibe-coding`, `vibe-codi
 
 ## Status
 
-Handbook edition 4. The optional guardrail hook remains untested. Ask a reviewer to assess it in an isolated sandbox before considering use. The handbook edition number is separate from plugin versions.
+Handbook edition 5. The optional guardrail hook remains untested. Ask a reviewer to assess it in an isolated sandbox before considering use. The handbook edition number is separate from plugin versions.
 
 ## Contributing
 

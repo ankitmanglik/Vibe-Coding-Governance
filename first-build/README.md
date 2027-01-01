@@ -6,7 +6,7 @@ Here’s a small job for this evening. Make a reading list. Break it. Get it bac
 
 ## Give the computer a small job
 
-Use a chat that can only reply in words, if you have one. Give it no access to files or accounts. Try this.
+The workshop makes the page. An AI chat is optional. Its one job is to put the three titles in order. Use a chat that can only reply in words, if you have one. Give it no access to files or accounts. Try this.
 
 > Put these three invented titles on separate lines, in this order. The Bus to Puddle End, A Very Small Lighthouse, The Missing Teacup. Just the titles. No numbers, no code, no files.
 
@@ -14,7 +14,7 @@ Did it get all three right? Paste the three lines into the box. If you haven’t
 
 1. Choose **Build my list**. Count the titles, then tick the middle book. Does it say “1 of 3 read”? Untick it. Choose **Save point**.
 2. In the box change the second title to **Two Very Small Lighthouses**. Build again. Check the first and last titles as well. If all three are right, choose **Save point** again.
-3. Delete the last title from the box and build again. Tick the middle book. It works beautifully. You’ve also lost a book. Don’t save.
+3. Delete the last title from the box and build again. Tick the lighthouses. They’re at the bottom now. “1 of 2 read.” The arithmetic’s faultless. What’s missing? Leave the save point alone.
 4. Choose **Go back**. You want the teacup back and both lighthouses still there. Tick the middle book. Count again.
 5. Choose **Save my page**. Open **my-reading-list.html** from your downloads. Try the tick boxes on your own page.
 

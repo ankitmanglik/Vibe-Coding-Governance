@@ -12,15 +12,15 @@ You can do this on paper. If you have a blank page, start here.
 | First description that fits | What I do |
 |---|---|
 | **Tier 3. Critical** — takes or moves money, grants paid access, controls infrastructure or does essential work that can’t wait | All Tier 2 requirements. Name the engineering owner before release. They approve every release and take charge of it. |
-| **Tier 2. Sensitive** — personal, customer, confidential or financial information, logins, messages to other people, use outside my team or public internet access | All Tier 1 requirements. Agree on a technical reviewer before building. Require their sign-off for this version. |
+| **Tier 2. Sensitive** — personal, customer, confidential or financial information, logins, messages to other people, use outside my team or public internet access, even without a login | All Tier 1 requirements. Agree on a technical reviewer before building. Require their sign-off for this version. |
 | **Tier 1. Internal** — ordinary work for me or one team, with none of the higher risks | Register it, tell my manager and complete A to C. |
 | **Tier 0. Sandbox** — private isolated experiment, invented data, nothing shared and none of the higher risks | Use A and B. Check the tier again before anything changes. |
 
 A booking form that collects names is Tier 2. Add deposits and it’s Tier 3. If the vans can’t leave without your dispatch list, that’s Tier 3 even if only you use it.
 
-- [ ] Above Tier 0 I’ve told my manager and added the project to the register.
+- [ ] Above Tier 0 I’ve told my manager, registered the project and set the next review within six months.
 - [ ] At Tier 2 or 3 a named technical reviewer has agreed to help. If I haven’t found one, I can still sketch the screens and write my brief.
-- [ ] I’ve marked the features that apply in [Checklist E](E-launch-checks-by-feature.md).
+- [ ] I’ve marked the general, feature and tier checks that apply in [Checklist E](E-launch-checks-by-feature.md).
 
 ## Before the tool makes changes
 

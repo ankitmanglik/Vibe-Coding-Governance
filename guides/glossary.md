@@ -29,16 +29,19 @@
 | **Package / library** | Ready-made code your project borrows. Some AI-suggested packages are fake. |
 | **Production / prod** | The real, live version that real people use. |
 | **Rate limit** | A cap on how often something can happen (for example, 5 login attempts per minute). |
+| **Release** | The version you let people use. Give it a name or number so you can tell which version was checked. |
 | **Repository / repo** | The folder holding all your project's files and history. |
 | **Retention** | How long you keep data before deleting it. |
 | **RLS (Row Level Security)** | A database setting that shows each person only their own rows of data. |
-| **Rollback** | Going back to the previous version of your app after a bad release. |
+| **Rollback** | Returning to a working version of the app. Records may need a separate restore. On a [first launch](first-launch.md), practise how you will carry on without the app. |
 | **Security headers** | Settings your web server sends that tell browsers to apply extra protections. A reviewer sets these. |
 | **Server / back end** | The part of an app that runs on a computer you control, out of sight of users. Security checks belong here. |
+| **Sign-off** | A dated decision naming the person who checked a particular version, the evidence and the result. A signed review can still say “Hold”. |
 | **Skill (Claude)** | A packaged set of instructions that teaches Claude how to do a specific job. |
 | **Staging** | A copy of the live app, with practice data, used for a final check before changes go live. |
 | **Storage bucket** | An online folder where an app keeps uploaded files. It should be private unless the files are meant for everyone. |
 | **Terraform** | A tool that creates and destroys cloud infrastructure from files. Powerful and dangerous. |
+| **Test inbox** | A tray that catches practice messages. Real delivery is switched off. You can see the message without sending it to a customer. |
 | **Timeout** | How long the app waits for another service before giving up. |
 | **Vibe coding** | Building software by describing what you want to an AI, often without reading the code it writes. |
 | **Webhook** | A message another service sends to your app automatically, such as "this customer just paid". |

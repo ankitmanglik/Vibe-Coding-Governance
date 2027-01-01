@@ -84,7 +84,7 @@ Every Tier 1+ project **must** be recorded in the Project Register with: name, o
 
 6.3 Users **must not** assume a platform's default settings are secure.
 
-6.4 Approval is required unless a reviewer clears specific low-risk actions. Unrestricted modes are limited to isolated Tier 0 experiments with nothing else in reach. Destructive actions still require approval.
+6.4 Keep automatic approval off at every tier. A reviewer may approve a written list of low-risk actions in advance. Name the action and its scope, for example listing file names in the practice folder. The tool must ask before anything else. Destructive actions always need specific approval, even at Tier 0.
 
 6.5 Third-party apps and scripts that access [Google Workspace / Microsoft 365] data **must** be on the admin allowlist.
 
@@ -98,9 +98,9 @@ Every Tier 1+ project **must** be recorded in the Project Register with: name, o
 
 7.4 AI Tools and AI Agents **must not** be given Production, administrator, owner, or billing credentials.
 
-7.5 Secrets **must not** appear in code that runs in a user's browser or device, except keys designed to be public, and then only with access controls enabled (section 10.2).
+7.5 The application must never send Secrets to a user’s browser or device. Only keys designed for public use may be included in the app delivered to a user, and the access rules behind them must be verified. Section 7.2 covers storage on the development computer.
 
-7.6 Each paid service requires alerts and a hard spending limit or an approved, tested cut-off before use.
+7.6 Before using a paid service, set alerts and a hard spending limit. If the service has no hard limit, agree, approve and test a separate cut-off first. If neither is possible, leave the service out. Prepaid credit alone does not meet this requirement.
 
 7.7 Repositories **must** have secret scanning enabled where the platform supports it.
 
@@ -213,4 +213,4 @@ Every Tier 1+ project **must** be recorded in the Project Register with: name, o
 
 | Version | Date | Author | Change |
 |---|---|---|---|
-| 1.0 | [date] | [name] | Initial adoption, based on the Vibe Coding Governance Toolkit, handbook edition 5 |
+| 1.0 | [date] | [name] | Initial adoption, based on the Vibe Coding Governance Toolkit, handbook edition 6 |

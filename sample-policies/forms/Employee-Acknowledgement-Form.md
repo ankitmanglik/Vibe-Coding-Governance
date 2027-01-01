@@ -8,10 +8,10 @@ By signing, I confirm that:
 - [ ] I have completed [training name].
 - [ ] I will classify every AI-assisted project by risk tier, and choose the higher tier if unsure.
 - [ ] I will never paste passwords, keys, or tokens into an AI tool or write them into code.
-- [ ] I will keep auto-approve modes switched off outside sandbox projects.
+- [ ] I will keep automatic approval off at every tier. Only specific low-risk actions listed and cleared by a reviewer may run without asking me.
 - [ ] I will approve every delete, bulk move, reset, or bulk send only after seeing exactly what it affects.
 - [ ] I will work with test data, not production data.
-- [ ] I will not share a Tier 2 or 3 project outside my team without a completed security check.
+- [ ] Before sharing outside the building team, I will check for a signed pass for this version at Tier 2 or 3 and the engineering owner’s approval at Tier 3.
 - [ ] I will stop the AI tool and report it straight away if it does something unexpected or harmful.
 - [ ] I know who to contact: **[security contact / channel]**.
 

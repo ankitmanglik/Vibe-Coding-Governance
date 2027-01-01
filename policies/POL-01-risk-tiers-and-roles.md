@@ -26,8 +26,8 @@ Count uncertainty as yes and choose the highest applicable tier. A public addres
 ## RT-3 Approved tools and modes
 
 - Use only AI coding tools on the organization's approved list (see [POL-07](POL-07-platforms.md)).
-- **Auto-approve modes are forbidden outside Tier 0.** These go by names like "Turbo", "YOLO", "auto-run", "bypass permissions", or "dangerously skip permissions". They let the AI run commands without asking you. *(VC-09, VC-10)*
-- A reviewer may clear specific harmless actions such as listing filenames in the practice folder. Keep approval on for destructive actions. [Example settings](../guardrails/) require review. The hook is untested.
+- **Keep automatic approval off at every tier.** If the tool cannot wait for permission, use it for discussion only, without access to the project. *(VC-09, VC-10)*
+- Only a reviewer can clear specific low-risk actions in advance. Write down each action and where it may run, for example listing file names in the practice folder. Everything else needs permission first. Destructive actions always need approval, even at Tier 0. Have [example settings](../guardrails/) reviewed. The hook is untested.
 
 ## RT-4 Training before use
 

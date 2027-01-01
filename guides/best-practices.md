@@ -1,6 +1,6 @@
 # Vibe coding best practices
 
-Twelve habits drawn from the [incident log](../incidents/TRACEABILITY.md). Each one exists because someone learned it the hard way.
+Twelve habits from the [source notes](../incidents/TRACEABILITY.md). Before you let the tool change anything, do the first two parts of [Checklist A](../checklists/A-before-you-start.md).
 
 ## Protect your work
 
@@ -12,7 +12,7 @@ Twelve habits drawn from the [incident log](../incidents/TRACEABILITY.md). Each 
 
 4. **Never paste a key into the chat or the code.** Use your platform's secret settings. If one leaks, replace it at once. *(VC-15, VC-21)*
 5. **Give the AI the smallest key possible.** Read-only if you can, one project only, never an admin or production key. *(VC-08)*
-6. **Limit spending.** Use alerts plus a hard cap or an approved, tested cut-off. If you cannot stop the spending, leave out the service.
+6. **Set the spending limit.** What stops the bill while you sleep? Set alerts too. Check what happens when prepaid credit runs out. If there’s no hard limit, get a separate cut-off approved and tested before use or leave the service out.
 
 ## Stay in control of the AI
 
@@ -35,5 +35,5 @@ Twelve habits drawn from the [incident log](../incidents/TRACEABILITY.md). Each 
 | "Rewrite this to be better." | "Suggest three small improvements. We'll do one at a time." |
 | "Here's my API key: sk-..." | "Where should I store my API key safely?" |
 | "Deploy it." | "What do we need to check before this goes live?" |
-| "Is it secure?" | "Check for exposed keys, missing login checks on the server, and missing database access rules. Show me how you checked each one." |
+| "Is it secure?" | "From the approved practice files, where does the server check who can see each record? Leave secret files closed. What does my reviewer still need to check?" |
 | "Move all the files into a new folder." | "Create the new folder first and confirm it exists. Then move one file and show me it worked." *(VC-14)* |

@@ -17,8 +17,8 @@ Aim for an hour. Stop building after 45 minutes to leave time to check, save and
 
 ## Phase 1: Prepare (5 minutes)
 
-1. Run [Checklist B, "At the start"](../checklists/B-every-session.md).
-2. **Save a checkpoint** of where things are now.
+1. Before the tool changes anything, check [Checklist A, parts one and two](../checklists/A-before-you-start.md). Use [Checklist B](../checklists/B-every-session.md) for the session.
+2. **Save a checkpoint** if there is a version to keep. Check what will be included first.
 3. **Start a fresh chat** and paste in your *session starter* (below).
 
 ### Session starter (copy and fill in)
@@ -33,12 +33,12 @@ Today's ONE goal: [one small, specific thing]
 Rules for this session:
 - Ask me before deleting, moving, or overwriting any file, and list exactly what's affected.
 - Never touch real/production data. We are working on the practice copy only.
-- Never ask me to paste passwords or keys into the chat. Tell me where to put them instead.
+- Leave secret files closed. Never ask me for a password or key. Tell me where to store it.
 - Make one small change at a time and tell me how to check it worked.
 - If you're unsure about something, say so. Don't guess or make up data.
 - Don't install new packages without telling me what they are and why.
 
-Before writing any code, tell me your plan in plain words and wait for my OK.
+Before any change, explain the plan, name the files and wait for my OK.
 ```
 
 ## Phase 2: Plan (5–10 minutes)
@@ -64,20 +64,20 @@ Each loop looks like this:
 - **Read every request to run a command.** Use the table in [Checklist B](../checklists/B-every-session.md). When in doubt, say *"Explain what this does in plain words before I approve."*
 - **If it works:** save a checkpoint with a note ("added contact form").
 - **If it doesn't work:** describe what you see, not what you think the cause is. *"When I click Send, nothing happens and the page goes blank"* is better than *"fix the bug"*.
-- **If the same problem comes back three times:** stop the loop. Go back to your last checkpoint, and either try a different approach or ask a person. *(VC-06, VC-29)*
+- **If the same problem comes back three times:** stop the loop. Go back to your last checkpoint, and ask a person for help. *(VC-06, VC-29)*
 
 ## Phase 4: Check (10 minutes)
 
 1. **Try your "done means" list** by hand. Does everything still work, including things you didn't touch today?
-2. **Ask the AI for a review**: *"Review today's changes for security problems: exposed keys, missing login checks, missing data access rules, and anything that could run in a loop. Explain in plain words."*
+2. **Ask the AI for a review.** *“Use only the approved practice files. Where might a login check or access rule be missing? What could run all night? Leave secret files closed and tell me what you couldn’t check.”* Give secret scanning to a reviewer.
 3. **Don't take "all good" at face value.** Ask: *"How did you check that? Show me."* *(VC-28)*
 4. If the project is being shared, run [Checklist C](../checklists/C-before-you-share.md).
 
 ## Phase 5: Save and close (5 minutes)
 
-1. Save a final checkpoint.
-2. Back it up (push to GitHub, or whatever your platform uses).
-3. **Ask the AI for a handover note**: *"Write a short summary of what we did today, what's left, and anything I should know, so I can paste it into my next session."* Save this note in your project (for example, in a `NOTES.md` file).
+1. **Read the handover note before you save it.** *“Draft a short note about what worked, what we actually checked and what to try next. Show me first and wait.”* Correct the draft, then approve saving it with today’s date above the older notes in `NOTES.md`.
+2. Save a final checkpoint.
+3. Check the file list and back up the saved version privately in an approved place.
 4. Close the chat. Next time, start fresh with your session starter plus the handover note.
 
 ---

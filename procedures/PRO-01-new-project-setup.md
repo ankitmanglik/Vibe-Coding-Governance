@@ -9,16 +9,10 @@
 1. **Write three to five requirements and at least three things your project must never do. Pick the tier.** Use the table in [POL-01](../policies/POL-01-risk-tiers-and-roles.md). Write it down.
 2. **Above Tier 0, tell your manager and register the project.** Add a row to the project register: name, owner, tier, platform, what data it will touch.
 3. **Find your reviewer** (Tier 2+). Get a name now, not the day before launch.
-4. **Create the project with version history.**
-   - On a code platform: create a Git repository (private) and make a first commit.
-   - On an app-builder platform: arrange an approved private backup and turn on private GitHub sync or version history.
-5. **Protect secrets from day one.**
-   - Create a `.gitignore` file containing at least `.env`, `.env.*`, and `*.key`.
-   - Decide where secrets will live (platform secret manager or `.env`). Never in chat.
-6. **Use test data only.** Make a development database or copy with fake data. [Check every connection](../guides/practice-copy.md), including email, files and payments. No live data or credentials.
-7. **Set alerts and hard spending limits or an approved tested cut-off** on every paid service the project uses (AI, email, cloud).
-8. **Write the project rules file.** For Claude Code, copy [`guardrails/claude-code/CLAUDE.md.template`](../guardrails/claude-code/CLAUDE.md.template) to `CLAUDE.md` in your project and fill in the blanks.
-9. **Review permissions.** Keep automatic approval off. The [example hook](../guardrails/) is untested. Have a reviewer assess it in an isolated sandbox first.
-10. **Write your "done means" list.** In plain words: what should the app do, and what must it never do? (See the [session guide](../guides/structuring-a-vibe-coding-session.md).)
-
-Done? Tick off [Checklist A](../checklists/A-before-you-start.md).
+4. **Check the tool before you connect it.** Choose an approved tool and turn off automatic approval. Record any specific low-risk actions a reviewer has cleared in advance. Check that everything else waits for permission. Know how to stop it and its jobs. The [example hook](../guardrails/) is untested.
+5. **Before using a paid service, set its limit and alerts.** If it has no hard cap, get an alternative cut-off approved and tested first, or leave it out. [What happens when prepaid credit runs out?](../policies/POL-05-cost-and-automation-limits.md)
+6. **Check the practice copy with the person who set it up.** [Verify the connections](../guides/practice-copy.md) for records, files, email and payments. No real recipients, data or live services. For a blank project, start in a separate empty folder with nothing connected.
+7. **Protect secrets before the first save.** Use the platform’s secret manager or protected settings outside the AI’s reach. Exclude secret files from version history. For Git, check exclusions such as `.env`, `.env.*` and `*.key`. Have a reviewer check any existing history privately. An exclusion won’t remove an earlier copy.
+8. **Check the first two parts of [Checklist A](../checklists/A-before-you-start.md).** Ask for the plan and the names of the files involved. Wait until you understand it before giving permission. Arrange private version history and a separate backup. Check the list of files before making a save point. With an empty folder, save as soon as you have something to keep.
+9. **Review the rules before saving them.** Read any existing instructions first. For Claude Code, adapt the [template](../guardrails/claude-code/CLAUDE.md.template). Approve the exact change, keep earlier rules you still need and verify the result.
+10. **Try going back** when the first version works. Finish the last part of Checklist A. Keep [Checklist B](../checklists/B-every-session.md) beside you while you build.

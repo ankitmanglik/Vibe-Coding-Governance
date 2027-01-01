@@ -54,7 +54,7 @@ The categories distinguish research, company statements, personal accounts and d
 | Control | Short name | Entries or launch checks |
 |---|---|---|
 | RT-2 | Reviewer required by risk tier | VC-12 |
-| RT-3 | No auto-approve modes outside sandbox | VC-09, VC-10 |
+| RT-3 | Automatic approval off at every tier. List any specific low-risk exceptions. Always ask before destructive actions. | VC-09, VC-10 |
 | RT-5 | Keep a register of every project | VC-17, VC-26 |
 | AS-1 | Never paste secrets into chat or code | VC-05, VC-15, VC-20, VC-21, VC-22 |
 | AS-2 | Least-privilege, no production tokens for AI | VC-08, VC-12 |

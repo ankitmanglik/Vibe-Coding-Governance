@@ -50,7 +50,7 @@ Each item below says who can do it:
 
 | # | Applies if | Check | Who |
 |---|---|---|---|
-| 13 | 🔑 | **Sign up works for a brand-new person.** Sign up with an email address you've never used on the app (for example a free Gmail). The welcome or confirmation email arrives and its link works. | 🙋 |
+| 13 | 🔑 | **First visit.** For open sign-up, use a fresh invented address. Look in the test inbox and check that the link leads to the practice app. For invitation-only access, try an invited test user and a separate uninvited test account. Only the invited user gets in. | 🙋 |
 | 14 | 🔑 | **Password reset works.** Use the test inbox. Confirm that a used link and one past its expiry time both fail. | 🙋 |
 | 15 | 🔑 | **Logging out really logs you out.** Log out, then press the browser's Back button. You should not see private pages. If an admin removes someone's access, that person is locked out straight away. | 🙋 |
 | 16 | 🔑 | **The server checks who you are on every private request**, not just the screen. *Ask the AI: "List every private page and data request. For each, show me the line where the server checks the user is logged in and allowed."* | 🧑‍💻 |
@@ -87,7 +87,7 @@ Each item below says who can do it:
 |---|---|---|---|
 | 33 | 👤 📎 | **Stored files aren't public.** Storage folders ("buckets") holding user files are private. Logged out, try opening a file link you copied while logged in: it should be refused. | 🙋 🧑‍💻 |
 | 34 | 🔑 | **One user's private page is never shown to another** because of speed-up shortcuts (caching). Log in as A, then as B on another device: B never sees A's name or data. | 🙋 🧑‍💻 |
-| 35 | 👤 | **Logs don't record secrets or personal details.** *Ask the AI: "Do we log passwords, keys, card details, or personal data anywhere? Show me."* | 🧑‍💻 |
+| 35 | 👤 | **Logs keep secrets and private details out.** Have the reviewer check what gets recorded using invented data. Keep the logs out of the chat. Record what was checked and what still needs attention. | 🧑‍💻 |
 | 36 | 👤 | **You've decided how long you keep data, and how to delete it.** Write it down. If someone asks you to delete their account, can you remove their records **and** their files? | 🙋 |
 | 37 | 🗄️ 📎 | **Database and uploaded files are both backed up.** They're usually stored in different places, so check each one has its own backup. | 🧑‍💻 |
 | 38 | 🗄️ 📎 | **We successfully restored a backup** into an isolated, protected copy, checked the newest expected record and opened a sample of any restored files. Record the result and date. | 🧑‍💻 |

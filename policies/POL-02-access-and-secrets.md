@@ -7,7 +7,7 @@ A secret key acts like a password. A key that the service explicitly designed to
 ## AS-1 Never paste secrets into chat or code
 
 - Do not paste keys, passwords, or tokens into an AI chat, prompt, or source file. *(VC-05, VC-15, VC-20, VC-21, VC-22)*
-- Store secrets in the platform's secret manager or in environment variables (a `.env` file that is never shared or committed).
+- Keep secrets in the platform’s secret manager or a protected local settings file such as `.env`, outside version history and out of the AI’s reach. Keep secret values out of anything sent to the user’s browser or device.
 - If you are unsure whether something is a secret, treat it as one.
 
 ## AS-2 Least privilege: the smallest key that does the job
@@ -20,7 +20,7 @@ A secret key acts like a password. A key that the service explicitly designed to
 ## AS-3 No secrets in the repository
 
 - Add `.env` and similar files to `.gitignore` before the first commit.
-- Turn on secret scanning in your code host (for example, GitHub secret scanning and push protection).
+- Enable secret scanning and push protection where available. Have the reviewer use an approved scanner and check its gaps privately. Give an AI only a summary free of secret values and private information.
 - The [guardrail hook](../guardrails/) warns when the AI tries to write something that looks like a key into a file. *(VC-08, VC-15, VC-21)*
 
 ## AS-4 Anything in the browser is public

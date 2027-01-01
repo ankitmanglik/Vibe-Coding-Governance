@@ -6,7 +6,8 @@ A job can run again because a reply arrived late. Decide how many attempts it ge
 
 ## CL-1 Hard budget caps
 
-- Each paid service has alerts and a hard spending limit. Where the service offers no hard cap, approve and test a separate cut-off before use. If neither is possible, leave the service out.
+- **Set the hard limit before use.** Write down what stops, at what amount and how you checked. If the service has no hard cap, approve and test a separate cut-off before use. If neither is possible, leave the service out.
+- **What happens at zero?** A prepaid account may buy more credit automatically or let charges run on while it catches up. Check the provider’s terms and your settings. Prepayment alone is no guarantee.
 - Alerts go to a person who will actually read them, at 50% and 80% of the cap.
 - The owner knows how to cut off each service in an emergency (disable the key, pause the account) and has written it down. *(E-27)*
 

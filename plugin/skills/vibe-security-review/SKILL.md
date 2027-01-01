@@ -12,9 +12,9 @@ Produce findings that a technical reviewer can verify and a non-technical builde
 ## Rules
 
 - **Read-only.** Do not change code, data, configuration, or keys during the review. Suggest fixes; don't apply them unless asked afterwards.
-- **Never print a full secret.** Show the file, line, and the first four characters only.
+- Use only approved practice materials and sanitised evidence. Never read secret files, search for secret values or print even a fragment. If a secret appears unexpectedly, stop, keep it out of chat and refer the builder to PRO-04 immediately.
 - Say exactly what you checked and how. If you could not check something (for example, live database rules you can't see), mark it **Not verified**, never Pass.
-- Don't run the app, tests, or scanners without the user's explicit OK.
+- Do not run the app or tests without explicit approval. The reviewer handles secret scanning separately.
 
 ## What to check
 
@@ -23,9 +23,9 @@ First, work out which features the app has (logins, saves data, payments, person
 Work through each area. For each item record **Pass / Fail / Not verified / N/A**, with evidence (file and line, or the reason).
 
 ### 1. Secrets *(VC-05, 13, 15, 20, 21, 22)*
-- Search the code and configuration for likely secrets: well-known key prefixes from payment, cloud, and code-hosting providers, private key blocks, assignments to fields named like password, secret, or key, and long random strings.
-- Is the project's secrets file excluded from version history? Has a secrets file ever been saved into the history? Check the history if you can.
-- Does any secret appear in front-end/browser code? Only publishable or anon keys are acceptable there.
+- Ask for the reviewer’s sanitised summary of the approved scan covering this version and its history. Ask what the scanner could not cover and what was checked separately. Never request raw reports, logs, screenshots, credentials or old file contents.
+- From that summary, are secret files excluded from history? Were any exposures dealt with under PRO-04? Missing evidence stays **Not verified**.
+- Could the app deliver secrets to a user? Any intentionally public keys need verified access rules. Ask for evidence without key values.
 
 ### 2. Authentication *(VC-03, 19, 22, 28)*
 - Is a standard auth provider used, or custom login code?
@@ -73,7 +73,7 @@ Work through each area. For each item record **Pass / Fail / Not verified / N/A*
 - Are any of the chosen versions known to be vulnerable? (Running an audit tool needs the user's OK.) *(E-24)*
 
 ### 7a. Privacy and deployment *(E-35, 45–47)*
-- Do logs or error reports include secrets or personal data?
+- Has the reviewer confirmed that logs and error reports exclude secrets and personal details? Ask for the conclusion only.
 - Do dev, staging, and production use separate credentials?
 - Do production callback and notification addresses point at the live site, not a local test address?
 - Are cookies marked secure and hidden from page scripts, and are security headers set?

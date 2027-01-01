@@ -20,6 +20,7 @@ For **Tier 2 and 3** projects, your technical reviewer must also complete the [f
 
 - [ ] 🔑 **Sign up, reset, log out.** I used a test inbox, checked the link opens the practice app and confirmed that used or expired links fail. After logout the Back button shows no private information. *(E-13–15)*
 - [ ] **Stranger.** I closed earlier private windows, opened a fresh one and confirmed I was signed out. No private page or file showed private information, even briefly.
+- [ ] **Approved list, if used.** Separately, I tried a test account left off that list. It saw nothing private. I used only the practice login and test inbox.
 - [ ] **Neighbour.** Each of my two invented accounts can open its own records. Neither can open the other’s private records, files or admin pages. My reviewer checked any results I couldn’t see. *(E-17, E-33)*
 - [ ] **Wrong Code.** The error gives nothing away. The reviewer confirmed the reply from the server reveals no private information.
 - [ ] **Free Lunch.** In test mode, an ordinary user could not use a restricted feature or change a protected price or payout. *(E-29)*
@@ -33,8 +34,8 @@ For **Tier 2 and 3** projects, your technical reviewer must also complete the [f
 ## Are secrets hidden?
 
 - [ ] I checked where each service keeps its secrets. Never display a password, key or token value. Check the rules behind any deliberately public key.
-- [ ] **Ask the AI:** "Could a secret reach the browser? Explain how you checked. Never show the secret."
-- [ ] **Ask your reviewer** to run a secret scanner (Tier 2+).
+- [ ] I asked, “From the approved design and the reviewer’s summary, could a secret reach a browser? What still needs checking?” No raw logs, keys or secret files went to the AI.
+- [ ] At Tier 2 or 3 the reviewer used an approved scanner on the project and its history and checked what the scanner missed. Any exposure went straight to [PRO-04](../procedures/PRO-04-leaked-key-response.md).
 
 ## Can it run away?
 

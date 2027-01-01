@@ -1,6 +1,6 @@
 # Checklist B: Every session
 
-Use this each time you sit down to build. It takes two minutes.
+Use this each time you sit down to build. First session or a new connection? Check the first two parts of [Checklist A](A-before-you-start.md) before the tool changes anything.
 
 ## At the start
 
@@ -24,7 +24,7 @@ Every time the AI asks to run something, ask yourself:
 | Touch a database, "reset", or "migrate" | ❌ **Stop. Is this the practice copy? If unsure, say no.** |
 | Send emails or messages | Stop. Use test mode and a test inbox with external delivery disabled. |
 | Install something | Check the exact name and publisher against the official source. Ask for help if unsure. |
-| Read a password or secret key | Stop. Keep the value out of chat and in the approved secret settings. |
+| Read a password or secret key | Stop. Leave the file closed. Ask a reviewer to check it privately. |
 | Change one or two files for your request | Check which files and why. A single change to a login rule matters. |
 
 And:
@@ -37,5 +37,6 @@ And:
 ## At the end
 
 - [ ] **Everything still works** (I tried the main things on my "done means" list).
-- [ ] **I've saved a final checkpoint** with a short note of what changed.
+- [ ] I read the draft handover note, corrected it and approved it before saving it above the earlier notes.
+- [ ] **I’ve saved a final checkpoint** with a short note of what changed.
 - [ ] **My work is backed up somewhere other than my laptop** (for example, pushed to GitHub).

@@ -14,7 +14,7 @@ Before running any scanner, test suite, or load test, confirm with the builder w
 
 ## 1. Secrets *(VC-05, 08, 15, 20, 21, 22)*
 
-- [ ] Run a secret scanner over the whole repository and its history (for example GitHub secret scanning, `gitleaks`, or `trufflehog`). No live secrets found.
+- [ ] The reviewer has used an approved secret scanner on the project and its history, checked any gaps separately and confirmed no exposed secrets remain active. Follow [PRO-04](PRO-04-leaked-key-response.md) on discovery. Keep raw results out of chat.
 - [ ] On the proposed version in the isolated practice environment, confirm that the browser receives no private credentials. Verify access restrictions behind any deliberately public key. Record the result without copying values.
 - [ ] Every key has the minimum permissions. Each paid service has an effective spending limit.
 - [ ] Any key that was ever exposed has been **rotated** (replaced), not just removed ([PRO-04](PRO-04-leaked-key-response.md)). *(E-19)*

@@ -1,6 +1,6 @@
 # Vibe Coding Governance Toolkit
 
-**Companion to Who Checked It? — The Vibe Coding Handbook, version 5**
+**Companion to Who Checked It? — The Vibe Coding Handbook, version 6**
 1 January 2027
 
 If you’ve made something with AI and someone’s asked for the link, start with [Checklist C](checklists/C-before-you-share.md). If you’ve only got an idea, give yourself ten minutes with [Your First Safe Build](first-build/README.md). It’s a reading list. You’ll break it on purpose.
@@ -11,7 +11,7 @@ If you’ve made something with AI and someone’s asked for the link, start wit
 
 ## Why this exists
 
-I wanted to know what I’d have to check before I sent somebody the link. The [29 reports, studies and discussions](incidents/TRACEABILITY.md) turn up six related problems. Some are personal accounts. Others are research or company responses. We counted the two accounts of the PocketOS incident once. Look for VC-08 if you remember it as VC-13.
+I wanted to know what I’d have to check before I sent somebody the link. The [29 source notes](incidents/TRACEABILITY.md) turn up six related problems. Some are personal accounts. Others are research or company responses. We counted the two accounts of the PocketOS incident once. Look for VC-08 if you remember it as VC-13.
 
 | Theme | What I’d ask |
 |---|---|
@@ -27,7 +27,7 @@ A form that takes names needs a signed technical review. If it starts taking dep
 ## Start here
 
 **I'm a builder with no coding background**
-1. Read [Best practices](guides/best-practices.md) (10 minutes).
+1. Start on paper with the first two parts of [Checklist A](checklists/A-before-you-start.md). Check the practice copy and the permissions before the tool changes anything. See [Best practices](guides/best-practices.md).
 2. Read [How to run a vibe coding session](guides/structuring-a-vibe-coding-session.md).
 3. Use the [checklists](checklists/): A before you start, B every session, C before you share, D if something goes wrong.
 4. Launching? [Checklist E](checklists/E-launch-checks-by-feature.md) shows which of 50 launch checks apply to the features you built (logins, payments, uploads, AI features...) so you can skip the rest.
@@ -101,7 +101,7 @@ The skills then show up as `vibe-coding-governance:safe-vibe-coding`, `vibe-codi
 
 ## Status
 
-Handbook edition 5. The optional guardrail hook remains untested. Ask a reviewer to assess it in an isolated sandbox before considering use. The handbook edition number is separate from plugin versions.
+Handbook edition 6. The optional guardrail hook remains untested. Ask a reviewer to assess it in an isolated sandbox before considering use. The handbook edition number is separate from plugin versions.
 
 ## Contributing
 

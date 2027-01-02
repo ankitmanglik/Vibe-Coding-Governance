@@ -64,11 +64,11 @@ Before running any scanner, test suite, or load test, confirm with the builder w
 
 ## 5. Runaway protection *(VC-11, 28)*
 
-- [ ] Every scheduled job, loop, or agent has a maximum run count or time and an off switch.
+- [ ] Reconcile the enabled jobs, schedules, loops and agents with this version’s list. Each has a maximum run count, a maximum run time and a tested off switch. Verify the queue and the failure alert. Hold the affected release for any missing result.
 - [ ] ⏰ Scheduled-job and webhook endpoints can't be triggered by strangers (secret or signature required), and failed background work is retried a bounded number of times or reported. *(E-48)*
-- [ ] Calls to outside services have timeouts and a bounded number of retries with back-off. *(E-28)*
+- [ ] Calls to outside services have timeouts, a total attempt limit including the first and increasing waits between retries. Simulate a delayed response. Verify the first result before repeating any action that could cause harm. *(E-28)*
 - [ ] 🔑 🤖 Sign-up, login, and expensive endpoints have request limits per user and per IP. *(E-26)*
-- [ ] Email/SMS sending has caps and was tested in a closed test inbox with external delivery disabled.
+- [ ] Email and SMS have daily caps per recipient and overall. Verify both limits and duplicate prevention with real delivery disabled. Use a [closed test inbox](../guides/mail-rehearsal.md). The release owner checks the actual destination settings separately.
 - [ ] Hard caps or approved, tested cut-offs and alerts are set on all paid services, with a known emergency cut-off. *(E-27)*
 
 ## 6. Recovery *(VC-07, 08)*

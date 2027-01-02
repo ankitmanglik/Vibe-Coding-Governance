@@ -18,7 +18,7 @@ You can do this on paper. If you have a blank page, start here.
 
 A booking form that collects names is Tier 2. Add deposits and it’s Tier 3. If the vans can’t leave without your dispatch list, that’s Tier 3 even if only you use it.
 
-- [ ] Above Tier 0 I’ve told my manager, registered the project and set the next review within six months.
+- [ ] Above Tier 0 I’ve completed the [required training](../policies/POL-01-risk-tiers-and-roles.md#rt-4-training-before-use), told my manager, registered the project and set the next review within six months.
 - [ ] At Tier 2 or 3 a named technical reviewer has agreed to help. If I haven’t found one, I can still sketch the screens and write my brief.
 - [ ] I’ve marked the general, feature and tier checks that apply in [Checklist E](E-launch-checks-by-feature.md).
 
@@ -26,7 +26,7 @@ A booking form that collects names is Tier 2. Add deposits and it’s Tier 3. If
 
 Finish both parts before asking the tool to create even the rules file. If it starts work as soon as you press Enter, keep it away from the project. Plan on paper until you can approve the work first.
 
-- [ ] I’m using an approved tool. I’ve switched off automatic approval. My reviewer has listed any harmless actions the tool may take without asking and where it may take them. It always asks before anything destructive, even at Tier 0.
+- [ ] I’m using an approved tool within its permitted tier. I’ve switched off automatic approval. My reviewer has listed any harmless actions the tool may take without asking and where it may take them. It always asks before anything destructive, even at Tier 0.
 - [ ] I’ve [checked the practice copy](../guides/practice-copy.md). It has invented records, separate storage and separate keys. Messages cannot reach real inboxes. Payments are off or in test mode.
 - [ ] Passwords and keys stay out of chat, code and saved history. The tool cannot read my secret files. I know what the first save point will include.
 - [ ] For every paid service I’ve set alerts and [a hard limit or an approved, tested cut-off](../policies/POL-05-cost-and-automation-limits.md). What happens at zero? I’ve checked for automatic top-ups and delays.

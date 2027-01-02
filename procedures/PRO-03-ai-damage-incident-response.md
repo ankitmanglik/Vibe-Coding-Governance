@@ -12,7 +12,7 @@ Use your agreed emergency procedure. The person who spots the problem can raise 
 
 ## Within 15 minutes
 
-- [ ] Check again for queued work and further effects.
+- [ ] Check again for queued work and further effects. Confirm where any imported information went, including files and other saved copies. Restrict access and preserve the evidence privately. Record anything still unknown.
 - [ ] Update the person you alerted. Which tool? What did you ask? What happened? Who could be affected? What have you done? Leave out private details.
 - [ ] Get appropriate advice about notifying people or regulators if private information may have been exposed.
 

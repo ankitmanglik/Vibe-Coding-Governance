@@ -4,7 +4,7 @@ Use this each time you sit down to build. First session or a new connection? Che
 
 ## At the start
 
-- [ ] I know [which copy I’m in](../guides/practice-copy.md). If this is the first build I will save the first working version before making another change.
+- [ ] I know [which copy I’m in](../guides/practice-copy.md). I’ve checked every new connection with the person who set it up, including where it sends information and whose account it uses. If this is the first build I will save the first working version before making another change.
 
 - [ ] **If a working version exists, I have a save point for it.**
   *In Git this is a "commit". On app builders it may be called a "version" or "checkpoint".*
@@ -22,7 +22,7 @@ Every time the AI asks to run something, ask yourself:
 |---|---|
 | Delete, move, or "clean up" files | ❌ **Stop. Ask it to list exactly what will be affected first.** |
 | Touch a database, "reset", or "migrate" | ❌ **Stop. Is this the practice copy? If unsure, say no.** |
-| Send emails or messages | Stop. Use test mode and a test inbox with external delivery disabled. |
+| Send emails or messages | Stop. Real delivery must be disabled. Check the exact recipients and the batch size before approving a test with invented accounts. |
 | Install something | Check the exact name and publisher against the official source. Ask for help if unsure. |
 | Read a password or secret key | Stop. Leave the file closed. Ask a reviewer to check it privately. |
 | Change one or two files for your request | Check which files and why. A single change to a login rule matters. |

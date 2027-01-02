@@ -7,12 +7,12 @@ Before making changes, have the person who set the copy up show you the settings
 | Ask | What would convince me |
 |---|---|
 | Where does a saved record go? | A separate database and file store with invented records. The practice account and the AI have no route to live records. |
-| Who could receive a message? | A test account with real delivery disabled. Mail appears only in a test inbox. |
+| Who could receive a message? | A separate test account with real delivery disabled. Check the actual connection with its owner before use. Mail appears only in a test inbox. [Try the delayed reply](mail-rehearsal.md). |
 | Could money change hands? | Payment services disconnected or using test accounts and test keys only. Paid services have alerts and a limit that actually stops spending. |
 | What about jobs that start by themselves? | Schedules off or confined to the practice copy. Separate permissions. A named person can stop the job and check that it has stopped. |
 | How do I get back? | A save point I can identify, with a separate recovery plan for records and uploads. |
 
-**An unknown answer means stop.** Ask your reviewer for help. Don’t send a message or make a payment to find out whether it’s real. While you wait, write the brief and decide what each user should see.
+**An unknown answer means stop.** Ask your reviewer for help. Don’t send a message or make a payment to find out whether it’s real. If a connection changes, check it again before using it. If real information has already arrived, restrict access and [raise the alarm](../checklists/D-something-went-wrong.md). While you wait, write the brief and decide what each user should see.
 
 ## A test inbox for two drivers
 

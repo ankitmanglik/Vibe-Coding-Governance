@@ -38,7 +38,7 @@ Some of the [accounts of lost work](../incidents/TRACEABILITY.md) end in recover
 
 ## EB-5 A code freeze means the AI has no write access
 
-- Saying "don't change anything" in a chat is not a freeze. During a freeze, remove the AI's ability to write (read-only keys, or stop the agent). *(VC-01)*
+- During a freeze, stop the agent or remove every route it can use to change the affected work. Check file permissions, connected accounts, jobs and keys. A read-only key limits only the actions taken with that key. A chat instruction leaves existing access in place. *(VC-01)*
 
 ## EB-6 Infrastructure is for technical owners
 

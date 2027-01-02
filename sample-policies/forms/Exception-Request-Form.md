@@ -46,6 +46,8 @@ What will you do instead to reduce the risk? (For example: extra backups, read-o
 |---|---|---|---|---|---|
 | [IT / Security] | | | | | |
 | Engineering Owner (Tier 3 only) | | | | | |
-| Manager | | | | | |
+| Manager, if local policy requires endorsement | | | | | |
+
+A manager’s endorsement cannot replace the decision of [IT / Security] or the additional Tier 3 decision of the Engineering Owner. Record any local endorsement requirement before adopting this form.
 
 *[IT / Security] records approved exceptions in the Project Register and reviews them before expiry.*

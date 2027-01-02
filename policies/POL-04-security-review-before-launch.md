@@ -4,8 +4,8 @@
 
 **Plain-English background:**
 - **Authentication** checks *who you are* (logging in).
-- **Authorization** checks *what you're allowed to see* (your orders, not someone else's).
-- **Row Level Security (RLS)** is a database setting that makes each row of data visible only to the right people. Without it, any logged-in (or even logged-out) user can read the whole table.
+- **Authorization** checks *what you're allowed to see* (your orders, not someone else's). A company sign-in establishes identity. The app must still check each requested action against the right record.
+- **Row Level Security (RLS)** lets a database apply a rule to each record. What someone can read or change depends on the actual permissions, rules and route through the app. Check each role, including signed-out access, even if the setting is on.
 - **CSRF** (cross-site request forgery) is a trick where another website makes a logged-in user's browser do something without them knowing.
 - A **webhook** is a message another service sends to your app, such as "this customer just paid".
 - **Untrusted input** is anything that comes from outside your server: forms, uploaded files, links, and text written by an AI model.

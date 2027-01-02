@@ -39,8 +39,8 @@ For **Tier 2 and 3** projects, your technical reviewer must also complete the [f
 
 ## Can it run away?
 
-- [ ] **Anything automatic** (scheduled jobs, emails, agents) has a limit on how many times it can run, and an off switch I know how to use.
-- [ ] I checked delivery in the test inbox, with real delivery disabled and daily limits in place.
+- [ ] I compared the jobs enabled for this version with the list we reviewed. Each automatic job has a maximum run count, a maximum run time and a tested way to stop it. We checked queued work and who receives the failure alert.
+- [ ] I used a closed test inbox with real delivery disabled. I verified the daily limit for each recipient and the overall daily limit separately. We tried a delayed reply and verified that the first message was not sent twice. [Rehearse it](../guides/mail-rehearsal.md).
 - [ ] Every paid service has alerts and a hard cap or an approved, tested cut-off. I know how to stop it. *(E-27)*
 
 ## Can we recover?

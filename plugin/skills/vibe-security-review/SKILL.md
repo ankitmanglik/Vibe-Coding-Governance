@@ -63,9 +63,9 @@ Work through each area. For each item record **Pass / Fail / Not verified / N/A*
 - Do payment event notifications from the provider have their signatures checked, and is handling idempotent (duplicates and out-of-order events)? *(E-30, 31)*
 
 ### 6. Runaway protection *(VC-11, 28)*
-- Loops, retries, schedulers, incoming event notifications, automations: is there a maximum count, time limit, or kill switch?
-- Email/SMS: are there caps and a test mode? Could one event trigger repeated sends?
-- Do outside calls have timeouts and bounded retries? *(E-28)*
+- For every loop, retry, scheduler, event and automation, verify a maximum count, a maximum run time and a tested off switch. What happens to queued work? Who receives the alert?
+- Email/SMS: verify closed test delivery and separate daily limits per recipient and overall. Could one event trigger repeated sends?
+- Do outside calls have timeouts, limits on total attempts and a way to avoid repeating a successful action after a delayed reply? *(E-28)*
 - Are scheduled-job addresses protected from strangers? *(E-48)*
 
 ### 7. Dependencies *(VC-05)*

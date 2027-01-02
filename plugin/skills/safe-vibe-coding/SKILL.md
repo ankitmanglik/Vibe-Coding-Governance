@@ -54,8 +54,8 @@ Before any action that deletes, moves, overwrites, resets, or sends in bulk, **s
 - **Errors:** wrong-password or wrong-code responses must not reveal anything. *(VC-28)*
 - **Forms:** make sure CSRF protection is on for forms that change data. *(VC-04)*
 - **Payments:** decide paid access on the server only. *(VC-20)*
-- **Loops, schedules, automations:** always add a maximum run count or time and an off switch. *(VC-11)*
-- **Email/SMS:** use test mode and sending caps; never test against real lists. *(VC-28)*
+- **Loops, schedules, automations:** require both a maximum run count and a maximum run time, with a tested off switch and a failure alert. *(VC-11)*
+- **Email/SMS:** use test mode with real delivery disabled. Require daily caps per recipient and overall. Check for a prior delivery before retrying. Never test against real lists. *(VC-28)*
 - **Third-party code libraries:** only suggest well-known, maintained libraries, and tell the user what each is for. *(VC-05)*
 
 ## 7. Before sharing or launch

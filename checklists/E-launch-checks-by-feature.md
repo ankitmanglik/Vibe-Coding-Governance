@@ -73,9 +73,9 @@ Each item below says who can do it:
 
 | # | Applies if | Check | Who |
 |---|---|---|---|
-| 26 | 🔑 🤖 | **Each user has a limit on how much they can use**, especially anything that costs you money per use (AI replies, texts, emails). One person, or one bot, shouldn't be able to run up your bill. | 🧑‍💻 |
+| 26 | 🔑 🤖 | **Limit requests per user and per network address (IP).** Check sign-up, login and expensive actions. Set individual quotas for anything charged by use. | 🧑‍💻 |
 | 27 | 🌐 | **A hard cap or approved tested cut-off, alerts and an emergency off switch** on every paid service. Already in Checklists A and C. Check you know how to switch each one off in an emergency. | 🙋 |
-| 28 | 🤖 ⏰ | **Calls to other services give up after a while** and only retry a few times. *Ask the AI: "Does every call to an outside service have a timeout and a maximum number of retries?"* | 🧑‍💻 |
+| 28 | 🤖 ⏰ | **Outside calls have a time limit and a maximum number of attempts, including the first.** Try a delayed reply. Verify whether the first action succeeded before repeating it. If unsure, pause and ask the person responsible. | 🧑‍💻 |
 | 29 | 💳 | **Prices, discounts, and paid access are decided by the server.** The "free lunch test" in Checklist C, plus: try a fake discount code, and ask the AI "Could someone change the price in the browser before paying?" | 🙋 🧑‍💻 |
 | 30 | 💳 | **Payment notifications are checked as genuine.** When the payment provider tells your app "this person paid" (a *webhook*), the app checks the signature so nobody can fake it. | 🧑‍💻 |
 | 31 | 💳 | **The same payment arriving twice, late, or out of order doesn't break anything.** Nobody gets charged twice or given access twice. | 🧑‍💻 |
@@ -121,7 +121,7 @@ Each item below says who can do it:
 | 45 | 🗄️ | **Practice and live versions use different keys and databases.** Already a rule ([POL-03](../policies/POL-03-environments-and-backups.md)): check it's really true. | 🧑‍💻 |
 | 46 | 🔑 💳 | **The authorised release owner verified live destinations separately.** Login, reset, receipt and payment settings point to the intended live app. Keep practice mail in the test inbox with real delivery off. | 🧑‍💻 |
 | 47 | 🌐 | **The app uses HTTPS.** The address begins with `https://`. Report any browser warning. The reviewer checks connection, cookie and security settings. | 🙋 🧑‍💻 |
-| 48 | ⏰ | **Automatic jobs can't be triggered by strangers**, and if one fails it is retried or someone is told. | 🧑‍💻 |
+| 48 | ⏰ | **Automatic jobs are protected from strangers.** Match enabled jobs to this version. Test the run count limit, time limit, alert and off switch, including queued work. For messages, verify closed test delivery and daily limits both overall and per recipient. [Try the rehearsal](../guides/mail-rehearsal.md). | 🧑‍💻 |
 | 49 | 🚀 | **A test alert reached the named person.** Check error reporting and availability monitoring. Record who received the alert and when. | 🧑‍💻 |
 | 50 | 🚀 | **We rehearsed recovery successfully.** On the [first launch](../guides/first-launch.md), switch off the practice app and carry on by the agreed alternative. After that, try the previous version. Check records, files and settings as applicable. Record who did what, the date and the result. | 🧑‍💻 |
 

@@ -11,8 +11,8 @@
 ## Within 15 minutes
 
 - [ ] Check again for queued work and further effects.
-- [ ] Update the person you alerted. Which tool? What did you ask? What happened? Who could be affected? What have you done? Leave out private details.
-- [ ] Get appropriate advice about notifying people or regulators if private information may have been exposed.
+- [ ] Update the security contact and reviewer or engineering owner within 15 minutes of discovery, even if the investigation is still open. Which tool? What did you ask? What happened? Who could be affected? What have you done? Leave out private details.
+- [ ] Get appropriate advice about notifying people or regulators if private information may have been exposed. Account for any real records in practice, including imports, stored files and copies. Keep the evidence protected.
 
 ## Getting things back
 

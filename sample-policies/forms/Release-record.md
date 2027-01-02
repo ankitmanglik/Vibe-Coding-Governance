@@ -7,8 +7,10 @@ Use one record for one version. A change needs a new decision. Use [Checklist C]
 | Project, proposed version and date | |
 | Tier and reasons | |
 | Builder and contact | |
-| Practice copy and evidence of isolation | |
+| Practice copy, accounts, new connections and evidence of isolation | |
 | Tests, actual results and dated evidence | |
+| Enabled automatic jobs, count and time limits, tested stop and alert, or reason excluded | |
+| Messages, daily limits per recipient and overall, delayed reply result, or reason excluded | |
 | Failed or unanswered items, person responsible and next check date for each | |
 | Items that do not apply and the reason for each | |
 | Separate restore of records and sample files, date and result | |

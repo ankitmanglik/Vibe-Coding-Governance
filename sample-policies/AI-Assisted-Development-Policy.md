@@ -86,7 +86,7 @@ Every Tier 1+ project **must** be recorded in the Project Register with: name, o
 
 6.4 Keep automatic approval off at every tier. A reviewer may approve a written list of low-risk actions in advance. Name the action and its scope, for example listing file names in the practice folder. The tool must ask before anything else. Destructive actions always need specific approval, even at Tier 0.
 
-6.5 Third-party apps and scripts that access [Google Workspace / Microsoft 365] data **must** be on the admin allowlist.
+6.5 Third-party apps and scripts that access [Google Workspace / Microsoft 365] data must be approved by the workspace administrator. Use [access request route] if blocked. Do not move work to a personal account.
 
 ## 7. Secrets and access [AS-1 – AS-5]
 
@@ -114,7 +114,7 @@ Every Tier 1+ project **must** be recorded in the Project Register with: name, o
 
 8.4 A person **must** explicitly approve every Destructive Action proposed by an AI Tool, after seeing exactly what will be affected.
 
-8.5 During a declared change freeze, AI Tools **must** have no write access to the affected systems. An instruction in a chat is not sufficient.
+8.5 During a declared change freeze, AI Tools must have no write access to the affected systems. Check all routes, including local files, jobs and connected accounts. A chat instruction or a single read-only key is insufficient.
 
 8.6 Infrastructure creation or teardown (for example `terraform apply/destroy`) **must** be performed only by the Engineering Owner after reviewing the planned changes.
 
@@ -134,13 +134,13 @@ Every Tier 1+ project **must** be recorded in the Project Register with: name, o
 
 9.5 Users **must** check that any software package an AI Tool proposes is genuine and maintained before installing it.
 
-9.6 Every loop, schedule, automation, or AI Agent **must** have a maximum run count or duration and a tested way to stop it.
+9.6 Every loop, schedule, automation or AI Agent must have both a maximum run count and a maximum run time, a named recipient for failure alerts and a tested way to stop it. Check queued work as well.
 
-9.7 Features that send email, SMS, or other messages **must** use test mode until reviewed and **must** have sending limits.
+9.7 Messaging features must use closed test delivery until reviewed. Test with invented recipients only. Set and verify daily limits per recipient and overall. Check whether an earlier send succeeded before trying again.
 
 9.8 Users **must** seek technical help when a problem recurs after three attempts, when the project's tier increases, or when they do not understand a proposed change.
 
-9.9 Projects with logins or AI features **must** limit requests and usage per user, and every call to an outside service **must** have a timeout and a limited number of retries.
+9.9 Projects with logins or AI features must limit requests per user and per network address (IP), with individual quotas for metered use. Outside calls must have a time limit and a maximum number of attempts including the first. If the outcome is unknown and repeating the action could cause harm, pause and alert the person responsible.
 
 ## 10. Security review before release [SR-1 – SR-11]
 
@@ -153,10 +153,10 @@ Every Tier 1+ project **must** be recorded in the Project Register with: name, o
 - the app has been tested logged out, as a second user, and with invalid inputs;
 - state-changing requests are protected against CSRF;
 - payment and entitlement checks are enforced on the server;
-- loops and messaging have limits;
+- loops and messages meet sections 9.6, 9.7 and 9.9 for this version, including any new connections;
 - version history and an independent copy exist, records and uploads have been restored and verified where applicable, and the results required by section 8.8 are recorded for the proposed version;
 - incoming data, uploads, and AI output are treated as untrusted;
-- payment notifications are verified and safe to receive twice;
+- payment notifications are verified and handled safely if repeated, delayed or received out of order;
 - AI features inside the app act only with the signed-in user's permissions; and
 - personal data is private in storage, caches, and logs, with a written retention period.
 
@@ -190,9 +190,9 @@ Every Tier 1+ project **must** be recorded in the Project Register with: name, o
 
 ## 14. Exceptions
 
-14.1 Exceptions **must** be requested using the Exception Request Form and approved by [IT / Security] (and the Engineering Owner for Tier 3) **before** the exception takes effect.
+14.1 Use the Exception Request Form. Obtain approval from [IT / Security] and, for Tier 3, the Engineering Owner before the exception takes effect. A manager’s endorsement, where locally required, cannot replace either decision.
 
-14.2 Exceptions **must** have an expiry date of no more than [6 months] and compensating controls.
+14.2 Record the safeguards, owner and expiry in the Project Register. Exceptions must expire within [6 months]. Review them before expiry.
 
 ## 15. Compliance and enforcement
 
@@ -213,4 +213,4 @@ Every Tier 1+ project **must** be recorded in the Project Register with: name, o
 
 | Version | Date | Author | Change |
 |---|---|---|---|
-| 1.0 | [date] | [name] | Initial adoption, based on the Vibe Coding Governance Toolkit, handbook edition 6 |
+| 1.0 | [date] | [name] | Initial adoption, based on the Vibe Coding Governance Toolkit, handbook edition 8 |

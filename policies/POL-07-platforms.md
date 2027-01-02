@@ -28,4 +28,4 @@
 
 ## PL-6 Admins control third-party app permissions
 
-- Workspace admins (Google Workspace, Microsoft 365) keep an allowlist of scripts and apps allowed to access organization data, and a documented way to request access. *(VC-25)*
+- Workspace admins (Google Workspace, Microsoft 365) keep an allowlist of scripts and apps allowed to access organization data, and a documented way to request access. When blocked, send the app name and error message through that route without including private data. Keep work out of personal accounts. [Check for a platform problem first](../procedures/PRO-05-platform-problems.md). *(VC-25)*

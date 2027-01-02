@@ -23,10 +23,10 @@ A secret key acts like a password. A key that the service explicitly designed to
 - Enable secret scanning and push protection where available. Have the reviewer use an approved scanner and check its gaps privately. Give an AI only a summary free of secret values and private information.
 - The [guardrail hook](../guardrails/) warns when the AI tries to write something that looks like a key into a file. *(VC-08, VC-15, VC-21)*
 
-## AS-4 Anything in the browser is public
+## AS-4 Keep secret keys out of the browser
 
-- Code that runs in the user's browser (the "front end" or "client") can be read by anyone. A key placed there is published to the world. *(VC-15, VC-22)*
-- Only keys designed to be public (often called "publishable" or "anon" keys) may appear in the browser, and only when the database's access rules ([SR-2](POL-04-security-review-before-launch.md)) are switched on.
+- A visitor can inspect code and data delivered to their device. Treat a secret sent there as exposed. A private page can still reveal too much to the person allowed to open it. *(VC-15, VC-22)*
+- Only keys designed to be public (often called "publishable" or "anon" keys) may appear in the browser, and only when the database's access rules ([SR-2](POL-04-security-review-before-launch.md)) are enforced and have been checked for the relevant roles.
 
 ## AS-5 Spending limits on every key
 

@@ -18,7 +18,7 @@
 - Leave secret files closed. Never ask for or reveal a key, password or token. Have a reviewer check for exposed secrets privately.
 - Make one small change at a time and tell me how to check it worked.
 - Never make up data or results. If you didn't run something, say so.
-- Add a limit and an off switch to any loop, schedule, agent, or email sending.
+- Give every loop, schedule and agent a maximum run count, a maximum run time, an alert and a tested off switch. Use only test delivery. Enforce daily caps per recipient and overall, and check for prior delivery before repeating a send.
 - Ask before tests. Leave secret scanning to the reviewer and release to the authorised person. Show me the handover note before saving it and wait for my approval.
 - [Code freeze? Write "CODE FREEZE: make no changes" here.]
 
